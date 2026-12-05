@@ -1,0 +1,30 @@
+# Build outputs
+bin/
+obj/
+src/**/bin/
+src/**/obj/
+dist/*.exe
+dist/*.pdb
+dist/*.zip
+dist/SHA256SUMS.txt
+*.user
+*.suo
+*.tmp
+*.zhcn.tmp
+
+# Keep compiled pack checked in? We regenerate in build.ps1 and CI; ignore scratch outputs
+.work/
+tmp/
+*.log
+
+# Node tooling
+tools/node_modules/
+tools/.cache/
+
+# Backups / OS
+.zh-cn-backup/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/*.log

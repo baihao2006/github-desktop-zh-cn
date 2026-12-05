@@ -1,0 +1,70 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-and-build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: tools/package-lock.json
+
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Install tools dependencies
+        working-directory: tools
+        run: npm ci --no-audit --no-fund
+
+      - name: Audit zh-CN locale files (schema, placeholders, accelerators, glossary)
+        run: node tools/audit.mjs --schema-only
+
+      - name: Verify compiled pack is up to date
+        run: node tools/build-pack.mjs --check
+
+      - name: Run C# core unit tests
+        env:
+          MSBuildEnableWorkloadResolver: 'false'
+        run: dotnet run --project src/Patcher.Tests/Patcher.Tests.csproj -c Release
+
+      - name: Build single-file GitHubDesktop-zh-CN.exe
+        env:
+          MSBuildEnableWorkloadResolver: 'false'
+        run: |
+          dotnet build src/Patcher.App/Patcher.App.csproj -c Release
+          Copy-Item src\Patcher.App\bin\Release\net48\GitHubDesktop-zh-CN.exe dist\GitHubDesktop-zh-CN.exe -Force
+
+      - name: Smoke-test isolated standalone .exe
+        shell: pwsh
+        run: |
+          $iso = Join-Path $env:TEMP "iso-smoke"
+          New-Item -ItemType Directory -Force $iso | Out-Null
+          Copy-Item dist\GitHubDesktop-zh-CN.exe $iso\GitHubDesktop-zh-CN.exe -Force
+          $out = & "$iso\GitHubDesktop-zh-CN.exe" --version-info
+          Write-Host $out
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Run Node parity & pack tests
+        run: node --test tools/test/parity.test.mjs
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: GitHubDesktop-zh-CN-win-x64
+          path: |
+            dist/GitHubDesktop-zh-CN.exe
+            dist/zh-cn.pack.json
+            dist/zh-cn.pack.json.gz

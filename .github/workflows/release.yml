@@ -1,0 +1,78 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release version tag (e.g. v1.0.0)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Resolve version
+        id: ver
+        shell: pwsh
+        run: |
+          $tag = if ("${{ github.event.inputs.tag }}" -ne "") { "${{ github.event.inputs.tag }}" } else { "${{ github.ref_name }}" }
+          $num = $tag.TrimStart('v', 'V') -replace '-.*$', ''
+          echo "tag=$tag" >> $env:GITHUB_OUTPUT
+          echo "num=$num" >> $env:GITHUB_OUTPUT
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: tools/package-lock.json
+
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Run full build & verification
+        shell: pwsh
+        run: .\build.ps1 -Version "${{ steps.ver.outputs.num }}"
+
+      - name: Run Node pack tests
+        run: node --test tools/test/parity.test.mjs
+
+      - name: Verify isolated standalone .exe
+        shell: pwsh
+        run: |
+          $iso = Join-Path $env:TEMP "iso-release-check"
+          New-Item -ItemType Directory -Force $iso | Out-Null
+          Copy-Item dist\GitHubDesktop-zh-CN.exe $iso\GitHubDesktop-zh-CN.exe -Force
+          & "$iso\GitHubDesktop-zh-CN.exe" --version-info
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.ver.outputs.tag }}
+          name: GitHub Desktop 简体中文汉化工具 ${{ steps.ver.outputs.tag }}
+          generate_release_notes: true
+          body: |
+            ### 快速使用
+            1. 下载下方 **`GitHubDesktop-zh-CN.exe`**（零依赖单文件，无需安装任何运行库）。
+            2. 直接双击运行，工具会自动识别本机 GitHub Desktop 安装路径与最新版本。
+            3. 点击 **“一键汉化”** 即可完成（首次汉化自动创建带 SHA-256 校验的 `.zh-cn-backup` 原始备份，可随时一键无损还原）。
+
+            > 也可仅下载 `zh-cn.pack.json`，在旧版工具中点击 **“导入词库…”** 直接更新翻译。
+            > 校验完整性请核对 `SHA256SUMS.txt`：`Get-FileHash GitHubDesktop-zh-CN.exe -Algorithm SHA256`
+          files: |
+            dist/GitHubDesktop-zh-CN.exe
+            dist/zh-cn.pack.json
+            dist/zh-cn.pack.json.gz
+            dist/SHA256SUMS.txt
