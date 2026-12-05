@@ -191,7 +191,7 @@ if (CHECK_ONLY) {
     console.error('dist/zh-cn.pack.json(.gz) missing. Run `node tools/build-pack.mjs`.');
     process.exit(1);
   }
-  const curJson = fs.readFileSync(jsonPath, 'utf8');
+  const curJson = fs.readFileSync(jsonPath, 'utf8').replace(/\r\n/g, '\n');
   if (curJson !== jsonStr) {
     console.error('dist/zh-cn.pack.json is out of date! Run `node tools/build-pack.mjs`.');
     process.exit(1);
