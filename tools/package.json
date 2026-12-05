@@ -1,0 +1,18 @@
+{
+  "name": "github-desktop-zh-cn-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AST/SourceMap UI string extraction, audit, and pack compiler for github-desktop-zh-cn",
+  "scripts": {
+    "extract": "node extract.mjs",
+    "audit": "node audit.mjs",
+    "build-pack": "node build-pack.mjs",
+    "diff": "node diff-versions.mjs",
+    "gen-icon": "node gen-icon.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "acorn": "^8.14.0"
+  }
+}
