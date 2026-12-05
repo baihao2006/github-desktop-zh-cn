@@ -1,0 +1,1898 @@
+{
+  "domain": "renderer-toolbar-repos",
+  "scoped": [
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "This directory appears to be a bare repository. Bare repositories are not currently supported.",
+      "dst": "此目录似乎是裸仓库。目前不支持裸仓库。"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "The Git repository",
+      "dst": "Git 仓库"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": " at ",
+      "dst": "路径 ",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "appears to be owned by another user on your machine. Adding untrusted repositories may automatically execute files in the repository.",
+      "dst": "似乎归此计算机上的其他用户所有。添加不受信任的仓库可能会自动执行仓库中的文件。"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "If you trust the owner of the directory you can",
+      "dst": "如果你信任此目录的所有者，可以"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "add an exception for this directory",
+      "dst": "为此目录添加例外"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "in order to continue.",
+      "dst": "以继续。"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "The Git repository appears to be owned by another user on your machine.\n      Adding untrusted repositories may automatically execute files in the repository.\n      If you trust the owner of the directory you can add an exception for this directory in order to continue.",
+      "dst": "此 Git 仓库似乎归此计算机上的其他用户所有。添加不受信任的仓库可能会自动执行仓库中的文件。如果你信任此目录的所有者，可以为此目录添加例外以继续。",
+      "prop": "screenReaderMessage"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "This directory does not appear to be a Git repository.",
+      "dst": "此目录似乎不是 Git 仓库。"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "Would you like to",
+      "dst": "你想要改为在此处"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "create a repository",
+      "dst": "创建仓库"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "here instead?",
+      "dst": "吗？",
+      "role": "jsx:child",
+      "prevLit": "Would you like to"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "This directory does not appear to be a Git repository. Would you like to create a repository here instead?",
+      "dst": "此目录似乎不是 Git 仓库。你想要改为在此处创建仓库吗？",
+      "prop": "screenReaderMessage"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "Add local repository",
+      "dst": "添加本地仓库",
+      "prop": "title"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "Local path",
+      "dst": "本地路径",
+      "prop": "label"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "repository path",
+      "dst": "仓库路径",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "Choose…",
+      "dst": "选择…"
+    },
+    {
+      "file": "ui/add-repository/add-existing-repository.tsx",
+      "src": "Add repository",
+      "dst": "添加仓库",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "None",
+      "dst": "无",
+      "role": "expr"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "Git ignore",
+      "dst": "Git 忽略",
+      "prop": "label"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "License",
+      "dst": "许可证",
+      "prop": "label"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "Directory could not be created at this path. You may not have permissions to create a directory here.",
+      "dst": "无法在此路径创建目录。你可能没有在此处创建目录的权限。"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "The directory ",
+      "dst": "目录 ",
+      "role": "jsx:child",
+      "nextLit": "appears to be a Git repository. Would you like to"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "appears to be a Git repository. Would you like to",
+      "dst": " 似乎已是 Git 仓库。你想要改为"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "add this repository",
+      "dst": "添加此仓库"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "instead?",
+      "dst": "吗？",
+      "role": "jsx:child",
+      "prevLit": "appears to be a Git repository. Would you like to"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "The directory ",
+      "dst": "目录 ",
+      "role": "jsx:child",
+      "nextLit": "appears to be a subfolder of Git repository."
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "appears to be a subfolder of Git repository.",
+      "dst": " 似乎是某个 Git 仓库的子文件夹。"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "Learn about submodules.",
+      "dst": "了解子模块。"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "This directory contains a README.md file already. Checking\r\n          this box will result in the existing file being overwritten.",
+      "dst": "此目录中已包含 README.md 文件。勾选此框将会覆盖现有文件。",
+      "prop": "ariaLiveMessage"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "This directory contains a ",
+      "dst": "此目录中已包含 "
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": " file already. Checking this box will result in the existing file being overwritten.",
+      "dst": " 文件。勾选此框将会覆盖现有文件。"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "The repository will be created at ",
+      "dst": "仓库将创建在 "
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "Create a new repository",
+      "dst": "创建新仓库",
+      "prop": "title"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "Finish or cancel the assisted commit run before creating a repository in this directory.",
+      "dst": "在此目录中创建仓库之前，请先完成或取消智能辅助提交任务。"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "repository name",
+      "dst": "仓库名称",
+      "prop": "namePlaceholder"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "repository path",
+      "dst": "仓库路径",
+      "prop": "pathPlaceholder"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "Description",
+      "dst": "说明",
+      "prop": "label"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "Initialize this repository with a README",
+      "dst": "使用 README 初始化此仓库",
+      "prop": "label"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "Create repository",
+      "dst": "创建仓库",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "Could not securely connect to the server, because its certificate is not trusted. Attackers might be trying to steal your information.\n\nTo connect unsafely, which may put your data at risk, you can “Always trust” the certificate and try again.",
+      "dst": "无法安全连接到服务器，因为其证书不受信任。攻击者可能正试图窃取你的信息。\n\n如需以不安全的方式连接（这可能会使你的数据面临风险），你可以选择“始终信任”该证书并重试。"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "Review and edit the generated message carefully before use.",
+      "dst": "请在使用前仔细检查并编辑生成的消息。"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "Copilot will plan your selected changes, and GitHub Desktop will create one or more local commits with their generated messages. Copilot will not edit your files. You can cancel before local acceptance to undo commits created by this run. If Push after committing is enabled, all local commits are kept once pushing starts, even if the push fails.",
+      "dst": "Copilot 将为你所选的更改规划提交方案，GitHub Desktop 将使用生成的提交消息创建一个或多个本地提交。Copilot 不会编辑你的文件。在本地确认接受之前，你可以取消以撤销本次任务创建的提交。如果启用了“提交后推送”，一旦开始推送，即使推送失败，所有本地提交也将保留。"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "Review the suggested resolutions carefully before applying them to your files.",
+      "dst": "在应用到你的文件之前，请仔细检查建议的解决方案。"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "Select a repository",
+      "dst": "选择仓库"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "No repositories",
+      "dst": "无仓库"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "Current repository",
+      "dst": "当前仓库",
+      "prop": "description"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "No repository selected",
+      "dst": "未选择仓库"
+    },
+    {
+      "file": "ui/clone-repository/clone-generic-repository.tsx",
+      "src": "URL or username/repository",
+      "dst": "URL 或 用户名/仓库名",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/clone-repository/clone-generic-repository.tsx",
+      "src": "Repository URL or GitHub username and repository",
+      "dst": "仓库 URL 或 GitHub 用户名和仓库名"
+    },
+    {
+      "file": "ui/clone-repository/clone-generic-repository.tsx",
+      "src": "Local path",
+      "dst": "本地路径",
+      "prop": "label"
+    },
+    {
+      "file": "ui/clone-repository/clone-generic-repository.tsx",
+      "src": "repository path",
+      "dst": "仓库路径",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/clone-repository/clone-generic-repository.tsx",
+      "src": "Choose…",
+      "dst": "选择…"
+    },
+    {
+      "file": "ui/clone-repository/clone-github-repository.tsx",
+      "src": "Local path",
+      "dst": "本地路径",
+      "prop": "label"
+    },
+    {
+      "file": "ui/clone-repository/clone-github-repository.tsx",
+      "src": "repository path",
+      "dst": "仓库路径",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/clone-repository/clone-github-repository.tsx",
+      "src": "Choose…",
+      "dst": "选择…"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Clone a repository",
+      "dst": "克隆仓库",
+      "prop": "title"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Clone",
+      "dst": "克隆",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Sign in",
+      "dst": "登录",
+      "prop": "actionTitle"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Sign in to your GitHub.com account to access your repositories.",
+      "dst": "登录你的 GitHub.com 账户以访问你的仓库。"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Sign in to GitHub Enterprise",
+      "dst": "登录 GitHub Enterprise"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Select",
+      "dst": "选择",
+      "prop": "buttonLabel"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Clone As:",
+      "dst": "克隆为：",
+      "prop": "nameFieldLabel"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Unable to read path on disk. Please check the path and try again.",
+      "dst": "无法读取磁盘上的路径。请检查路径后重试。"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Finish or cancel the assisted commit run before cloning into this directory.",
+      "dst": "在克隆到此目录之前，请先完成或取消智能辅助提交任务。"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "This folder contains files. Git can only clone to empty folders.",
+      "dst": "此文件夹包含文件。Git 只能克隆到空文件夹。"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "There is already a file with this name. Git can only clone to a folder.",
+      "dst": "已存在同名文件。Git 只能克隆到文件夹。"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Directory could not be created at this path.",
+      "dst": "无法在此路径创建目录。"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "We couldn't find that repository. Check that you are logged in, the network is accessible, and the URL or repository alias are spelled correctly.",
+      "dst": "找不到该仓库。请检查你是否已登录、网络是否通畅，以及 URL 或仓库别名拼写是否正确。"
+    },
+    {
+      "file": "ui/clone-repository/cloneable-repository-filter-list.tsx",
+      "src": "Filter your repositories",
+      "dst": "筛选你的仓库",
+      "prop": "placeholderText"
+    },
+    {
+      "file": "ui/clone-repository/cloneable-repository-filter-list.tsx",
+      "src": "Your repositories",
+      "dst": "你的仓库"
+    },
+    {
+      "file": "ui/clone-repository/cloneable-repository-filter-list.tsx",
+      "src": "Archived",
+      "dst": "已归档"
+    },
+    {
+      "file": "ui/clone-repository/cloneable-repository-filter-list.tsx",
+      "src": "Refresh the list of repositories",
+      "dst": "刷新仓库列表"
+    },
+    {
+      "file": "ui/clone-repository/cloneable-repository-filter-list.tsx",
+      "src": "Sorry, I can't find any repository matching",
+      "dst": "抱歉，找不到匹配的仓库："
+    },
+    {
+      "file": "ui/clone-repository/cloneable-repository-filter-list.tsx",
+      "src": "Looks like there are no repositories for",
+      "dst": "似乎找不到此账户的仓库："
+    },
+    {
+      "file": "ui/clone-repository/cloneable-repository-filter-list.tsx",
+      "src": " on ",
+      "dst": "，位于 ",
+      "role": "jsx:child",
+      "prevLit": "Looks like there are no repositories for",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/clone-repository/cloneable-repository-filter-list.tsx",
+      "src": "Refresh this list",
+      "dst": "刷新此列表"
+    },
+    {
+      "file": "ui/clone-repository/cloneable-repository-filter-list.tsx",
+      "src": "if you've created a repository recently.",
+      "dst": "（如果你最近创建了仓库）。"
+    },
+    {
+      "file": "ui/drag-elements/commit-drag-element.tsx",
+      "src": "Copy to",
+      "dst": "复制到"
+    },
+    {
+      "file": "ui/drag-elements/commit-drag-element.tsx",
+      "src": "Squash ",
+      "dst": "压缩 "
+    },
+    {
+      "file": "ui/drag-elements/commit-drag-element.tsx",
+      "src": " commits",
+      "dst": " 个提交"
+    },
+    {
+      "file": "ui/drag-elements/commit-drag-element.tsx",
+      "src": "'Insert here'",
+      "dst": "插入此处"
+    },
+    {
+      "file": "ui/drag-elements/commit-drag-element.tsx",
+      "src": "commit",
+      "dst": "提交"
+    },
+    {
+      "file": "ui/drag-elements/commit-drag-element.tsx",
+      "src": "commits",
+      "dst": "提交"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": " The following files would be overwritten:",
+      "dst": "以下文件将被覆盖："
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "Error",
+      "dst": "错误",
+      "prop": "title"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "Unable to ",
+      "dst": "无法"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": " when changes are present on your branch.",
+      "dst": "，因为你的分支上存在更改。"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "You can stash your changes now and recover them afterwards.",
+      "dst": "你可以现在贮藏更改，之后再恢复。"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "Stash changes and continue",
+      "dst": "贮藏更改并继续",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "This will create a stash with your current changes. You can recover them by restoring the stash afterwards.",
+      "dst": "这将为你当前的更改创建一个贮藏。之后你可以通过恢复该贮藏来找回这些更改。",
+      "prop": "okButtonTitle"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "checkout",
+      "dst": "检出"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "pull",
+      "dst": "拉取",
+      "role": "expr"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "merge",
+      "dst": "合并"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "rebase",
+      "dst": "变基"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "clone",
+      "dst": "克隆"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "fetch",
+      "dst": "获取"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "push",
+      "dst": "推送",
+      "role": "expr"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "cherry-pick",
+      "dst": "拣选"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "squash",
+      "dst": "压缩"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "reorder",
+      "dst": "重排提交顺序"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "discard changes",
+      "dst": "放弃更改"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "restore stashed changes",
+      "dst": "恢复贮藏的更改"
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": "Locate…",
+      "dst": "定位…"
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": "Clone Again",
+      "dst": "重新克隆"
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": "Trust repository",
+      "dst": "信任仓库"
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": "Remove",
+      "dst": "移除"
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": " is potentially unsafe",
+      "dst": " 可能不安全"
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": "The Git repository at ",
+      "dst": "位于 "
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": " appears to be owned by another user on your machine. Adding untrusted repositories may automatically execute files in the repository.",
+      "dst": " 的 Git 仓库似乎归此计算机上的其他用户所有。添加不受信任的仓库可能会自动执行仓库中的文件。"
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": "If you trust the owner of the directory you can add an exception for this directory in order to continue.",
+      "dst": "如果你信任此目录的所有者，可以为此目录添加例外以继续。"
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": "Can't find \"",
+      "dst": "找不到 \""
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": "It was last seen at",
+      "dst": "上次找到它的位置为"
+    },
+    {
+      "file": "ui/missing-repository.tsx",
+      "src": "Check again.",
+      "dst": "重新检查。"
+    },
+    {
+      "file": "ui/publish-repository/publish-repository.tsx",
+      "src": "None",
+      "dst": "无",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/publish-repository/publish-repository.tsx",
+      "src": "Organization",
+      "dst": "组织",
+      "prop": "label"
+    },
+    {
+      "file": "ui/publish-repository/publish-repository.tsx",
+      "src": "Name",
+      "dst": "名称",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/publish-repository/publish-repository.tsx",
+      "src": "Description",
+      "dst": "说明",
+      "prop": "label"
+    },
+    {
+      "file": "ui/publish-repository/publish-repository.tsx",
+      "src": "Keep this code private",
+      "dst": "保持此代码私有"
+    },
+    {
+      "file": "ui/publish-repository/publish-repository.tsx",
+      "src": "Will be created as ",
+      "dst": "将创建为 "
+    },
+    {
+      "file": "ui/publish-repository/publish.tsx",
+      "src": "Publish repository",
+      "dst": "发布仓库",
+      "prop": "title"
+    },
+    {
+      "file": "ui/publish-repository/publish.tsx",
+      "src": "Sign in",
+      "dst": "登录",
+      "prop": "actionTitle"
+    },
+    {
+      "file": "ui/publish-repository/publish.tsx",
+      "src": "Sign in to your GitHub.com account to publish your repository.",
+      "dst": "登录你的 GitHub.com 账户以发布你的仓库。"
+    },
+    {
+      "file": "ui/publish-repository/publish.tsx",
+      "src": "Sign in to GitHub Enterprise",
+      "dst": "登录 GitHub Enterprise"
+    },
+    {
+      "file": "ui/publish-repository/publish.tsx",
+      "src": "Publish repository",
+      "dst": "发布仓库",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/remove-repository/confirm-remove-repository.tsx",
+      "src": "Remove repository",
+      "dst": "移除仓库",
+      "prop": "title"
+    },
+    {
+      "file": "ui/remove-repository/confirm-remove-repository.tsx",
+      "src": "Are you sure you want to remove the repository \"",
+      "dst": "确定要从 GitHub Desktop 中移除仓库“"
+    },
+    {
+      "file": "ui/remove-repository/confirm-remove-repository.tsx",
+      "src": "\" from GitHub Desktop?",
+      "dst": "”吗？"
+    },
+    {
+      "file": "ui/remove-repository/confirm-remove-repository.tsx",
+      "src": "The repository will be removed from GitHub Desktop:",
+      "dst": "该仓库将从 GitHub Desktop 中移除："
+    },
+    {
+      "file": "ui/remove-repository/confirm-remove-repository.tsx",
+      "src": "Also move this repository to ",
+      "dst": "同时将此仓库移至",
+      "prop": "label"
+    },
+    {
+      "file": "ui/remove-repository/confirm-remove-repository.tsx",
+      "src": "Remove",
+      "dst": "移除",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "The currently checked out branch is",
+      "dst": "当前检出的分支"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "and",
+      "dst": "且",
+      "role": "expr"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "its tracked branch.",
+      "dst": "（相对于其跟踪的分支）。"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "There are uncommitted changes in this repository.",
+      "dst": "此仓库中有未提交的更改。"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Full Name: ",
+      "dst": "完整名称："
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Path: ",
+      "dst": "路径："
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Unassociated",
+      "dst": "未关联"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Other",
+      "dst": "其他"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Recent",
+      "dst": "最近"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Add",
+      "dst": "添加",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Sorry, I can't find that repository",
+      "dst": "抱歉，找不到该仓库"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "ProTip! Press",
+      "dst": "小提示：按"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "to quickly add a local repository, and",
+      "dst": "可快速添加本地仓库，按"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "to clone from anywhere within the app",
+      "dst": "可在应用内任意位置克隆仓库"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Clone repository…",
+      "dst": "克隆仓库…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Create new repository…",
+      "dst": "创建新仓库…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Add existing repository…",
+      "dst": "添加现有仓库…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Copy repo name",
+      "dst": "复制仓库名称",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Copy repo path",
+      "dst": "复制仓库路径",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "View on GitHub",
+      "dst": "在 GitHub 上查看",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Remove…",
+      "dst": "移除…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Remove",
+      "dst": "移除",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Create",
+      "dst": "创建",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Change",
+      "dst": "更改",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": " alias",
+      "dst": "别名",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Remove alias",
+      "dst": "移除别名",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Show worktrees",
+      "dst": "显示工作树",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "New worktree…",
+      "dst": "新建工作树…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Account",
+      "dst": "账户",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Repository settings…",
+      "dst": "仓库设置…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item.tsx",
+      "src": "The currently checked out branch is",
+      "dst": "当前检出的分支"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item.tsx",
+      "src": "and",
+      "dst": "且",
+      "role": "expr"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item.tsx",
+      "src": "its tracked branch.",
+      "dst": "（相对于其跟踪的分支）。"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item.tsx",
+      "src": "There are uncommitted changes in this repository",
+      "dst": "此仓库中有未提交的更改",
+      "prop": "tooltip"
+    },
+    {
+      "file": "ui/repository.tsx",
+      "src": "Changes",
+      "dst": "更改"
+    },
+    {
+      "file": "ui/repository.tsx",
+      "src": "History",
+      "dst": "历史记录"
+    },
+    {
+      "file": "ui/repository.tsx",
+      "src": "Repository sidebar",
+      "dst": "仓库侧边栏",
+      "prop": "description"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "Current branch",
+      "dst": "当前分支"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "Currently on a detached HEAD",
+      "dst": "当前处于分离头指针 (Detached HEAD) 状态"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "Detached HEAD",
+      "dst": "分离头指针 (Detached HEAD)"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "Rebasing branch",
+      "dst": "正在变基分支"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "Current branch dropdown button",
+      "dst": "当前分支下拉按钮",
+      "prop": "description"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button-dropdown.tsx",
+      "src": "Warning:",
+      "dst": "警告："
+    },
+    {
+      "file": "ui/toolbar/push-pull-button-dropdown.tsx",
+      "src": " A force push will rewrite history on the remote. Any collaborators working on this branch will need to reset their own local branch to match the history of the remote.",
+      "dst": "强制推送将重写远程仓库上的历史记录。所有在此分支上协作的成员都需要重置各自的本地分支，以匹配远程历史记录。"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button-dropdown.tsx",
+      "src": "Overwrite any changes on ",
+      "dst": "使用本地更改覆盖 "
+    },
+    {
+      "file": "ui/toolbar/push-pull-button-dropdown.tsx",
+      "src": " with your local changes",
+      "dst": " 上的所有更改"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Last fetched ",
+      "dst": "上次获取："
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Never fetched",
+      "dst": "从未获取"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Pull, push, or fetch",
+      "dst": "拉取、推送或获取"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Hang on…",
+      "dst": "请稍候…",
+      "role": "expr"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Push, pull, fetch options",
+      "dst": "推送、拉取和获取选项",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "force push",
+      "dst": "强制推送",
+      "prop": "actionInProgress"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Push pull button",
+      "dst": "推送/拉取按钮",
+      "prop": "description"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Local commit run",
+      "dst": "本地提交任务",
+      "prop": "title"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Finish or cancel before syncing",
+      "dst": "同步前请先完成或取消",
+      "prop": "description"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Hang on…",
+      "dst": "请稍候…",
+      "prop": "description",
+      "role": "prop:description"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Publish repository",
+      "dst": "发布仓库",
+      "prop": "title"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Publish this repository to GitHub",
+      "dst": "将此仓库发布到 GitHub",
+      "prop": "description"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Rebase in progress",
+      "dst": "正在变基"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Cannot publish detached HEAD",
+      "dst": "无法发布分离头指针 (Detached HEAD)"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Publish branch",
+      "dst": "发布分支",
+      "prop": "title"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Publish this branch to GitHub",
+      "dst": "将此分支发布到 GitHub"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Publish this branch to the remote",
+      "dst": "将此分支发布到远程仓库"
+    },
+    {
+      "file": "ui/toolbar/revert-progress.tsx",
+      "src": "Hang on…",
+      "dst": "请稍候…"
+    },
+    {
+      "file": "ui/toolbar/revert-progress.tsx",
+      "src": "Revert progress button",
+      "dst": "还原进度按钮",
+      "prop": "description"
+    },
+    {
+      "file": "ui/toolbar/revert-progress.tsx",
+      "src": "Reverting…",
+      "dst": "正在还原…",
+      "prop": "title"
+    },
+    {
+      "file": "ui/tutorial/confirm-exit-tutorial.tsx",
+      "src": "Exit tutorial",
+      "dst": "退出教程",
+      "prop": "title"
+    },
+    {
+      "file": "ui/tutorial/confirm-exit-tutorial.tsx",
+      "src": "Are you sure you want to leave the tutorial? This will bring you back to the home screen.",
+      "dst": "确定要退出教程吗？这将带你返回主屏幕。"
+    },
+    {
+      "file": "ui/tutorial/confirm-exit-tutorial.tsx",
+      "src": "Exit tutorial",
+      "dst": "退出教程",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "You're done!",
+      "dst": "你已完成！"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "You’ve learned the basics on how to use GitHub Desktop. Here are some suggestions for what to do next.",
+      "dst": "你已掌握 GitHub Desktop 的基本用法。以下是接下来可以尝试的建议。"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "Hands clapping",
+      "dst": "鼓掌",
+      "prop": "alt"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "Explore projects on GitHub",
+      "dst": "探索 GitHub 上的项目",
+      "prop": "title"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "Contribute to a project that interests you",
+      "dst": "为你感兴趣的项目做贡献",
+      "prop": "description"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "Open in browser",
+      "dst": "在浏览器中打开",
+      "prop": "buttonText"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "Create a new repository",
+      "dst": "创建新仓库",
+      "prop": "title"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "Get started on a brand new project",
+      "dst": "开启一个全新项目",
+      "prop": "description"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "Create repository",
+      "dst": "创建仓库",
+      "prop": "buttonText"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "Add a local repository",
+      "dst": "添加本地仓库",
+      "prop": "title"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "Work on an existing project in GitHub Desktop",
+      "dst": "在 GitHub Desktop 中处理现有项目",
+      "prop": "description"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "Add repository",
+      "dst": "添加仓库",
+      "prop": "buttonText"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Get started",
+      "dst": "开始使用"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Partially checked check list",
+      "dst": "部分勾选的检查清单",
+      "prop": "alt"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Install a text editor",
+      "dst": "安装文本编辑器",
+      "prop": "summaryText"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "It doesn’t look like you have a text editor installed. We can recommend",
+      "dst": "你似乎尚未安装文本编辑器。我们推荐"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": " or ",
+      "dst": " 或 ",
+      "role": "jsx:child",
+      "prevLit": "It doesn’t look like you have a text editor installed. We can recommend",
+      "nextLit": ", but feel free to use any."
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Open the Atom website",
+      "dst": "打开 Atom 网站",
+      "prop": "title"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": ", but feel free to use any.",
+      "dst": "，不过你也可以随意使用任何编辑器。"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "I have an editor",
+      "dst": "我已有编辑器"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Your default editor is",
+      "dst": "你的默认编辑器是"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": ". You can change your preferred editor in",
+      "dst": "。如需更改首选编辑器，请前往"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "options",
+      "dst": "选项"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Create a branch",
+      "dst": "创建分支",
+      "prop": "summaryText"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "A branch allows you to work on different versions of a repository at one time. Create a\n                branch by going into the branch menu in the top bar and\n              clicking \"New branch\".",
+      "dst": "分支允许你同时处理仓库的不同版本。要创建分支，请打开顶部栏中的分支菜单，然后点击“新建分支”。"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Edit a file",
+      "dst": "编辑文件",
+      "prop": "summaryText"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Open this repository in your preferred text editor. Edit the",
+      "dst": "在你的首选文本编辑器中打开此仓库。编辑"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "file, save it, and come back.",
+      "dst": "文件，保存后返回此处。"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Open editor",
+      "dst": "打开编辑器"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Make a commit",
+      "dst": "创建提交",
+      "prop": "summaryText"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "A commit allows you to save sets of changes. In the “summary“ field in the bottom left, write a short message that describes the changes you made. When you’re done, click the blue Commit button to finish.",
+      "dst": "提交用于保存一组更改。在左下角的“摘要”框中，输入简短的消息来说明你所做的更改。完成后，点击蓝色的“提交”按钮即可。"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Publish to GitHub",
+      "dst": "发布到 GitHub",
+      "prop": "summaryText"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Publishing will “push”, or upload, your commits to this branch of your repository on GitHub. Publish using the third button in the top bar.",
+      "dst": "发布操作会将你的提交“推送”（即上传）到 GitHub 上此仓库的该分支。请使用顶部栏中的第三个按钮进行发布。"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Open a pull request",
+      "dst": "打开 Pull Request",
+      "prop": "summaryText"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "A pull request allows you to propose changes to the code. By opening one, you’re requesting that someone review and merge them. Since this is a demo repository, this pull request will be private.",
+      "dst": "Pull Request 允许你提出代码更改建议。打开后，即表示请求他人审核并合并这些更改。由于这是一个演示仓库，此 Pull Request 将保持私有。"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Open pull request",
+      "dst": "打开 Pull Request"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Exit tutorial",
+      "dst": "退出教程"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Skip",
+      "dst": "跳过",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "Welcome to GitHub Desktop",
+      "dst": "欢迎使用 GitHub Desktop"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "Use this tutorial to get comfortable with Git, GitHub, and GitHub Desktop.",
+      "dst": "通过本教程熟悉 Git、GitHub 和 GitHub Desktop。"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "Html syntax icon",
+      "dst": "HTML 语法图标",
+      "prop": "alt"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": " is the version control system.",
+      "dst": " 是版本控制系统。"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "People with discussion bubbles overhead",
+      "dst": "头顶带有讨论气泡的人物",
+      "prop": "alt"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": " is where you store your code and collaborate with others.",
+      "dst": " 是你存储代码并与他人协作的平台。"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "Server stack with cloud",
+      "dst": "带云朵的服务器堆叠图标",
+      "prop": "alt"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": " helps you work with GitHub locally.",
+      "dst": " 帮助你在本地使用 GitHub。"
+    },
+    {
+      "file": "ui/welcome/configure-git.tsx",
+      "src": "Configure Git",
+      "dst": "配置 Git",
+      "prop": "aria-label",
+      "role": "prop:aria-label"
+    },
+    {
+      "file": "ui/welcome/configure-git.tsx",
+      "src": "Configure Git",
+      "dst": "配置 Git",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/welcome/configure-git.tsx",
+      "src": "This is used to identify the commits you create. Anyone will be able to see this information if you publish commits.",
+      "dst": "此信息用于标识你创建的提交。如果你发布提交，任何人都将能看到此信息。"
+    },
+    {
+      "file": "ui/welcome/configure-git.tsx",
+      "src": "Finish",
+      "dst": "完成",
+      "prop": "saveLabel"
+    },
+    {
+      "file": "ui/welcome/configure-git.tsx",
+      "src": "Cancel",
+      "dst": "取消"
+    },
+    {
+      "file": "ui/welcome/sign-in-enterprise.tsx",
+      "src": "Sign in to your GitHub Enterprise",
+      "dst": "登录你的 GitHub Enterprise",
+      "prop": "aria-label",
+      "role": "prop:aria-label"
+    },
+    {
+      "file": "ui/welcome/sign-in-enterprise.tsx",
+      "src": "Sign in to your GitHub Enterprise",
+      "dst": "登录你的 GitHub Enterprise",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/welcome/sign-in-enterprise.tsx",
+      "src": "Cancel",
+      "dst": "取消"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "Welcome to GitHub Desktop",
+      "dst": "欢迎使用 GitHub Desktop",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "Welcome to ",
+      "dst": "欢迎使用 "
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "GitHub Desktop is a seamless way to contribute to projects on GitHub and GitHub Enterprise. Sign in below to get started with your existing projects.",
+      "dst": "GitHub Desktop 让你能够顺畅地为 GitHub 和 GitHub Enterprise 上的项目做贡献。请在下方登录以开始处理你的现有项目。"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "Sign in to GitHub.com",
+      "dst": "登录 GitHub.com"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "Cancel",
+      "dst": "取消"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "Sign in to GitHub Enterprise",
+      "dst": "登录 GitHub Enterprise"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "New to GitHub?",
+      "dst": "初次使用 GitHub？"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "Create your free account.",
+      "dst": "创建你的免费账户。"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "Skip this step",
+      "dst": "跳过此步骤"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "By creating an account, you agree to the",
+      "dst": "创建账户即表示你同意"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "Terms of Service",
+      "dst": "服务条款"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": ". For more information about GitHub's privacy practices, see the",
+      "dst": "。有关 GitHub 隐私保护措施的更多信息，请参阅"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "GitHub Privacy Statement.",
+      "dst": "GitHub 隐私声明。"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "GitHub Desktop sends usage metrics to improve the product and inform feature decisions.",
+      "dst": "GitHub Desktop 会发送使用情况指标，以改进产品并为功能决策提供参考。"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "Learn more about user metrics.",
+      "dst": "详细了解用户指标。"
+    },
+    {
+      "file": "ui/window/full-screen-info.tsx",
+      "src": "Press ",
+      "dst": "按 ",
+      "role": "jsx:child",
+      "nextLit": "to exit fullscreen"
+    },
+    {
+      "file": "ui/window/full-screen-info.tsx",
+      "src": "to exit fullscreen",
+      "dst": "退出全屏"
+    }
+  ],
+  "skip": [
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "Initial commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "ui/add-repository/create-repository.tsx",
+      "src": "README.md",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/add-repository/git-attributes.ts",
+      "src": ".gitattributes",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/add-repository/git-attributes.ts",
+      "src": "# Auto detect text files and perform LF normalization\n* text=auto\n",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/add-repository/licenses.ts",
+      "src": "fullname",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/add-repository/licenses.ts",
+      "src": "email",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/add-repository/licenses.ts",
+      "src": "project",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/add-repository/licenses.ts",
+      "src": "description",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/add-repository/licenses.ts",
+      "src": "year",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "days",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "compare",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "tree",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "light",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "dark",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "Failed to start pull request because pull request state was null",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "modal",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "open",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "closed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "false",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "banner",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "focused",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "blurred",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/app.tsx",
+      "src": "Tip is not in a valid state, which is required to start the cherry-pick flow",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/clone-repository/clone-generic-repository.tsx",
+      "src": "hubot/cool-repo",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "GitHub",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "URL",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/repositories-list/group-repositories.ts",
+      "src": "0:recent",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/repositories-list/group-repositories.ts",
+      "src": "3:other",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "static/empty-no-repo.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "O",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Ctrl",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Shift",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item.tsx",
+      "src": "name",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/repository.tsx",
+      "src": "Unknown repository section",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "spin",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "open",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "closed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/button.tsx",
+      "src": "Standard",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/button.tsx",
+      "src": "Subtitle",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/button.tsx",
+      "src": "icon",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/toolbar/dropdown.tsx",
+      "src": "Foldout",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/dropdown.tsx",
+      "src": "closed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/dropdown.tsx",
+      "src": "open",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/dropdown.tsx",
+      "src": "pointer",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/dropdown.tsx",
+      "src": "keyboard",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "fetch",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "force-push",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "open",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "closed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "spin",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/toolbar/revert-progress.tsx",
+      "src": "spin",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/tutorial/done.tsx",
+      "src": "static/admin-mentoring.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "static/required-status-check.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "README.md",
+      "reason": "url-or-path",
+      "role": "expr"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Atom",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "N",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Ctrl",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Shift",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "README.md",
+      "reason": "url-or-path",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "A",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "P",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "R",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "static/code.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "static/github-for-teams.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "static/github-for-business.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "Git",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "GitHub",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/tutorial/welcome.tsx",
+      "src": "GitHub Desktop",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/welcome/start.tsx",
+      "src": "GitHub Desktop",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/welcome/welcome.tsx",
+      "src": "Start",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/welcome/welcome.tsx",
+      "src": "static/welcome-illustration-right.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/welcome/welcome.tsx",
+      "src": "static/welcome-illustration-left-top.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/welcome/welcome.tsx",
+      "src": "static/welcome-illustration-left-bottom.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/window/full-screen-info.tsx",
+      "src": "F",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/window/full-screen-info.tsx",
+      "src": "F11",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/window/window-controls.tsx",
+      "src": "true",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/window/window-controls.tsx",
+      "src": "minimize",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/window/window-controls.tsx",
+      "src": "restore",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/window/window-controls.tsx",
+      "src": "maximize",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/window/window-controls.tsx",
+      "src": "close",
+      "reason": "css-or-svg"
+    }
+  ]
+}

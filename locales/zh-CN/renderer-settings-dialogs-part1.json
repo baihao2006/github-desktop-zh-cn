@@ -1,0 +1,2751 @@
+{
+  "domain": "renderer-settings-dialogs-part1",
+  "scoped": [
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Quit and Install Update",
+      "dst": "退出并安装更新"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Check for Updates",
+      "dst": "检查更新"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "The application is currently running in development and will not receive any updates.",
+      "dst": "应用程序当前正在开发模式下运行，不会接收任何更新。"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Checking for updates…",
+      "dst": "正在检查更新…",
+      "prop": "message"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Downloading update…",
+      "dst": "正在下载更新…",
+      "prop": "message"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "You have the latest version (last checked",
+      "dst": "你使用的已是最新版本 (上次检查于",
+      "role": "jsx:child",
+      "nextLit": ")"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "An update has been downloaded and is ready to be installed.",
+      "dst": "更新已下载完成，可以安装。",
+      "prop": "message"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "This operating system is no longer supported. Software updates have been disabled.",
+      "dst": "此操作系统已不再受支持，软件更新已禁用。"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Supported operating systems",
+      "dst": "受支持的操作系统"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Couldn't determine the last time an update check was performed. You may be running an old version. Please try manually checking for updates and contact GitHub Support if the problem persists",
+      "dst": "无法确定上次检查更新的时间，你当前运行的可能是旧版本。请尝试手动检查更新；如果问题仍然存在，请联系 GitHub 支持。"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Looking for the latest features?",
+      "dst": "想要体验最新功能？"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Check out the",
+      "dst": "了解",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Beta Channel",
+      "dst": "Beta 通道"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "release notes",
+      "dst": "发行说明"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "About ",
+      "dst": "关于 ",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Terms and Conditions",
+      "dst": "条款和条件"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "License and Open Source Notices",
+      "dst": "许可证与开源声明"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Responsible use of Copilot in GitHub Desktop",
+      "dst": "在 GitHub Desktop 中负责任地使用 Copilot"
+    },
+    {
+      "file": "ui/account-picker.tsx",
+      "src": "Choose an account…",
+      "dst": "选择账户…"
+    },
+    {
+      "file": "ui/account-picker.tsx",
+      "src": "Choose an account",
+      "dst": "选择账户",
+      "prop": "contentTitle"
+    },
+    {
+      "file": "ui/account-picker.tsx",
+      "src": "Account",
+      "dst": "账户",
+      "prop": "label"
+    },
+    {
+      "file": "ui/acknowledgements/acknowledgements.tsx",
+      "src": "Unknown license",
+      "dst": "未知许可证"
+    },
+    {
+      "file": "ui/acknowledgements/acknowledgements.tsx",
+      "src": "License and Open Source Notices",
+      "dst": "许可证与开源声明",
+      "prop": "title"
+    },
+    {
+      "file": "ui/acknowledgements/acknowledgements.tsx",
+      "src": " is an open source project published under the MIT License. You can view the source code and contribute to this project on",
+      "dst": " 是基于 MIT 许可证发布的开源项目。查看源代码并参与贡献，请访问",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/acknowledgements/acknowledgements.tsx",
+      "src": "GitHub Desktop also distributes these libraries:",
+      "dst": "GitHub Desktop 还分发了以下库："
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Files that exceed the limit",
+      "dst": "超出大小限制的文件"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "See",
+      "dst": "请参阅",
+      "role": "jsx:child",
+      "nextLit": "for more information on managing large files on GitHub"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "for more information on managing large files on GitHub",
+      "dst": "以了解在 GitHub 上管理大文件的更多信息",
+      "role": "jsx:child",
+      "prevLit": "See"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "File size limit exceeded",
+      "dst": "超出文件大小限制"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Clone failed",
+      "dst": "克隆失败"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Failed to push",
+      "dst": "推送失败"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Failed creating repository",
+      "dst": "创建仓库失败"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Commit failed",
+      "dst": "提交失败"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Error",
+      "dst": "错误",
+      "role": "expr"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Would you like to retry cloning ",
+      "dst": "是否要重试克隆 ",
+      "role": "jsx:child",
+      "nextLit": "?"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "?",
+      "dst": " 吗？",
+      "role": "jsx:child",
+      "prevLit": "Would you like to retry cloning "
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Retry push",
+      "dst": "重试推送",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "cancelButtonText",
+      "role": "prop:cancelButtonText"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Retry clone",
+      "dst": "重试克隆",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/app-error.tsx",
+      "src": "Open options",
+      "dst": "打开选项",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/app-menu/app-menu-bar.tsx",
+      "src": "Application menu",
+      "dst": "应用程序菜单",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/banners/banner.tsx",
+      "src": "Dismiss this message",
+      "dst": "关闭此消息",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/banners/branch-already-up-to-date-banner.tsx",
+      "src": " is already up to date with ",
+      "dst": " 相对于以下分支已是最新：",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/banners/branch-already-up-to-date-banner.tsx",
+      "src": " is already up to date",
+      "dst": " 已是最新状态",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/banners/cherry-pick-conflicts-banner.tsx",
+      "src": "Resolve conflicts to continue cherry-picking onto",
+      "dst": "请先解决冲突，以继续拣选到",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/banners/cherry-pick-conflicts-banner.tsx",
+      "src": "View conflicts",
+      "dst": "查看冲突"
+    },
+    {
+      "file": "ui/banners/cherry-pick-undone.tsx",
+      "src": "commit",
+      "dst": "提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/banners/cherry-pick-undone.tsx",
+      "src": "commits",
+      "dst": "提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/banners/cherry-pick-undone.tsx",
+      "src": "Cherry-pick undone. Successfully removed the ",
+      "dst": "已撤销拣选。已成功移除 ",
+      "role": "jsx:child",
+      "nextLit": " copied "
+    },
+    {
+      "file": "ui/banners/cherry-pick-undone.tsx",
+      "src": " copied ",
+      "dst": " 个已复制的",
+      "role": "jsx:child",
+      "prevLit": "Cherry-pick undone. Successfully removed the ",
+      "nextLit": " from "
+    },
+    {
+      "file": "ui/banners/cherry-pick-undone.tsx",
+      "src": " from ",
+      "dst": "，所在分支：",
+      "role": "jsx:child",
+      "prevLit": " copied ",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/banners/conflicts-found-banner.tsx",
+      "src": "Resolve conflicts to continue ",
+      "dst": "请先解决冲突，以继续",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/banners/conflicts-found-banner.tsx",
+      "src": "View conflicts",
+      "dst": "查看冲突"
+    },
+    {
+      "file": "ui/banners/merge-conflicts-banner.tsx",
+      "src": "Resolve conflicts and commit to merge into",
+      "dst": "请解决冲突并提交，以合并到",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/banners/merge-conflicts-banner.tsx",
+      "src": "View conflicts",
+      "dst": "查看冲突"
+    },
+    {
+      "file": "ui/banners/open-thank-you-card.tsx",
+      "src": "The Desktop team would like to thank you for your contributions.",
+      "dst": "GitHub Desktop 团队感谢你的贡献。"
+    },
+    {
+      "file": "ui/banners/open-thank-you-card.tsx",
+      "src": "Open Your Card",
+      "dst": "打开感谢卡"
+    },
+    {
+      "file": "ui/banners/open-thank-you-card.tsx",
+      "src": "or",
+      "dst": "或",
+      "role": "jsx:child",
+      "prevLit": "The Desktop team would like to thank you for your contributions."
+    },
+    {
+      "file": "ui/banners/open-thank-you-card.tsx",
+      "src": "Throw It Away",
+      "dst": "丢弃它"
+    },
+    {
+      "file": "ui/banners/os-version-no-longer-supported-banner.tsx",
+      "src": "This operating system is no longer supported. Software updates have been disabled.",
+      "dst": "此操作系统已不再受支持，软件更新已禁用。"
+    },
+    {
+      "file": "ui/banners/os-version-no-longer-supported-banner.tsx",
+      "src": "Support details",
+      "dst": "支持详情"
+    },
+    {
+      "file": "ui/banners/rebase-conflicts-banner.tsx",
+      "src": "Resolve conflicts to continue rebasing",
+      "dst": "请先解决冲突，以继续变基",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/banners/rebase-conflicts-banner.tsx",
+      "src": "View conflicts",
+      "dst": "查看冲突"
+    },
+    {
+      "file": "ui/banners/render-banner.tsx",
+      "src": "commit",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/banners/render-banner.tsx",
+      "src": "commits",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/banners/render-banner.tsx",
+      "src": "Squash of ",
+      "dst": "已撤销 ",
+      "role": "jsx:child",
+      "nextLit": " undone."
+    },
+    {
+      "file": "ui/banners/render-banner.tsx",
+      "src": " undone.",
+      "dst": "的压缩操作。",
+      "role": "jsx:child",
+      "prevLit": "Squash of "
+    },
+    {
+      "file": "ui/banners/render-banner.tsx",
+      "src": "Successfully reordered ",
+      "dst": "已成功重排 ",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/banners/render-banner.tsx",
+      "src": "Reorder of ",
+      "dst": "已撤销 ",
+      "role": "jsx:child",
+      "nextLit": " undone."
+    },
+    {
+      "file": "ui/banners/render-banner.tsx",
+      "src": " undone.",
+      "dst": "的顺序重排。",
+      "role": "jsx:child",
+      "prevLit": "Reorder of "
+    },
+    {
+      "file": "ui/banners/success-banner.tsx",
+      "src": "Undo",
+      "dst": "撤销",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/banners/successful-cherry-pick.tsx",
+      "src": "commit",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/banners/successful-cherry-pick.tsx",
+      "src": "commits",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/banners/successful-cherry-pick.tsx",
+      "src": "Successfully copied ",
+      "dst": "已成功复制 ",
+      "role": "jsx:child",
+      "nextLit": " to"
+    },
+    {
+      "file": "ui/banners/successful-cherry-pick.tsx",
+      "src": " to",
+      "dst": "到",
+      "role": "jsx:child",
+      "prevLit": "Successfully copied ",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/banners/successful-merge.tsx",
+      "src": "Successfully merged ",
+      "dst": "已成功将 ",
+      "role": "jsx:child",
+      "nextLit": " into "
+    },
+    {
+      "file": "ui/banners/successful-merge.tsx",
+      "src": " into ",
+      "dst": " 合并到 ",
+      "role": "jsx:child",
+      "prevLit": "Successfully merged "
+    },
+    {
+      "file": "ui/banners/successful-merge.tsx",
+      "src": "Successfully merged into ",
+      "dst": "已成功合并到 ",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/banners/successful-rebase.tsx",
+      "src": "Successfully rebased ",
+      "dst": "已成功将 ",
+      "role": "jsx:child",
+      "nextLit": " onto "
+    },
+    {
+      "file": "ui/banners/successful-rebase.tsx",
+      "src": " onto ",
+      "dst": " 变基到 ",
+      "role": "jsx:child",
+      "prevLit": "Successfully rebased "
+    },
+    {
+      "file": "ui/banners/successful-rebase.tsx",
+      "src": "Successfully rebased ",
+      "dst": "已成功变基 ",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/banners/successful-squash.tsx",
+      "src": "commit",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/banners/successful-squash.tsx",
+      "src": "commits",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/banners/successful-squash.tsx",
+      "src": "Successfully squashed ",
+      "dst": "已成功压缩 ",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "An optimized version of GitHub Desktop is available for your",
+      "dst": "已有适用于你的",
+      "role": "jsx:child",
+      "nextLit": "Arm64"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": " machine and will be installed at the next launch or",
+      "dst": " 设备的 GitHub Desktop 优化版本，将在下次启动时安装，或",
+      "role": "jsx:child",
+      "prevLit": "Arm64",
+      "nextLit": "now."
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "restart GitHub Desktop",
+      "dst": "重启 GitHub Desktop"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "now.",
+      "dst": "以立即安装。",
+      "role": "jsx:child",
+      "prevLit": " machine and will be installed at the next launch or"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "Exciting new features have been added",
+      "dst": "已新增多项精彩功能",
+      "role": "jsx:child",
+      "nextLit": ". See"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": ". See",
+      "dst": "。查看",
+      "role": "jsx:child",
+      "prevLit": "Exciting new features have been added",
+      "nextLit": " or"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "what's new",
+      "dst": "更新内容"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": " or",
+      "dst": " 或",
+      "role": "jsx:child",
+      "prevLit": ". See",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "dismiss",
+      "dst": "忽略",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "This version of GitHub Desktop is missing",
+      "dst": "此版本的 GitHub Desktop 缺少",
+      "role": "jsx:child",
+      "nextLit": ". Please"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "important updates",
+      "dst": "重要更新",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "important updates",
+      "dst": "重要更新",
+      "role": "jsx:child",
+      "prevLit": "This version of GitHub Desktop is missing",
+      "nextLit": ". Please"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": ". Please",
+      "dst": "。请",
+      "role": "jsx:child",
+      "prevLit": "This version of GitHub Desktop is missing",
+      "nextLit": "now to install pending updates."
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "now to install pending updates.",
+      "dst": "以立即安装待处理的更新。",
+      "role": "jsx:child",
+      "prevLit": ". Please"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "An updated version of GitHub Desktop is available and will be installed at the next launch. See",
+      "dst": "GitHub Desktop 有可用更新，将在下次启动时安装。查看",
+      "role": "jsx:child",
+      "nextLit": " or"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": " or",
+      "dst": " 或",
+      "role": "jsx:child",
+      "prevLit": "An updated version of GitHub Desktop is available and will be installed at the next launch. See",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/change-repository-alias/change-repository-alias-dialog.tsx",
+      "src": "Create",
+      "dst": "创建"
+    },
+    {
+      "file": "ui/change-repository-alias/change-repository-alias-dialog.tsx",
+      "src": "Change",
+      "dst": "更改"
+    },
+    {
+      "file": "ui/change-repository-alias/change-repository-alias-dialog.tsx",
+      "src": "Choose a new alias for the repository \"",
+      "dst": "请设置新的仓库别名，当前仓库：\"",
+      "role": "jsx:child",
+      "nextLit": "\"."
+    },
+    {
+      "file": "ui/change-repository-alias/change-repository-alias-dialog.tsx",
+      "src": "Alias",
+      "dst": "别名",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/change-repository-alias/change-repository-alias-dialog.tsx",
+      "src": "This will not affect the original repository name on GitHub.",
+      "dst": "这不会影响 GitHub 上的原始仓库名称。"
+    },
+    {
+      "file": "ui/checkout/confirm-checkout-commit.tsx",
+      "src": "Checkout commit?",
+      "dst": "检出提交？",
+      "prop": "title"
+    },
+    {
+      "file": "ui/checkout/confirm-checkout-commit.tsx",
+      "src": "Checking out a commit will create a detached HEAD, and you will no longer be on any branch. Are you sure you want to checkout this commit?",
+      "dst": "检出提交将创建分离头指针 (Detached HEAD)，你将不再位于任何分支上。确定要检出此提交吗？"
+    },
+    {
+      "file": "ui/checkout/confirm-checkout-commit.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/checkout/confirm-checkout-commit.tsx",
+      "src": "Checkout",
+      "dst": "检出",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/choose-fork-settings/choose-fork-settings-dialog.tsx",
+      "src": "To contribute to the parent project",
+      "dst": "为父项目做出贡献",
+      "prop": "title"
+    },
+    {
+      "file": "ui/choose-fork-settings/choose-fork-settings-dialog.tsx",
+      "src": "We will help you contribute to the",
+      "dst": "我们将帮助你向",
+      "role": "jsx:child",
+      "nextLit": "repository"
+    },
+    {
+      "file": "ui/choose-fork-settings/choose-fork-settings-dialog.tsx",
+      "src": "repository",
+      "dst": "仓库贡献代码",
+      "role": "jsx:child",
+      "prevLit": "We will help you contribute to the"
+    },
+    {
+      "file": "ui/choose-fork-settings/choose-fork-settings-dialog.tsx",
+      "src": "For my own purposes",
+      "dst": "仅用于个人用途",
+      "prop": "title"
+    },
+    {
+      "file": "ui/choose-fork-settings/choose-fork-settings-dialog.tsx",
+      "src": "How are you planning to use this fork?",
+      "dst": "你打算如何使用此 Fork？",
+      "prop": "title"
+    },
+    {
+      "file": "ui/choose-fork-settings/choose-fork-settings-dialog.tsx",
+      "src": "This repository is a fork. How do you plan to use it?",
+      "dst": "此仓库是一个 Fork（派生）。你打算如何使用它？",
+      "prop": "label"
+    },
+    {
+      "file": "ui/choose-fork-settings/choose-fork-settings-dialog.tsx",
+      "src": "Continue",
+      "dst": "继续",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/cli-action/test-cli-action-dialog.tsx",
+      "src": "Dispatch CLI Action",
+      "dst": "派发 CLI 操作",
+      "prop": "title"
+    },
+    {
+      "file": "ui/cli-action/test-cli-action-dialog.tsx",
+      "src": "Open repository",
+      "dst": "打开仓库"
+    },
+    {
+      "file": "ui/cli-action/test-cli-action-dialog.tsx",
+      "src": "Clone URL",
+      "dst": "克隆 URL"
+    },
+    {
+      "file": "ui/cli-action/test-cli-action-dialog.tsx",
+      "src": "Dispatch",
+      "dst": "派发",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/cli-action/test-cli-action-dialog.tsx",
+      "src": "Path",
+      "dst": "路径",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/cli-action/test-cli-action-dialog.tsx",
+      "src": "Branch (optional)",
+      "dst": "分支（可选）",
+      "prop": "label"
+    },
+    {
+      "file": "ui/cli-installed/cli-installed.tsx",
+      "src": "Command line tool installed",
+      "dst": "命令行工具已安装",
+      "prop": "title"
+    },
+    {
+      "file": "ui/cli-installed/cli-installed.tsx",
+      "src": "The command line tool has been installed at",
+      "dst": "命令行工具已安装到",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/cli-installed/cli-installed.tsx",
+      "src": "Ok",
+      "dst": "确定",
+      "prop": "buttonText",
+      "role": "prop:buttonText"
+    },
+    {
+      "file": "ui/cloning-repository.tsx",
+      "src": "Cloning ",
+      "dst": "正在克隆 "
+    },
+    {
+      "file": "ui/commit-progress/commit-progress.tsx",
+      "src": "Committing changes",
+      "dst": "正在提交更改",
+      "prop": "title"
+    },
+    {
+      "file": "ui/commit-progress/commit-progress.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/copy-button.tsx",
+      "src": "Copied!",
+      "dst": "已复制！"
+    },
+    {
+      "file": "ui/dialog/default-dialog-footer.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/dialog/header.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/dialog/ok-cancel-button-group.tsx",
+      "src": "Ok",
+      "dst": "确定",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/dialog/ok-cancel-button-group.tsx",
+      "src": "Cancel",
+      "dst": "取消"
+    },
+    {
+      "file": "ui/editor/editor-error.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/editor/editor-error.tsx",
+      "src": "Open options",
+      "dst": "打开选项",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/editor/editor-error.tsx",
+      "src": "Unable to open external editor",
+      "dst": "无法打开外部编辑器",
+      "prop": "title"
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": "Do you want to fork this repository?",
+      "dst": "是否要 Fork 此仓库？",
+      "prop": "title"
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": "It looks like you don’t have write access to ",
+      "dst": "你似乎没有 ",
+      "role": "jsx:child",
+      "nextLit": ". If you should, please check with a repository administrator."
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": ". If you should, please check with a repository administrator.",
+      "dst": " 的写入权限。如果你本应拥有该权限，请向仓库管理员确认。",
+      "role": "jsx:child",
+      "prevLit": "It looks like you don’t have write access to "
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": " Do you want to create a fork of this repository at ",
+      "dst": " 是否要在 ",
+      "role": "jsx:child",
+      "nextLit": " to continue?"
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": " to continue?",
+      "dst": " 创建此仓库的 Fork（派生）以继续？",
+      "role": "jsx:child",
+      "prevLit": " Do you want to create a fork of this repository at "
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": "Fork this repository",
+      "dst": "Fork 此仓库",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": "You can try ",
+      "dst": "你可以尝试",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": "creating the fork manually on GitHub",
+      "dst": "在 GitHub 上手动创建 Fork"
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": "Creating your fork ",
+      "dst": "创建你的 Fork ",
+      "role": "jsx:child",
+      "nextLit": " failed. "
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": " failed. ",
+      "dst": " 失败。",
+      "role": "jsx:child",
+      "prevLit": "Creating your fork "
+    },
+    {
+      "file": "ui/forks/create-fork-dialog.tsx",
+      "src": "Error details",
+      "dst": "错误详情"
+    },
+    {
+      "file": "ui/generate-commit-message/generate-commit-message-override-warning.tsx",
+      "src": "Commit message override",
+      "dst": "覆盖提交消息",
+      "prop": "title"
+    },
+    {
+      "file": "ui/generate-commit-message/generate-commit-message-override-warning.tsx",
+      "src": "The commit message you have entered will be overridden by the generated commit message.",
+      "dst": "你已输入的提交消息将被生成的提交消息覆盖。"
+    },
+    {
+      "file": "ui/generate-commit-message/generate-commit-message-override-warning.tsx",
+      "src": "Tip: You can use",
+      "dst": "提示：你可以使用",
+      "role": "jsx:child",
+      "nextLit": "to customize how commit messages are generated."
+    },
+    {
+      "file": "ui/generate-commit-message/generate-commit-message-override-warning.tsx",
+      "src": "Copilot Instructions",
+      "dst": "Copilot 指令"
+    },
+    {
+      "file": "ui/generate-commit-message/generate-commit-message-override-warning.tsx",
+      "src": "to customize how commit messages are generated.",
+      "dst": "来自定义提交消息的生成方式。",
+      "role": "jsx:child",
+      "prevLit": "Tip: You can use"
+    },
+    {
+      "file": "ui/generate-commit-message/generate-commit-message-override-warning.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/generate-commit-message/generate-commit-message-override-warning.tsx",
+      "src": "Override",
+      "dst": "覆盖",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/generic-git-auth/generic-git-auth.tsx",
+      "src": "Authentication failed",
+      "dst": "身份验证失败",
+      "prop": "title"
+    },
+    {
+      "file": "ui/generic-git-auth/generic-git-auth.tsx",
+      "src": "We were unable to authenticate with",
+      "dst": "无法对",
+      "role": "jsx:child",
+      "nextLit": ". Please enter"
+    },
+    {
+      "file": "ui/generic-git-auth/generic-git-auth.tsx",
+      "src": ". Please enter",
+      "dst": " 进行身份验证。请输入",
+      "role": "jsx:child",
+      "prevLit": "We were unable to authenticate with",
+      "nextLit": "to try again."
+    },
+    {
+      "file": "ui/generic-git-auth/generic-git-auth.tsx",
+      "src": "the password for the user ",
+      "dst": "以下用户的密码：",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/generic-git-auth/generic-git-auth.tsx",
+      "src": "your username and password",
+      "dst": "你的用户名和密码",
+      "role": "jsx:child",
+      "prevLit": ". Please enter",
+      "nextLit": "to try again."
+    },
+    {
+      "file": "ui/generic-git-auth/generic-git-auth.tsx",
+      "src": "to try again.",
+      "dst": "以重试。",
+      "role": "jsx:child",
+      "prevLit": ". Please enter"
+    },
+    {
+      "file": "ui/generic-git-auth/generic-git-auth.tsx",
+      "src": "Username",
+      "dst": "用户名",
+      "prop": "label"
+    },
+    {
+      "file": "ui/generic-git-auth/generic-git-auth.tsx",
+      "src": "Password",
+      "dst": "密码",
+      "prop": "label"
+    },
+    {
+      "file": "ui/generic-git-auth/generic-git-auth.tsx",
+      "src": "Depending on your repository's hosting service, you might need to use a Personal Access Token (PAT) as your password. Learn more about creating a PAT in our",
+      "dst": "根据你所使用的仓库托管服务，你可能需要使用个人访问令牌 (PAT) 作为密码。有关创建 PAT 的更多信息，请参阅我们的",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/generic-git-auth/generic-git-auth.tsx",
+      "src": "integration docs",
+      "dst": "集成文档"
+    },
+    {
+      "file": "ui/hook-failed/hook-failed.tsx",
+      "src": "The ",
+      "dst": "Git 钩子 ",
+      "role": "jsx:child",
+      "nextLit": " hook failed. What would you like to do?"
+    },
+    {
+      "file": "ui/hook-failed/hook-failed.tsx",
+      "src": " hook failed. What would you like to do?",
+      "dst": " 执行失败。你要如何处理？",
+      "role": "jsx:child",
+      "prevLit": "The "
+    },
+    {
+      "file": "ui/hook-failed/hook-failed.tsx",
+      "src": "Ignore and Continue",
+      "dst": "忽略并继续",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/hook-failed/hook-failed.tsx",
+      "src": "Abort",
+      "dst": "中止",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/install-git/install.tsx",
+      "src": "Unable to locate Git",
+      "dst": "无法找到 Git",
+      "prop": "title"
+    },
+    {
+      "file": "ui/install-git/install.tsx",
+      "src": "We were unable to locate Git on your system. This means you won't be able to execute any Git commands in the",
+      "dst": "我们在你的系统中未找到 Git。这意味着你将无法在",
+      "role": "jsx:child",
+      "nextLit": "command prompt"
+    },
+    {
+      "file": "ui/install-git/install.tsx",
+      "src": "command prompt",
+      "dst": "命令提示符中执行任何 Git 命令",
+      "role": "jsx:child",
+      "prevLit": "We were unable to locate Git on your system. This means you won't be able to execute any Git commands in the",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/install-git/install.tsx",
+      "src": "To help you get Git installed and configured for your operating system, we have some external resources available.",
+      "dst": "为了帮助你在当前操作系统上安装和配置 Git，我们提供了一些外部参考资源。"
+    },
+    {
+      "file": "ui/install-git/install.tsx",
+      "src": "Open without Git",
+      "dst": "不使用 Git 打开",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/install-git/install.tsx",
+      "src": "Install Git",
+      "dst": "安装 Git",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/installing-update/installing-update.tsx",
+      "src": "Installing update…",
+      "dst": "正在安装更新…",
+      "prop": "title"
+    },
+    {
+      "file": "ui/installing-update/installing-update.tsx",
+      "src": "Do not close GitHub Desktop while the update is in progress. Closing now may break your installation.",
+      "dst": "更新进行期间请勿关闭 GitHub Desktop。现在关闭可能会损坏安装。"
+    },
+    {
+      "file": "ui/installing-update/installing-update.tsx",
+      "src": "Quit anyway",
+      "dst": "仍然退出",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/invalidated-token/invalidated-token.tsx",
+      "src": "Invalidated account token",
+      "dst": "账户令牌已失效",
+      "prop": "title"
+    },
+    {
+      "file": "ui/invalidated-token/invalidated-token.tsx",
+      "src": "Your account token is no longer valid and you have been signed out from your ",
+      "dst": "你的账户令牌已失效，你已退出登录 ",
+      "role": "jsx:child",
+      "nextLit": " account on"
+    },
+    {
+      "file": "ui/invalidated-token/invalidated-token.tsx",
+      "src": " account on",
+      "dst": " 账户，所属服务为",
+      "role": "jsx:child",
+      "prevLit": "Your account token is no longer valid and you have been signed out from your ",
+      "nextLit": ". Do you want to sign in again?"
+    },
+    {
+      "file": "ui/invalidated-token/invalidated-token.tsx",
+      "src": ". Do you want to sign in again?",
+      "dst": "。是否要重新登录？",
+      "role": "jsx:child",
+      "prevLit": " account on"
+    },
+    {
+      "file": "ui/invalidated-token/invalidated-token.tsx",
+      "src": "Yes",
+      "dst": "是",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/invalidated-token/invalidated-token.tsx",
+      "src": "No",
+      "dst": "否",
+      "prop": "cancelButtonText",
+      "role": "prop:cancelButtonText"
+    },
+    {
+      "file": "ui/lib/augmented-filter-list.tsx",
+      "src": "Filter",
+      "dst": "筛选",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/lib/augmented-filter-list.tsx",
+      "src": "result",
+      "dst": "个结果",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lib/augmented-filter-list.tsx",
+      "src": "results",
+      "dst": "个结果",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lib/authentication-form.tsx",
+      "src": "Your browser will redirect you back to GitHub Desktop once you've signed in. If your browser asks for your permission to launch GitHub Desktop please allow it to.",
+      "dst": "登录完成后，浏览器会将你重定向回 GitHub Desktop。如果浏览器请求允许启动 GitHub Desktop，请点击允许。"
+    },
+    {
+      "file": "ui/lib/authentication-form.tsx",
+      "src": "Sign in using your browser",
+      "dst": "使用浏览器登录"
+    },
+    {
+      "file": "ui/lib/author-input/author-handle.tsx",
+      "src": "press backspace or delete to remove",
+      "dst": "按 Backspace 或 Delete 键移除"
+    },
+    {
+      "file": "ui/lib/author-input/author-handle.tsx",
+      "src": "user not found",
+      "dst": "未找到用户"
+    },
+    {
+      "file": "ui/lib/author-input/author-handle.tsx",
+      "src": "searching",
+      "dst": "正在搜索"
+    },
+    {
+      "file": "ui/lib/author-input/author-input.tsx",
+      "src": "Co-Authors ",
+      "dst": "共同作者 "
+    },
+    {
+      "file": "ui/lib/author-input/author-input.tsx",
+      "src": "@username",
+      "dst": "@用户名",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/lib/avatar.tsx",
+      "src": "Unknown user",
+      "dst": "未知用户"
+    },
+    {
+      "file": "ui/lib/avatar.tsx",
+      "src": "Avatar for unknown user",
+      "dst": "未知用户的头像"
+    },
+    {
+      "file": "ui/lib/branch-name-warnings.tsx",
+      "src": "This branch is tracking ",
+      "dst": "此分支正在跟踪 ",
+      "role": "jsx:child",
+      "nextLit": " and renaming this branch will not change the branch name on the remote."
+    },
+    {
+      "file": "ui/lib/branch-name-warnings.tsx",
+      "src": " and renaming this branch will not change the branch name on the remote.",
+      "dst": "，重命名此分支不会更改远程分支名称。",
+      "role": "jsx:child",
+      "prevLit": "This branch is tracking "
+    },
+    {
+      "file": "ui/lib/branch-name-warnings.tsx",
+      "src": "A branch named ",
+      "dst": "名为 ",
+      "role": "jsx:child",
+      "nextLit": " already exists on the remote."
+    },
+    {
+      "file": "ui/lib/branch-name-warnings.tsx",
+      "src": " already exists on the remote.",
+      "dst": " 的分支已存在于远程仓库中。",
+      "role": "jsx:child",
+      "prevLit": "A branch named "
+    },
+    {
+      "file": "ui/lib/commit-attribution.tsx",
+      "src": " people",
+      "dst": " 人",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/lib/config-lock-file-exists.tsx",
+      "src": "Failed to update Git configuration file. A lock file already exists at",
+      "dst": "无法更新 Git 配置文件。锁定文件已存在于",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/lib/config-lock-file-exists.tsx",
+      "src": "This can happen if another tool is currently modifying the Git configuration or if a Git process has terminated earlier without cleaning up the lock file. Do you want to",
+      "dst": "如果另一个工具正在修改 Git 配置，或者之前的 Git 进程异常终止而未清理锁定文件，就可能会发生这种情况。是否要",
+      "role": "jsx:child",
+      "nextLit": "and try again?"
+    },
+    {
+      "file": "ui/lib/config-lock-file-exists.tsx",
+      "src": "delete the lock file",
+      "dst": "删除锁定文件"
+    },
+    {
+      "file": "ui/lib/config-lock-file-exists.tsx",
+      "src": "and try again?",
+      "dst": "并重试？",
+      "role": "jsx:child",
+      "prevLit": "This can happen if another tool is currently modifying the Git configuration or if a Git process has terminated earlier without cleaning up the lock file. Do you want to"
+    },
+    {
+      "file": "ui/lib/configure-git-user.tsx",
+      "src": "Fix all the things",
+      "dst": "修复所有问题"
+    },
+    {
+      "file": "ui/lib/configure-git-user.tsx",
+      "src": "Example commit",
+      "dst": "示例提交"
+    },
+    {
+      "file": "ui/lib/configure-git-user.tsx",
+      "src": "Configure manually",
+      "dst": "手动配置",
+      "prop": "label"
+    },
+    {
+      "file": "ui/lib/configure-git-user.tsx",
+      "src": "Email",
+      "dst": "邮箱",
+      "prop": "label"
+    },
+    {
+      "file": "ui/lib/configure-git-user.tsx",
+      "src": "Name",
+      "dst": "名称",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/lib/configure-git-user.tsx",
+      "src": "Your Name",
+      "dst": "你的名称",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/lib/configure-git-user.tsx",
+      "src": "Save",
+      "dst": "保存",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/lib/conflicts/render-functions.tsx",
+      "src": "1 conflicted file",
+      "dst": "1 个冲突文件"
+    },
+    {
+      "file": "ui/lib/conflicts/render-functions.tsx",
+      "src": "All conflicts resolved",
+      "dst": "所有冲突已解决"
+    },
+    {
+      "file": "ui/lib/conflicts/render-functions.tsx",
+      "src": "Open in command line,",
+      "dst": "在命令行中打开，"
+    },
+    {
+      "file": "ui/lib/conflicts/render-functions.tsx",
+      "src": "your tool of choice, or close to resolve manually.",
+      "dst": "使用你偏好的工具，或关闭此窗口手动解决。"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "No conflicts remaining",
+      "dst": "已无剩余冲突"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "Undo",
+      "dst": "撤销",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "target branch",
+      "dst": "目标分支"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "Resolve",
+      "dst": "解决"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "1 conflict",
+      "dst": "1 个冲突"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "File resolution options",
+      "dst": "文件冲突解决选项",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "editor",
+      "dst": "编辑器"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "No editor configured in Options > Advanced",
+      "dst": "未在“选项 > 高级”中配置编辑器"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "Manual conflict",
+      "dst": "需手动解决的冲突"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Copy file path",
+      "dst": "复制文件路径"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Copy relative file path",
+      "dst": "复制相对文件路径"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Copy paths",
+      "dst": "复制路径"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Copy relative paths",
+      "dst": "复制相对路径"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Open in external editor",
+      "dst": "在外部编辑器中打开"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Open in shell",
+      "dst": "在终端中打开"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Show in Explorer",
+      "dst": "在文件资源管理器中显示"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Recycle Bin",
+      "dst": "回收站"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Open with default program",
+      "dst": "使用默认程序打开"
+    },
+    {
+      "file": "ui/lib/enterprise-server-confirmation.tsx",
+      "src": "Git is requesting permission to sign in to this server:",
+      "dst": "Git 正在请求登录以下服务器的权限："
+    },
+    {
+      "file": "ui/lib/enterprise-server-confirmation.tsx",
+      "src": "Only continue if you recognize and trust this server.",
+      "dst": "仅在你识别并信任此服务器时继续。"
+    },
+    {
+      "file": "ui/lib/enterprise-server-confirmation.tsx",
+      "src": "Confirm this address appears in your browser. Otherwise, cancel and contact your repository administrator.",
+      "dst": "请确认此地址与浏览器中显示的地址一致。否则，请取消并联系你的仓库管理员。"
+    },
+    {
+      "file": "ui/lib/enterprise-server-entry.tsx",
+      "src": "Enterprise address",
+      "dst": "Enterprise 地址",
+      "prop": "label"
+    },
+    {
+      "file": "ui/lib/enterprise-server-entry.tsx",
+      "src": " Continue",
+      "dst": " 继续"
+    },
+    {
+      "file": "ui/lib/enterprise-validate-url.ts",
+      "src": "Unknown address",
+      "dst": "未知地址"
+    },
+    {
+      "file": "ui/lib/enterprise-validate-url.ts",
+      "src": "Invalid URL",
+      "dst": "无效的 URL"
+    },
+    {
+      "file": "ui/lib/enterprise-validate-url.ts",
+      "src": "Invalid protocol",
+      "dst": "无效的协议"
+    },
+    {
+      "file": "ui/lib/git-config-user-form.tsx",
+      "src": "Other",
+      "dst": "其他",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lib/git-config-user-form.tsx",
+      "src": "Name",
+      "dst": "名称",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/lib/git-config-user-form.tsx",
+      "src": "Email",
+      "dst": "邮箱",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/lib/git-config-user-form.tsx",
+      "src": "Email",
+      "dst": "邮箱",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lib/git-email-not-found-warning.tsx",
+      "src": "Learn more about commit attribution",
+      "dst": "详细了解提交归属",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/lib/git-email-not-found-warning.tsx",
+      "src": "Learn more.",
+      "dst": "了解更多。"
+    },
+    {
+      "file": "ui/lib/git-email-not-found-warning.tsx",
+      "src": "matches",
+      "dst": "匹配",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lib/git-email-not-found-warning.tsx",
+      "src": "does not match",
+      "dst": "不匹配",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lib/git-email-not-found-warning.tsx",
+      "src": "Your commits will be wrongly attributed. ",
+      "dst": "你的提交将被错误地归属。"
+    },
+    {
+      "file": "ui/lib/git-email-not-found-warning.tsx",
+      "src": "either of your GitHub.com nor GitHub Enterprise accounts",
+      "dst": "你的 GitHub.com 或 GitHub Enterprise 账户"
+    },
+    {
+      "file": "ui/lib/identifier-rules.ts",
+      "src": "Name is invalid, it consists only of disallowed characters.",
+      "dst": "名称无效，仅包含不允许的字符。"
+    },
+    {
+      "file": "ui/lib/password-text-box.tsx",
+      "src": "Toggle password visibility",
+      "dst": "切换密码可见性",
+      "prop": "ariaLabel",
+      "role": "prop:ariaLabel"
+    },
+    {
+      "file": "ui/lib/password-text-box.tsx",
+      "src": "Toggle password visibility",
+      "dst": "切换密码可见性",
+      "prop": "tooltip",
+      "role": "prop:tooltip"
+    },
+    {
+      "file": "ui/lib/popover-dropdown.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/lib/ref-name-text-box.tsx",
+      "src": " is not a valid name.",
+      "dst": " 不是有效的名称。"
+    },
+    {
+      "file": "ui/lib/ref-name-text-box.tsx",
+      "src": "created ",
+      "dst": "创建",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lib/ref-name-text-box.tsx",
+      "src": "Will be ",
+      "dst": "将",
+      "role": "jsx:child",
+      "nextLit": " as"
+    },
+    {
+      "file": "ui/lib/ref-name-text-box.tsx",
+      "src": "created",
+      "dst": "创建",
+      "role": "jsx:child",
+      "prevLit": "Will be ",
+      "nextLit": " as"
+    },
+    {
+      "file": "ui/lib/ref-name-text-box.tsx",
+      "src": " as",
+      "dst": "为",
+      "role": "jsx:child",
+      "prevLit": "Will be ",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/lib/ref-name-text-box.tsx",
+      "src": "Spaces and invalid characters have been replaced by hyphens.",
+      "dst": "空格和无效字符已替换为连字符。"
+    },
+    {
+      "file": "ui/lib/repository-path.tsx",
+      "src": "Will be created as ",
+      "dst": "将创建为 "
+    },
+    {
+      "file": "ui/lib/repository-path.tsx",
+      "src": "Invalid characters have been replaced by hyphens.",
+      "dst": "无效字符已替换为连字符。"
+    },
+    {
+      "file": "ui/lib/repository-path.tsx",
+      "src": "Name",
+      "dst": "名称",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/lib/repository-path.tsx",
+      "src": "name",
+      "dst": "名称",
+      "prop": "placeholder",
+      "role": "prop:placeholder"
+    },
+    {
+      "file": "ui/lib/repository-path.tsx",
+      "src": "Local path",
+      "dst": "本地路径",
+      "prop": "label"
+    },
+    {
+      "file": "ui/lib/repository-path.tsx",
+      "src": "path",
+      "dst": "路径",
+      "prop": "placeholder",
+      "role": "prop:placeholder"
+    },
+    {
+      "file": "ui/lib/repository-path.tsx",
+      "src": "Choose…",
+      "dst": "选择…"
+    },
+    {
+      "file": "ui/lib/section-filter-list.tsx",
+      "src": "Filter",
+      "dst": "筛选",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/lib/section-filter-list.tsx",
+      "src": "result",
+      "dst": "个结果",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lib/section-filter-list.tsx",
+      "src": "results",
+      "dst": "个结果",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lib/text-box.tsx",
+      "src": "Clear",
+      "dst": "清除",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/lib/text-box.tsx",
+      "src": "Input cleared",
+      "dst": "已清除输入",
+      "prop": "message"
+    },
+    {
+      "file": "ui/lib/update-branch.ts",
+      "src": "Create a merge commit",
+      "dst": "创建合并提交",
+      "prop": "label"
+    },
+    {
+      "file": "ui/lib/update-branch.ts",
+      "src": "The commits from the selected branch will be added to the current branch via a merge commit.",
+      "dst": "所选分支上的提交将通过合并提交添加到当前分支。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/lib/update-branch.ts",
+      "src": "Squash and merge",
+      "dst": "压缩并合并",
+      "prop": "label"
+    },
+    {
+      "file": "ui/lib/update-branch.ts",
+      "src": "The commits in the selected branch will be combined into one commit in the current branch.",
+      "dst": "所选分支中的提交将被合并为一个提交并添加到当前分支。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/lib/update-branch.ts",
+      "src": "Rebase",
+      "dst": "变基",
+      "prop": "label"
+    },
+    {
+      "file": "ui/lib/update-branch.ts",
+      "src": "The commits from the selected branch will be rebased and added to the current branch.",
+      "dst": "所选分支上的提交将被变基并添加到当前分支。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/move-to-applications-folder.tsx",
+      "src": "Move GitHub Desktop to the Applications folder?",
+      "dst": "要将 GitHub Desktop 移动到“应用程序”文件夹吗？",
+      "prop": "title"
+    },
+    {
+      "file": "ui/move-to-applications-folder.tsx",
+      "src": "We've detected that you're not running GitHub Desktop from the Applications folder of your machine. This could cause problems with the app, including impacting your ability to sign in.",
+      "dst": "检测到你当前未从本机的“应用程序”文件夹运行 GitHub Desktop。这可能会导致应用出现问题，包括影响你的登录功能。"
+    },
+    {
+      "file": "ui/move-to-applications-folder.tsx",
+      "src": "Do you want to move GitHub Desktop to the Applications folder now? This will also restart the app.",
+      "dst": "是否立即将 GitHub Desktop 移动到“应用程序”文件夹？此操作还会重启应用。"
+    },
+    {
+      "file": "ui/move-to-applications-folder.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/move-to-applications-folder.tsx",
+      "src": "Move and Restart",
+      "dst": "移动并重启",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/move-to-applications-folder.tsx",
+      "src": "This will move GitHub Desktop to the Applications folder in your machine and restart the app.",
+      "dst": "这会将 GitHub Desktop 移动到本机的“应用程序”文件夹并重启应用。",
+      "prop": "okButtonTitle"
+    },
+    {
+      "file": "ui/move-to-applications-folder.tsx",
+      "src": "Not Now",
+      "dst": "暂不",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/no-repositories/create-tutorial-repository-dialog.tsx",
+      "src": "Start tutorial",
+      "dst": "开始教程",
+      "prop": "title"
+    },
+    {
+      "file": "ui/no-repositories/create-tutorial-repository-dialog.tsx",
+      "src": "This will create a repository on your local machine, and push it to your account ",
+      "dst": "这将在你的本地计算机上创建一个仓库，并将其推送到你的 ",
+      "role": "jsx:child",
+      "nextLit": " on"
+    },
+    {
+      "file": "ui/no-repositories/create-tutorial-repository-dialog.tsx",
+      "src": " on",
+      "dst": " 账户，位于",
+      "role": "jsx:child",
+      "prevLit": "This will create a repository on your local machine, and push it to your account ",
+      "nextLit": ". This repository will only be visible to you, and not visible publicly."
+    },
+    {
+      "file": "ui/no-repositories/create-tutorial-repository-dialog.tsx",
+      "src": ". This repository will only be visible to you, and not visible publicly.",
+      "dst": "。此仓库仅对你可见，不会公开。",
+      "role": "jsx:child",
+      "prevLit": " on"
+    },
+    {
+      "file": "ui/no-repositories/create-tutorial-repository-dialog.tsx",
+      "src": "Continue",
+      "dst": "继续",
+      "prop": "okButtonText"
+    }
+  ],
+  "skip": [
+    {
+      "file": "ui/about/about.tsx",
+      "src": "static/windows-logo-64x64@2x.png",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "Dialog_about",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/about/about.tsx",
+      "src": "GitHub Desktop",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/accessibility/aria-live-container.tsx",
+      "src": "polite",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/accessibility/aria-live-container.tsx",
+      "src": "true",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/account-picker.tsx",
+      "src": "GitHub.com",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/account-picker.tsx",
+      "src": "accounts",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/acknowledgements/acknowledgements.tsx",
+      "src": "GitHub Desktop",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/acknowledgements/acknowledgements.tsx",
+      "src": "GitHub",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/app-menu/app-menu-bar-button.tsx",
+      "src": "open",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app-menu/app-menu-bar-button.tsx",
+      "src": "closed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app-menu/app-menu-bar-button.tsx",
+      "src": "menuitem",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/app-menu/app-menu-bar-button.tsx",
+      "src": "menu",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/app-menu/app-menu-bar.tsx",
+      "src": "previous",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app-menu/app-menu-bar.tsx",
+      "src": "next",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app-menu/menu-list-item.tsx",
+      "src": "menuitemradio",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/app-menu/menu-list-item.tsx",
+      "src": "menuitem",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/app-menu/menu-pane.tsx",
+      "src": "down",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app-menu/menu-pane.tsx",
+      "src": "first",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app-menu/menu-pane.tsx",
+      "src": "last",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/app-menu/menu-pane.tsx",
+      "src": "Unsupported key",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/app-theme.tsx",
+      "src": "dark",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/app-theme.tsx",
+      "src": "light",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/banners/banner.tsx",
+      "src": "banner",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/banners/open-thank-you-card.tsx",
+      "src": ":tada:",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/banners/open-thank-you-card.tsx",
+      "src": ":sob:",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": "true",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/banners/update-available.tsx",
+      "src": ":tada:",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/cli-action/test-cli-action-dialog.tsx",
+      "src": "URL",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/cli-action/test-cli-action-dialog.tsx",
+      "src": "main",
+      "reason": "git-arg"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": "input:not([type=hidden]):not(:disabled):not([tabindex=\"-1\"])",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": "textarea:not(:disabled):not([tabindex=\"-1\"])",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": "button:not(:disabled):not([tabindex=\"-1\"])",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": "[tabindex]:not(:disabled):not([tabindex=\"-1\"])",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": ":not([type=button])",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": ":not([type=submit])",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": ":not([type=reset])",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": ":not([type=hidden])",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": ":not([type=radio])",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/dialog/ok-cancel-button-group.tsx",
+      "src": "submit",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/dialog/ok-cancel-button-group.tsx",
+      "src": "reset",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Tip is not in a valid state, which is required to start the rebase flow",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Rebase",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Tip is not in a valid state, which is required to start the cherry-pick flow.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Reorder",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Squash",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "processMultiCommitOperationRebaseResult was invoked (which means Desktop went into a conflicts-found state) but the branch was already up-to-date, so there couldn't be any conflicts at all",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Tip is not in a valid state, which is required to start the merge operation",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Tip is not in a valid state, which is required to initialize the merge operation",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/donut.tsx",
+      "src": "M",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/donut.tsx",
+      "src": "A",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/donut.tsx",
+      "src": "L",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/index.tsx",
+      "src": "true",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/index.tsx",
+      "src": "Unknown",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/index.tsx",
+      "src": "ResizeObserver loop completed with undelivered notifications.",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/index.tsx",
+      "src": "GitHubUserDatabase",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/index.tsx",
+      "src": "Database",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/index.tsx",
+      "src": "PullRequestDatabase",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/app-proxy.ts",
+      "src": "GitHub Desktop",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/app-proxy.ts",
+      "src": "documents",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/app-proxy.ts",
+      "src": "home",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/application-theme.ts",
+      "src": "light",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/application-theme.ts",
+      "src": "dark",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/application-theme.ts",
+      "src": "system",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/application-theme.ts",
+      "src": "theme",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/augmented-filter-list.tsx",
+      "src": "down",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/author-input/author-handle.tsx",
+      "src": "handle",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/author-input/author-handle.tsx",
+      "src": "true",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/author-input/author-handle.tsx",
+      "src": "icon",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/author-input/author-input.tsx",
+      "src": "polite",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/author-input/author-input.tsx",
+      "src": "true",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/author-input/author-input.tsx",
+      "src": "back",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/author-input/author-input.tsx",
+      "src": "forward",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/avatar.tsx",
+      "src": "Avatar tokens are only available for ghe.com",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/avatar.tsx",
+      "src": "No account found for endpoint",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/avatar.tsx",
+      "src": "Avatar token missing",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/avatar.tsx",
+      "src": "minutes",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/avatar.tsx",
+      "src": "Avatar URL already resolved or endpoint is missing",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/avatar.tsx",
+      "src": "Email does not appear to be a bot email",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/avatar.tsx",
+      "src": "No avatar url returned from API",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/button.tsx",
+      "src": "true",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/bytes.ts",
+      "src": "B",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/bytes.ts",
+      "src": "KiB",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/bytes.ts",
+      "src": "MiB",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/bytes.ts",
+      "src": "GiB",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/bytes.ts",
+      "src": "TiB",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/bytes.ts",
+      "src": "PiB",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/bytes.ts",
+      "src": "EiB",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/bytes.ts",
+      "src": "ZiB",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/bytes.ts",
+      "src": "YiB",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/checkbox.tsx",
+      "src": "On",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/checkbox.tsx",
+      "src": "Off",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/checkbox.tsx",
+      "src": "Mixed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/configure-git-user.tsx",
+      "src": " Enterprise",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/configure-git-user.tsx",
+      "src": "your-email@example.com",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "menu",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Xs",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "S1",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Vk",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "Fb",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/context-menu.ts",
+      "src": "EX",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/git-config-user-form.tsx",
+      "src": "(GitHub.com)",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/git-config-user-form.tsx",
+      "src": "(GitHub Enterprise)",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/git-email-not-found-warning.tsx",
+      "src": "GitHub",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/git-email-not-found-warning.tsx",
+      "src": "GitHub Enterprise",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/lib/highlight-text.tsx",
+      "src": "mark",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/highlight-text.tsx",
+      "src": "span",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/input-description/input-description.tsx",
+      "src": "Caption",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/input-description/input-description.tsx",
+      "src": "Warning",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/input-description/input-description.tsx",
+      "src": "Error",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/input-description/input-description.tsx",
+      "src": "alert",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/link-button.tsx",
+      "src": "button",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/list/list-item-insertion-overlay.tsx",
+      "src": "None",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/list-item-insertion-overlay.tsx",
+      "src": "Top",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/list-item-insertion-overlay.tsx",
+      "src": "Bottom",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/list-row.tsx",
+      "src": "ready",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/list-row.tsx",
+      "src": "failed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/list-row.tsx",
+      "src": "focused",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/list.tsx",
+      "src": "hidden",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/list/list.tsx",
+      "src": "true",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/list/list.tsx",
+      "src": "down",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/list.tsx",
+      "src": "Invalid selected rows that contained a negative number passed to List component. This will cause keyboard navigation and focus problems.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/list/list.tsx",
+      "src": "presentation",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/list/list.tsx",
+      "src": "none",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/list/list.tsx",
+      "src": "fake",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/list.tsx",
+      "src": "grid",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/section-list.tsx",
+      "src": "hidden",
+      "reason": "css-or-svg",
+      "prop": "overflowX"
+    },
+    {
+      "file": "ui/lib/list/section-list.tsx",
+      "src": "true",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/list/section-list.tsx",
+      "src": "down",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/section-list.tsx",
+      "src": "presentation",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/list/section-list.tsx",
+      "src": "hidden",
+      "reason": "css-or-svg",
+      "prop": "overflowY"
+    },
+    {
+      "file": "ui/lib/list/section-list.tsx",
+      "src": "Invalid selected rows that contained a negative number passed to SectionList component. This will cause keyboard navigation and focus problems.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/list/section-list.tsx",
+      "src": "none",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/list/section-list.tsx",
+      "src": "fake",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/list/section-list.tsx",
+      "src": "grid",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/object-id.ts",
+      "src": "base64url",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/password-text-box.tsx",
+      "src": "text",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/password-text-box.tsx",
+      "src": "password",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/popover-dropdown.tsx",
+      "src": "dialog",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "top",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "left",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "bottom",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "right",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "shake",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "none",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "bordered",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "balloon",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "fixed",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "Unknown anchor position",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/sandboxed-markdown.tsx",
+      "src": "underline",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/sandboxed-markdown.tsx",
+      "src": "inherit",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/section-filter-list.tsx",
+      "src": "down",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/select.tsx",
+      "src": "unknown",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "test-github.com",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "Could not find executable for 'Command Prompt' at path 'some/invalid/path'.  Please open Options and select an available shell.",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "asdf",
+      "reason": "test-only",
+      "prop": "commonName"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "asfd",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "asd",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "org",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "asdf",
+      "reason": "test-only",
+      "prop": "data"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "asdf",
+      "reason": "test-only",
+      "prop": "fingerprint"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "asdf",
+      "reason": "test-only",
+      "prop": "issuerName"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "asdf",
+      "reason": "test-only",
+      "prop": "serialNumber"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "asdf",
+      "reason": "test-only",
+      "prop": "subjectName"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "Boomtown!",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "Test Error - to use default error handler",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "No repository to test with - check out a repository and try again",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "test/test.md",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "mock/mock.md",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "Test summary",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "Test description",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "No GitHub repository to test with - check out a GitHub repository and try again",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "test/app.tsx",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "test/popup.tsx",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": ".gitub/workflows/test.yml",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "A totally awesome fix that fixes something - #123. Thanks!",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "You can now do this new thing that was added here - #456. Thanks!",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "Test User",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "[New] Added fake thank you dialog",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "kind contributor",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "No GitHub repository to test with - check out a github repo and try again",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/lib/toggletipped-content.tsx",
+      "src": "toggletip",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/toggletipped-content.tsx",
+      "src": "dialog",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/tooltip.tsx",
+      "src": "tooltip",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/tooltip.tsx",
+      "src": "true",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/ui-activity-monitor.ts",
+      "src": "button",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/ui-activity-monitor.ts",
+      "src": "input",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/ui-activity-monitor.ts",
+      "src": "textarea",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/ui-activity-monitor.ts",
+      "src": "label",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/ui-activity-monitor.ts",
+      "src": "option",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/ui-activity-monitor.ts",
+      "src": "menuitem",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/ui-activity-monitor.ts",
+      "src": "tab",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/ui-activity-monitor.ts",
+      "src": "radio",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/update-store.ts",
+      "src": "days",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/lib/vertical-segmented-control/vertical-segmented-control.tsx",
+      "src": "submit",
+      "reason": "api-protocol"
+    }
+  ]
+}

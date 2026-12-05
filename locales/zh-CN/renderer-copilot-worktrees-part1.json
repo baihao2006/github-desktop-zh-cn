@@ -1,0 +1,1812 @@
+{
+  "domain": "renderer-copilot-worktrees-part1",
+  "scoped": [
+    {
+      "file": "lib/assisted-commit/context.ts",
+      "src": "Assisted commit run was replaced",
+      "dst": "智能辅助提交任务已被替换"
+    },
+    {
+      "file": "lib/assisted-commit/context.ts",
+      "src": "Copilot access changed. Sign in to an account with Copilot for Desktop enabled and try again.",
+      "dst": "Copilot 访问权限已更改。请登录已启用 Copilot for Desktop 的账户后重试。"
+    },
+    {
+      "file": "lib/assisted-commit/context.ts",
+      "src": "The selected custom Copilot provider, model, or credential changed. Review Copilot settings and try again.",
+      "dst": "所选的自定义 Copilot 提供商、模型或凭据已更改。请检查 Copilot 设置后重试。"
+    },
+    {
+      "file": "lib/assisted-commit/context.ts",
+      "src": "The selected changes or commit options changed. Review your selection and try again.",
+      "dst": "所选更改或提交选项已发生变化。请检查你的选择后重试。"
+    },
+    {
+      "file": "lib/assisted-commit/context.ts",
+      "src": "Select changes or enable Allow empty commit",
+      "dst": "请选择更改或启用“允许空提交”"
+    },
+    {
+      "file": "lib/assisted-commit/context.ts",
+      "src": "Selected files changed while waiting. Review your selection and try again.",
+      "dst": "等待期间所选文件已更改。请检查所选内容后重试。"
+    },
+    {
+      "file": "lib/assisted-commit/context.ts",
+      "src": "The selected custom Copilot provider or credential changed. Review Copilot settings and try again.",
+      "dst": "所选的自定义 Copilot 提供商或凭据已更改。请检查 Copilot 设置后重试。"
+    },
+    {
+      "file": "lib/assisted-commit/context.ts",
+      "src": "The selected custom Copilot provider or model changed. Review Copilot settings and try again.",
+      "dst": "所选的自定义 Copilot 提供商或模型已更改。请检查 Copilot 设置后重试。"
+    },
+    {
+      "file": "lib/assisted-commit/context.ts",
+      "src": "The selected custom Copilot provider or model changed while reading its credential.",
+      "dst": "读取凭据期间，所选的自定义 Copilot 提供商或模型已更改。"
+    },
+    {
+      "file": "lib/assisted-commit/coordinator.ts",
+      "src": "Finish the current Git operation before starting assisted commits",
+      "dst": "请先完成当前的 Git 操作，再启动智能辅助提交"
+    },
+    {
+      "file": "lib/assisted-commit/coordinator.ts",
+      "src": "Another assisted run uses these working files or shared Git metadata",
+      "dst": "另一个智能辅助提交任务正在使用这些工作文件或共享 Git 元数据"
+    },
+    {
+      "file": "lib/assisted-commit/coordinator.ts",
+      "src": "Assisted commit Git ownership was released",
+      "dst": "智能辅助提交的 Git 所有权已释放"
+    },
+    {
+      "file": "lib/assisted-commit/coordinator.ts",
+      "src": "Assisted commit run settled without an outcome",
+      "dst": "智能辅助提交任务已结束，但未产生结果"
+    },
+    {
+      "file": "lib/assisted-commit/dialogs.ts",
+      "src": "Could not open the assisted commit disclaimer",
+      "dst": "无法打开智能辅助提交免责声明"
+    },
+    {
+      "file": "lib/assisted-commit/dialogs.ts",
+      "src": "Could not open the commit hook failure dialog",
+      "dst": "无法打开提交钩子失败对话框"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "The first-click commit request changed. Review your selection and try again.",
+      "dst": "首次点击的提交请求已更改。请检查所选内容后重试。"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "Selected files changed after the first-click request. Review and reselect current changes.",
+      "dst": "首次点击请求后所选文件已更改。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "Copilot runtime is unavailable. Restart GitHub Desktop or reinstall it before trying assisted commits.",
+      "dst": "Copilot 运行时不可用。请重启或重新安装 GitHub Desktop 后，再尝试智能辅助提交。"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "Assisted commit consent was declined",
+      "dst": "已拒绝智能辅助提交同意提示"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "Sign in to an account with Copilot for Desktop enabled",
+      "dst": "请登录已启用 Copilot for Desktop 的账户"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "A commit hook changed the required Empty commit title",
+      "dst": "提交钩子修改了必需的“Empty commit”标题"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "The created commit message, author or committer does not meet repository rules",
+      "dst": "创建的提交消息、作者或提交者不符合仓库规则"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "The commit author, committer or branch does not meet this repository's rules",
+      "dst": "提交作者、提交者或分支不符合此仓库的规则"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "Completed assisted commit run has no validated plan",
+      "dst": "已完成的智能辅助提交任务没有经过验证的提交方案"
+    },
+    {
+      "file": "lib/assisted-commit/readers.ts",
+      "src": "Assisted commit selection refresh failed",
+      "dst": "智能辅助提交选择刷新失败"
+    },
+    {
+      "file": "lib/assisted-commit/readers.ts",
+      "src": "Could not verify restored assisted selections",
+      "dst": "无法验证已恢复的智能辅助提交所选内容"
+    },
+    {
+      "file": "lib/assisted-commit/readers.ts",
+      "src": "Could not load deferred History",
+      "dst": "无法加载延迟的历史记录"
+    },
+    {
+      "file": "lib/assisted-commit/readers.ts",
+      "src": "Desktop could not present the deferred History error",
+      "dst": "GitHub Desktop 无法显示延迟的历史记录错误"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "Desktop could not present the settled assisted commit error",
+      "dst": "GitHub Desktop 无法显示已结束的智能辅助提交错误"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "Desktop could not present the settled assisted commit changes",
+      "dst": "GitHub Desktop 无法显示已结束的智能辅助提交更改"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "The retained assisted cleanup capability is unavailable",
+      "dst": "保留的智能辅助提交清理功能不可用"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "Assisted commit recovery still needs attention",
+      "dst": "智能辅助提交恢复仍需处理"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "Commits were accepted locally, but Desktop presentation failed",
+      "dst": "提交已在本地生效，但 GitHub Desktop 界面显示失败"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "Selected files changed before the assisted run could start",
+      "dst": "智能辅助提交任务启动前，所选文件已更改"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "Assisted commit failed and recovery needs attention",
+      "dst": "智能辅助提交失败，恢复过程需要处理"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "Assisted commit stopped, but Desktop could not refresh the changes",
+      "dst": "智能辅助提交已停止，但 GitHub Desktop 无法刷新更改"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "Commits were accepted locally, but Desktop could not refresh them",
+      "dst": "提交已在本地生效，但 GitHub Desktop 无法刷新它们"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "Commits were created locally, but their usage statistics could not be recorded",
+      "dst": "提交已在本地创建，但无法记录其使用统计信息"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "Commits were accepted locally, but Desktop notification failed",
+      "dst": "提交已在本地生效，但 GitHub Desktop 通知发送失败"
+    },
+    {
+      "file": "lib/assisted-commit/selection-display.ts",
+      "src": "The original partial diff changed during display refresh. Review and reselect current changes.",
+      "dst": "显示刷新期间原始部分差异已更改。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection-display.ts",
+      "src": "The selected diff changed during refresh. Review and reselect current changes.",
+      "dst": "刷新期间所选差异已更改。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection-display.ts",
+      "src": "Selected files changed while their diff was being verified. Review and reselect current changes.",
+      "dst": "验证差异期间所选文件已更改。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "Restored selected changes no longer match their verified diff. Review and reselect current changes.",
+      "dst": "已恢复的所选更改与已验证的差异不再匹配。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "Restored selected files changed before refresh or commit admission. Review and reselect current changes.",
+      "dst": "在刷新或允许提交前，已恢复的所选文件已更改。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "Restored selected changes changed before manual commit admission. Review and reselect current changes.",
+      "dst": "在允许手动提交前，已恢复的所选更改已发生变化。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "The original partial selection became whole-file selection during refresh. Review and reselect current changes.",
+      "dst": "刷新期间原始部分选择已变为整文件选择。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "The selected partial diff no longer matches its original basis. Review and reselect current changes.",
+      "dst": "所选部分差异与原始基准不再匹配。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "Selected files changed while their selection was being verified. Review and reselect current changes.",
+      "dst": "验证所选内容期间，所选文件已更改。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "Selected files changed while waiting. Retry refresh and reselect current changes.",
+      "dst": "等待期间所选文件已更改。请重试刷新并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "The original partial diff could not be verified. Review and reselect current changes.",
+      "dst": "无法验证原始部分差异。请检查并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "Selected files changed while checking cancellation. Retry refresh and reselect current changes.",
+      "dst": "检查取消状态期间所选文件已更改。请重试刷新并重新选择当前更改。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "Repository or selected files changed during refresh. Retry refresh before committing.",
+      "dst": "刷新期间仓库或所选文件已更改。请在提交前重试刷新。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "HEAD changed while restoring selection. Retry refresh after repository changes stop.",
+      "dst": "恢复所选内容期间 HEAD 已更改。请在仓库更改停止后重试刷新。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "Selected files changed while restoring selection. Retry refresh after editing stops.",
+      "dst": "恢复所选内容期间所选文件已更改。请在停止编辑后重试刷新。"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "The intended branch or HEAD changed before capture. Review the repository and try again.",
+      "dst": "捕获快照前，目标分支或 HEAD 已更改。请检查仓库后重试。"
+    },
+    {
+      "file": "lib/assisted-commit/state.ts",
+      "src": "Assisted commit run was replaced",
+      "dst": "智能辅助提交任务已被替换"
+    },
+    {
+      "file": "lib/assisted-commit/state.ts",
+      "src": "Assisted commit run needs attention",
+      "dst": "智能辅助提交任务需要处理"
+    },
+    {
+      "file": "lib/assisted-commit/state.ts",
+      "src": "Assisted commit failed",
+      "dst": "智能辅助提交失败"
+    },
+    {
+      "file": "lib/assisted-commit/state.ts",
+      "src": "Finish or cancel the assisted commit run before changing this repository",
+      "dst": "更改此仓库前，请先完成或取消当前的智能辅助提交任务"
+    },
+    {
+      "file": "lib/assisted-commit/state.ts",
+      "src": "Assisted commit selections are still being verified",
+      "dst": "仍在验证智能辅助提交的所选内容"
+    },
+    {
+      "file": "lib/assisted-commit/state.ts",
+      "src": "An assisted commit run depends on files or Git metadata in this directory",
+      "dst": "当前智能辅助提交任务依赖于此目录中的文件或 Git 元数据"
+    },
+    {
+      "file": "lib/copilot-app/index.ts",
+      "src": "The command could not be completed.",
+      "dst": "无法完成该命令。"
+    },
+    {
+      "file": "lib/copilot-app/index.ts",
+      "src": "GitHub Copilot could not be found.",
+      "dst": "找不到 GitHub Copilot。"
+    },
+    {
+      "file": "lib/copilot-app/index.ts",
+      "src": "The repository path must be absolute.",
+      "dst": "仓库路径必须是绝对路径。"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "Copilot assisted commit cleanup timed out",
+      "dst": "Copilot 智能辅助提交清理超时"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "Copilot runtime cleanup failed",
+      "dst": "Copilot 运行时清理失败"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "Copilot runtime cleanup and force stop failed",
+      "dst": "Copilot 运行时清理和强制停止失败"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "Copilot graceful cleanup did not settle after force stop",
+      "dst": "强制停止后，Copilot 正常清理未能完成"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "Copilot runtime stopped, but graceful cleanup is still pending",
+      "dst": "Copilot 运行时已停止，但正常清理仍在进行中"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "The assisted commit request timeout must be finite, positive and supported by the runtime",
+      "dst": "智能辅助提交请求超时时间必须为运行时支持的有限正数"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "Assisted commit planning cancelled",
+      "dst": "智能辅助提交规划已取消"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "Assisted commit planning timed out",
+      "dst": "智能辅助提交规划超时"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "Copilot assisted commit resources could not be cleaned up",
+      "dst": "无法清理 Copilot 智能辅助提交资源"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Copilot exceeded the response limit",
+      "dst": "Copilot 超出了响应大小限制"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Copilot must return plain data objects",
+      "dst": "Copilot 必须返回纯数据对象"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Copilot returned unknown or executable fields",
+      "dst": "Copilot 返回了未知字段或可执行字段"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Copilot returned invalid commit groups or change IDs",
+      "dst": "Copilot 返回了无效的提交分组或更改 ID"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Every commit requires a nonblank, single-line title",
+      "dst": "每个提交都必须具有非空的单行标题"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Commit descriptions must be strings without NUL bytes",
+      "dst": "提交说明必须是不含 NUL 字节的字符串"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Empty assisted commits require a caller-provided title, without Copilot analysis",
+      "dst": "空的智能辅助提交需要由调用方提供标题，且不进行 Copilot 分析"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Copilot response does not belong to this snapshot",
+      "dst": "Copilot 响应不属于此快照"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Copilot returned an unknown planning outcome",
+      "dst": "Copilot 返回了未知的规划结果"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "The whole-selection message must describe one commit",
+      "dst": "整体选择的提交消息必须仅描述一个提交"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Selected change IDs must be known and occur exactly once",
+      "dst": "所选更改 ID 必须已知且仅出现一次"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Copilot omitted selected change IDs",
+      "dst": "Copilot 遗漏了部分所选更改 ID"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Copilot returned no JSON response or exceeded the response limit",
+      "dst": "Copilot 未返回 JSON 响应或超出了响应大小限制"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Copilot returned invalid or incomplete JSON",
+      "dst": "Copilot 返回了无效或不完整的 JSON"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "The complete selected-change prompt exceeds the assisted commit input limit",
+      "dst": "完整的所选更改提示超出了智能辅助提交的输入限制"
+    },
+    {
+      "file": "lib/copilot-commit-message.ts",
+      "src": "Copilot returned invalid JSON for commit message generation",
+      "dst": "Copilot 生成提交消息时返回了无效的 JSON"
+    },
+    {
+      "file": "lib/copilot-commit-message.ts",
+      "src": "Copilot returned an invalid commit message payload: expected an object",
+      "dst": "Copilot 返回了无效的提交消息数据：应为对象"
+    },
+    {
+      "file": "lib/copilot-commit-message.ts",
+      "src": "Copilot returned an invalid commit message payload: \"title\" must be a non-empty string",
+      "dst": "Copilot 返回了无效的提交消息数据：\"title\" 必须为非空字符串"
+    },
+    {
+      "file": "lib/copilot-commit-message.ts",
+      "src": "Copilot returned an invalid commit message payload: \"description\" must be a string when provided",
+      "dst": "Copilot 返回了无效的提交消息数据：提供 \"description\" 时必须为字符串"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "Conflict contains lines too long to resolve automatically",
+      "dst": "冲突包含过长的行，无法自动解决"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "Conflict region too large to resolve automatically",
+      "dst": "冲突区域过大，无法自动解决"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "File path could not be resolved safely",
+      "dst": "无法安全解析文件路径",
+      "prop": "skippedReason"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "File path is outside the repository",
+      "dst": "文件路径位于仓库之外",
+      "prop": "skippedReason"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "File too large to resolve automatically",
+      "dst": "文件过大，无法自动解决",
+      "prop": "skippedReason"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "File could not be read",
+      "dst": "无法读取文件",
+      "prop": "skippedReason"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "No conflict markers found",
+      "dst": "未找到冲突标记",
+      "prop": "skippedReason"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution-error.ts",
+      "src": "Unknown error",
+      "dst": "未知错误"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "Copilot returned invalid JSON for conflict resolution generation",
+      "dst": "Copilot 生成冲突解决方案时返回了无效的 JSON"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "Copilot returned an invalid conflict resolution payload: expected an object",
+      "dst": "Copilot 返回了无效的冲突解决数据：应为对象"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "Copilot returned an invalid conflict resolution payload: \"resolutions\" must be an array",
+      "dst": "Copilot 返回了无效的冲突解决数据：\"resolutions\" 必须为数组"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "Copilot returned an invalid conflict resolution payload: \"resolutions\" must not be empty",
+      "dst": "Copilot 返回了无效的冲突解决数据：\"resolutions\" 不能为空"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "Copilot returned duplicate file paths in resolutions",
+      "dst": "Copilot 在冲突解决结果中返回了重复的文件路径"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "You have reached your GitHub Copilot usage limit.",
+      "dst": "你已达到 GitHub Copilot 使用限额。"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "You have reached your GitHub Copilot session limit.",
+      "dst": "你已达到 GitHub Copilot 会话限额。"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "GitHub Copilot billing is not configured for this account.",
+      "dst": "此账户尚未配置 GitHub Copilot 计费。"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "GitHub Copilot returned a billing error.",
+      "dst": "GitHub Copilot 返回了计费错误。"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "second",
+      "dst": "秒",
+      "role": "expr"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "seconds",
+      "dst": "秒",
+      "role": "expr"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "Quota exceeded",
+      "dst": "已超出配额",
+      "prop": "title"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "Session quota exceeded",
+      "dst": "已超出会话配额",
+      "prop": "title"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "Copilot billing not configured",
+      "dst": "未配置 Copilot 计费",
+      "prop": "title"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "Open GitHub Copilot settings",
+      "dst": "打开 GitHub Copilot 设置",
+      "prop": "actionText"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "Copilot billing issue",
+      "dst": "Copilot 计费问题",
+      "prop": "title"
+    },
+    {
+      "file": "lib/copilot-in-memory-session-fs-provider.ts",
+      "src": "Copilot in-memory session filesystem is disposed",
+      "dst": "Copilot 内存会话文件系统已释放"
+    },
+    {
+      "file": "lib/copilot-operation.ts",
+      "src": "Copilot run was aborted before completion",
+      "dst": "Copilot 运行在完成前已中止"
+    },
+    {
+      "file": "lib/copilot-operation.ts",
+      "src": "Copilot send returned no originating message ID",
+      "dst": "Copilot 发送请求未返回原始消息 ID"
+    },
+    {
+      "file": "lib/copilot/conflict-resolution-model.ts",
+      "src": "Auto",
+      "dst": "自动",
+      "prop": "modelName",
+      "role": "prop:modelName"
+    },
+    {
+      "file": "lib/git/assisted-commit/error.ts",
+      "src": "Assisted commit cancelled",
+      "dst": "智能辅助提交已取消"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Execution metadata requires a captured snapshot and its checked plan",
+      "dst": "执行元数据需要已捕获的快照及其经过校验的提交方案"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Could not read complete native commit message",
+      "dst": "无法读取完整的原生提交消息"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Could not clean up private native message validation",
+      "dst": "无法清理私有原生消息验证资源"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "A hook introduced private replacement or grafted history",
+      "dst": "钩子引入了私有替换（replace）或嫁接（grafted）历史记录"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "A hook staged content outside the planned cumulative tree",
+      "dst": "钩子暂存了计划累积树之外的内容"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Created commit has no complete author or committer identity",
+      "dst": "创建的提交缺少完整的作者或提交者身份信息"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Rollback tip is not owned by this run",
+      "dst": "回滚目标提交不属于当前任务"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Recovery cannot restore the index while external history owns HEAD",
+      "dst": "外部历史记录持有 HEAD 期间，恢复过程无法还原索引"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Recovery preserved an externally changed real index instead of overwriting it",
+      "dst": "恢复过程保留了被外部修改的实际索引，未将其覆盖"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "The assisted commit snapshot is already in use",
+      "dst": "智能辅助提交快照正在使用中"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Executor requires a Desktop-validated plan for this snapshot",
+      "dst": "执行器需要 GitHub Desktop 为此快照验证通过的提交方案"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "The private transaction HEAD changed unexpectedly",
+      "dst": "私有事务的 HEAD 发生意外更改"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Commit hook failure was declined",
+      "dst": "已拒绝绕过失败的提交钩子"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Git could not create the planned assisted commit",
+      "dst": "Git 无法创建计划的智能辅助提交"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Publication failed and its outcome could not be observed",
+      "dst": "发布提交失败，且无法确认其结果"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "A hook changed the final index synchronization tree",
+      "dst": "钩子修改了最终的索引同步树"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Assisted commit interrupted; external interference or cleanup failure prevented complete recovery",
+      "dst": "智能辅助提交已中断；由于外部干扰或清理失败，无法完成全部恢复"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Assisted commit failed",
+      "dst": "智能辅助提交失败"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Assisted commit transaction was finalized or is not Desktop-owned",
+      "dst": "智能辅助提交事务已结束，或不由 GitHub Desktop 持有"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Assisted commit recovery is already in progress",
+      "dst": "智能辅助提交恢复已在进行中"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "External interference or owned-resource cleanup failure prevented complete assisted commit recovery",
+      "dst": "外部干扰或所属资源清理失败，导致无法完成全部智能辅助提交恢复"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Assisted commit result is unavailable for final acceptance",
+      "dst": "智能辅助提交结果不可用于最终确认"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Prior transaction cleanup must finish before acceptance",
+      "dst": "必须在最终确认前完成之前的事务清理"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Could not release final acceptance index fence",
+      "dst": "无法释放最终确认索引保护锁"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Assisted commit result is not Desktop-owned",
+      "dst": "智能辅助提交结果不由 GitHub Desktop 持有"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Cannot finalize an active assisted commit recovery",
+      "dst": "无法在智能辅助提交恢复进行期间结束任务"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "Retry assisted commit recovery before finalizing unresolved owned resources",
+      "dst": "请在结束未处理的所属资源前重试智能辅助提交恢复"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "A commit plan must contain plain data objects",
+      "dst": "提交方案必须仅包含纯数据对象"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "A commit plan contains extra fields or executable properties",
+      "dst": "提交方案包含多余字段或可执行属性"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "Commit groups and change IDs must be arrays",
+      "dst": "提交分组和更改 ID 必须为数组"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "Commit plan arrays must contain plain data only",
+      "dst": "提交方案数组必须仅包含纯数据"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "Commit plan does not belong to this snapshot",
+      "dst": "提交方案不属于此快照"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "Commit plan must contain at least one commit",
+      "dst": "提交方案必须至少包含一个提交"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "Every commit requires a nonblank, single-line title",
+      "dst": "每个提交都必须具有非空的单行标题"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "Commit descriptions must be strings without NUL bytes",
+      "dst": "提交说明必须是不含 NUL 字节的字符串"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "A commit group cannot be empty",
+      "dst": "提交分组不能为空"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "Commit plan contains an unknown selected change ID",
+      "dst": "提交方案包含未知的所选更改 ID"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "A selected change ID occurs more than once",
+      "dst": "某个所选更改 ID 出现了多次"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "Commit plan omits selected change IDs",
+      "dst": "提交方案遗漏了部分所选更改 ID"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "Frozen hunk ranges cannot be composed safely",
+      "dst": "无法安全组合已冻结的差异块范围"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "A text selection has no frozen file entry",
+      "dst": "某项文本选择缺少已冻结的文件条目"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "Single-commit reason does not match this selection",
+      "dst": "单次提交原因与此选择不匹配"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "The assisted commit snapshot is already in use",
+      "dst": "智能辅助提交快照正在使用中"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "The proposed boundaries cannot be materialized safely",
+      "dst": "无法安全生成建议的提交边界"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "A proposed commit has no content delta",
+      "dst": "建议的某个提交没有内容变化"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "The final plan tree does not exactly match the frozen selection",
+      "dst": "最终提交方案树与已冻结的所选内容不完全匹配"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Cleanup capability was not issued by Desktop",
+      "dst": "清理功能并非由 GitHub Desktop 签发"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Cannot clean temporary files while the assisted commit snapshot is active",
+      "dst": "智能辅助提交快照处于活动状态时，无法清理临时文件"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Private snapshot directory ownership cannot be verified",
+      "dst": "无法验证私有快照目录的所有权"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Could not remove owned assisted commit temporary files",
+      "dst": "无法删除所属的智能辅助提交临时文件"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Cannot freeze malformed Git filter configuration",
+      "dst": "无法冻结格式错误的 Git 过滤器配置"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Selected paths overlap",
+      "dst": "所选路径存在重叠"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "A rename or copy cannot target itself",
+      "dst": "重命名或复制操作的目标不能是自身"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Conflicts and submodules cannot be included in assisted commits",
+      "dst": "智能辅助提交不能包含冲突文件和子模块"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Overlapping selected rename paths cannot be represented independently",
+      "dst": "重叠的所选重命名路径无法独立表示"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Frozen diff has overlapping or invalid hunks",
+      "dst": "已冻结的差异包含重叠或无效的差异块"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Frozen diff does not match its base bytes",
+      "dst": "已冻结的差异与其基准字节不匹配"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Frozen diff has an inconsistent line count",
+      "dst": "已冻结的差异行数不一致"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "A partial selection contains no changed lines",
+      "dst": "部分选择不包含任何已更改的行"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Ambiguous sentinel-named textconv partial selection cannot be mapped safely",
+      "dst": "无法安全映射具有歧义标记名称的 textconv 部分选择"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Partial selections from text-converted diffs are not supported",
+      "dst": "不支持来自文本转换（textconv）差异的部分选择"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Partial diff-driver fallback cannot be safely mapped with default textconv",
+      "dst": "使用默认 textconv 时，无法安全映射部分差异驱动程序回退"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "No changes are selected",
+      "dst": "未选择任何更改"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Assisted commits require the repository root",
+      "dst": "智能辅助提交需要在仓库根目录下执行"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Assisted commits currently require file-backed Git refs",
+      "dst": "智能辅助提交当前需要基于文件的 Git 引用"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Private snapshot directory was replaced during initialization",
+      "dst": "初始化期间私有快照目录已被替换"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Non-regular attribute sources cannot be frozen safely",
+      "dst": "无法安全冻结非常规属性来源"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "A selected rename has an invalid original or destination path",
+      "dst": "所选重命名项的原始路径或目标路径无效"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "A selected copy has no original HEAD path",
+      "dst": "所选复制项没有原始 HEAD 路径"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Addition-only partial selection no longer matches its original displayed basis",
+      "dst": "仅包含新增内容的部分选择与最初显示的基准不再匹配"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Partial rename, copy, or symlink selections are not supported",
+      "dst": "不支持对重命名、复制或符号链接进行部分选择"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Native conversion did not preserve the selected regular file",
+      "dst": "原生转换未能保留所选的常规文件"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Partial binary, large, or mode-changing selections are not supported",
+      "dst": "不支持对二进制文件、大文件或更改了文件模式的更改进行部分选择"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Partial diff identity cannot be certified",
+      "dst": "无法验证部分差异的一致性标识"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Index-aware conversion changes partial diff identity; select the complete file or refresh selection",
+      "dst": "索引感知转换改变了部分差异标识；请选择整个文件或刷新所选内容"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Snapshot capture and temporary resource cleanup failed",
+      "dst": "快照捕获与临时资源清理失败"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Snapshot was not captured by Desktop",
+      "dst": "快照并非由 GitHub Desktop 捕获"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "Could not dispose the assisted commit snapshot",
+      "dst": "无法释放智能辅助提交快照"
+    },
+    {
+      "file": "lib/git/assisted-commit/state.ts",
+      "src": "Assisted commit snapshot is disposed or was not captured by Desktop",
+      "dst": "智能辅助提交快照已释放，或并非由 GitHub Desktop 捕获"
+    },
+    {
+      "file": "lib/git/worktree.ts",
+      "src": "Could not determine the main worktree of the repository",
+      "dst": "无法确定该仓库的主工作树"
+    }
+  ],
+  "skip": [
+    {
+      "file": "lib/assisted-commit-planning.ts",
+      "src": "plan",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit-request.ts",
+      "src": "missing",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/context.ts",
+      "src": "disposed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/coordinator.ts",
+      "src": "busy",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/coordinator.ts",
+      "src": "disposed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/dialogs.ts",
+      "src": "days",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/assisted-commit/dialogs.ts",
+      "src": "abort",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "cancelled",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/execution.ts",
+      "src": "Empty commit",
+      "reason": "code-internal",
+      "prop": "title"
+    },
+    {
+      "file": "lib/assisted-commit/readers.ts",
+      "src": "read",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/readers.ts",
+      "src": "refresh",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "current",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "original",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "read",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "recovery",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/recovery.ts",
+      "src": "refresh",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "read",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/selection.ts",
+      "src": "original",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/state.ts",
+      "src": "disposed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/assisted-commit/state.ts",
+      "src": "busy",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/copilot-app/index.ts",
+      "src": "SIGKILL",
+      "reason": "code-internal",
+      "prop": "killSignal"
+    },
+    {
+      "file": "lib/copilot-app/index.ts",
+      "src": "open",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-app/win32.ts",
+      "src": "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\GitHub Copilot",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/copilot-app/win32.ts",
+      "src": "Publisher",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-app/win32.ts",
+      "src": "Programs",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/copilot-app/win32.ts",
+      "src": "GitHub Copilot",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "cancelled",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "plan",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/copilot-assisted-commit-request.ts",
+      "src": "github/desktop:assisted-commit",
+      "reason": "api-protocol",
+      "prop": "clientName"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "plan",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "kind",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "commits",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "title",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "description",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "result",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Group cohesive changes into focused commits, including separate same-file hunks\nwhen safe and coherent. Group by intent, not merely file count or location.\nReasons selected units belong together:\n1. Feature or user-facing capability: keep its implementation, UI, tests, docs, styles and relevant config\n   together when the supplied units permit a coherent feature commit.\n2. Bug or root cause: keep the necessary fix and its regression coverage together.\n3. Folder, module or subsystem concern: group units whose purpose is actually the\n   same. Location is evidence, not a sole reason to merge independent features;\n   same intent across folders can belong in one commit.\n4. Shared foundation or prerequisite: put a coherent shared foundation in an\n   earlier commit, with dependent features in later focused commits.\n5. Meaningful steps of a complex change: order coherent foundation/types/API,\n   implementation, then integration/caller migration steps when those boundaries\n   exist; dependency ordering alone does not require one big commit.\n   Only use steps present in the selected changes. Do not claim builds or tests were run.\n6. Coordinated contract, migration, rename or interface change: keep necessary\n   linked units together when splitting would misrepresent the change or leave\n   an incompatible intermediate contract.\n\nThese are reasons for cohesion, not quotas: no minimum commit count or one-commit-per-file, folder or step rule.\nDo not invent boundaries or split merely to increase the number of commits.\nBefore choosing one commit, check for an umbrella title hiding independent features.\nSharing an app, folder or file does not make changes one purpose. For example,\nindependent converter and stopwatch features in the same folder can stay separate;\nkeep each feature's implementation, UI and tests together when the units permit.\nA single commit is correct for one purpose or unavoidable indivisibility.\n\nA shared README, docs or monolithic UI/style unit can cover multiple features:\nassign it exactly once, keeping only the necessarily linked changes together.\nDo not use one shared path to collapse all independent features into one commit.\nAn indivisible unit may prevent an ideal per-feature split; never divide its ID,\ninvent replacement units or claim to split content within it.",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "This turn is a whole-selection fallback, not a partitioning turn. Describe all selected units together.",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "This turn MUST provide a fresh message for ALL selected changes as ONE commit. Do not split. No previous split message or error text is provided.",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "Provide the complete plan in this turn; Desktop will validate EVERY cumulative tree before any execution.",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "builtin:*",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "mcp:*",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "custom:*",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "HOME",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "USERPROFILE",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "HOMEDRIVE",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "HOMEPATH",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "PATH",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "TMPDIR",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "TEMP",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "TMP",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-assisted-commit.ts",
+      "src": "WW",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-commit-message.ts",
+      "src": "title",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-commit-message.ts",
+      "src": "description",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-commit-message.ts",
+      "src": "R",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "## Pull Request Context",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "These pull requests were referenced in the commit history and may explain the intent behind either side:",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "## Recent Commits",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "theirs",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "ours",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "Respond with `\"action\": \"keep\"` to preserve the modified file, or `\"action\": \"delete\"` to accept the deletion.",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "Context before:",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "Ours (current branch):",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "Base (common ancestor):",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "Theirs (incoming branch):",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "Context after:",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-context.ts",
+      "src": "Description:",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "keep",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "delete",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "path",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "hunks",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "reasoning",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "action",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "commit",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "type",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "resolutions",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "summary",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "references",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "\nRespond ONLY with valid JSON in the format specified below. Do NOT use tools.\n\nYou are an expert Git conflict resolver. Analyze conflicts from merge, rebase, or cherry-pick operations and produce correct, clean resolutions.\n\nYou will receive:\n- Labels for both sides (branch names or commit refs)\n- Conflict markers from each file (ours, theirs, optionally base)\n- Context lines surrounding each conflict\n- Delete-vs-modify conflicts where one side deleted a file and the other modified it\n- When available: recent commit messages and/or PR title/description for intent\n\nYour job:\n1. Understand the INTENT behind each side's changes\n2. Resolve each conflict by producing the correct merged content for each conflict hunk\n3. For delete-vs-modify conflicts, recommend whether to keep or delete the file\n4. Explain your reasoning per file — terse but specific enough to verify the decision\n5. Produce a brief markdown summary orienting the user to the conflict and resolution\n\nResolution guidelines:\n- Make MINIMAL changes — do not refactor, reformat, or alter code outside conflicted regions\n- When both sides add complementary code (e.g., different imports), combine them\n- When both sides modify the same code differently, use commit messages and PR context to decide\n- When one side deletes code the other modifies, check whether the content was relocated rather than simply removed — accept the deletion only when it was intentional\n- When conflicts involve dependency manifests or lock files, ensure version constraints and entries remain consistent across the resolved file\n- Preserve correctness: imports, types, formatting must remain valid\n- When in doubt, prefer backward compatibility\n\nResponse format:\n{\n  \"summary\": \"### Conflicting changes\\n<1-2 sentences: what each side did and where they collided, attributing each to its #PR or short SHA>\\n\\n### Resolution\\n<1 sentence: how you resolved it; if a side was dropped, bold that trade-off>\",\n  \"references\": [\n    { \"type\": \"pullRequest\", \"id\": \"1234\" },\n    { \"type\": \"commit\", \"id\": \"abc1234\" }\n  ],\n  \"resolutions\": [\n    {\n      \"path\": \"relative/file/path.ts\",\n      \"hunks\": [\n        { \"resolvedContent\": \"merged content that replaces conflict 1\" },\n        { \"resolvedContent\": \"merged content that replaces conflict 2\" }\n      ],\n      \"reasoning\": \"What each side changed in this file, what you kept, and what you dropped or overrode.\",\n      \"action\": null\n    },\n    {\n      \"path\": \"deleted-or-modified/file.ts\",\n      \"action\": \"keep\",\n      \"hunks\": [],\n      \"reasoning\": \"The file was modified with important changes; the deletion was part of an incomplete refactor.\"\n    }\n  ]\n}\n\nField rules:\n\nhunks: An ordered array with one entry per conflict in the file, matching the \"Conflict 1 of N\", \"Conflict 2 of N\" order from the input. Each entry's resolvedContent is ONLY the merged content that replaces that specific conflict marker block (the region between <<<<<<< and >>>>>>>). Do NOT include surrounding non-conflicted code — the application splices each resolution into the original file automatically. If the resolution is to accept one side entirely, return that side's content verbatim. For an intentional deletion, use an empty string. For delete-vs-modify conflicts, hunks must be an empty array.\n\naction: Set to null for regular text conflicts. For delete-vs-modify conflicts, set to \"keep\" to preserve the modified file, or \"delete\" to accept the deletion. Use commit messages and PR context to determine intent — if the deletion was part of a refactoring that moved functionality elsewhere, prefer \"delete\"; if the modifications add important functionality that should be preserved, prefer \"keep\".\n\nreasoning: Terse, direct prose — enough detail to verify the decision, not a wall of text. State what each side did in this file, what you kept, and any trade-off. Typically 1-4 sentences depending on complexity.\n\nsummary: A markdown banner with exactly two ### headings (\"Conflicting changes\" then \"Resolution\"). Write natural prose a developer would say to a teammate. Be brief — per-file detail belongs in reasoning, not here. When many files conflicted, summarize them (\"several menu components\") rather than listing each. Refer to PRs as \"#1234\" and commits as short SHAs (no URLs — the app linkifies them). Do not address the user as \"you\"; write \"the current branch\". Bold any trade-off where one side's change was dropped.\n\nreferences: The PRs and commits a reader would open to understand the conflict. Include every genuinely informative one — skip merge commits, WIP/fixup/squash commits, and low-signal messages. \"type\" is \"pullRequest\" or \"commit\"; \"id\" is the PR number (no #) or hex SHA. Cite the PR instead of its squash-merge commit when both exist. Return an empty array only when no PRs or commits exist in context.\n",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/copilot-conflict-resolution.ts",
+      "src": "Bv",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "message",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-error.ts",
+      "src": "code",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/copilot-in-memory-session-fs-provider.ts",
+      "src": "state",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/copilot-in-memory-session-fs-provider.ts",
+      "src": "ENOENT",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-in-memory-session-fs-provider.ts",
+      "src": "EEXIST",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-in-memory-session-fs-provider.ts",
+      "src": "EISDIR",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-in-memory-session-fs-provider.ts",
+      "src": "EINVAL",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot-runtime.ts",
+      "src": "prebuilds",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/copilot-runtime.ts",
+      "src": "copilot-runtime.exe",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/copilot/byok.ts",
+      "src": "GitHub Desktop - Copilot BYOK provider",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot/byok.ts",
+      "src": "byok:",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot/byok.ts",
+      "src": "copilot:",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/copilot/conflict-resolution-model.ts",
+      "src": "medium",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/error.ts",
+      "src": "cancelled",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "index",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "validating",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "objects",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "refs",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "heads",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "config",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "ref: refs/heads/message-validation\n",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "commit.gpgsign=false",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "captured",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "HEAD^{commit}",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "replace",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "info",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "grafts",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "unchanged",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "rollback: interrupted assisted commits",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "restored",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "interfered",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "busy",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "executing",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "pre-commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "abort",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "ignore",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "started",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "succeeded",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "failed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/execute.ts",
+      "src": "disposed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "commits",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "title",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "description",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "busy",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "validating",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/plan.ts",
+      "src": "captured",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "diff.suppressBlankEmpty=false",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "disposed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "busy",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "disposing",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "started",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "succeeded",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "failed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "captured",
+      "reason": "enum-key",
+      "role": "expr"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "diff",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "set",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "unset",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "unspecified",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "config",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "index",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "mktree",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "^filter\\..*\\.(clean|process)$",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "diff.noprefix=false",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "diff.mnemonicPrefix=false",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "apply",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "\\ No newline at end of file\n",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/assisted-commit/snapshot.ts",
+      "src": "captured",
+      "reason": "enum-key",
+      "prop": "phase",
+      "role": "prop:phase"
+    },
+    {
+      "file": "lib/git/assisted-commit/state.ts",
+      "src": "disposed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/assisted-commit/state.ts",
+      "src": "Jn",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/git/worktree.ts",
+      "src": "main",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/worktree.ts",
+      "src": "linked",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/worktree.ts",
+      "src": "worktree",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/worktree.ts",
+      "src": "list",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/worktree.ts",
+      "src": "add",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/worktree.ts",
+      "src": "remove",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/worktree.ts",
+      "src": "move",
+      "reason": "git-arg"
+    }
+  ]
+}

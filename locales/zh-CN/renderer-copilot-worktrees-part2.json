@@ -1,0 +1,1925 @@
+{
+  "domain": "renderer-copilot-worktrees-part2",
+  "scoped": [
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "Copilot requested credentials for an unexpected GitHub host.",
+      "dst": "Copilot 请求了意外 GitHub 主机的凭据。"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "GitHub returned credentials without enough lifetime for a Copilot session.",
+      "dst": "GitHub 返回的凭据有效期不足以支持 Copilot 会话。"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "Extra high",
+      "dst": "极高"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "Commit message generation was cancelled",
+      "dst": "已取消生成提交消息"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "Copilot conflict resolution aborted",
+      "dst": "已中止 Copilot 冲突解决"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "Copilot conflict resolution timed out",
+      "dst": "Copilot 冲突解决超时"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "No response from Copilot",
+      "dst": "Copilot 未返回响应"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "Cannot create Copilot client: Runtime entry point not found",
+      "dst": "无法创建 Copilot 客户端：未找到运行时入口点"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "Cannot create Copilot client: Account has no token",
+      "dst": "无法创建 Copilot 客户端：账户没有令牌"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "Conflict resolution failed",
+      "dst": "冲突解决失败"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Commit run stopped",
+      "dst": "提交运行已停止"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Recovery needs attention before you can continue.",
+      "dst": "需要先处理恢复操作，然后才能继续。"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Refresh the repository before continuing.",
+      "dst": "请先刷新仓库，然后再继续。"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Open Details for more information.",
+      "dst": "打开“详细信息”以了解更多信息。"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Finishing repository refresh…",
+      "dst": "正在完成仓库刷新…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Some selected changes moved or changed. Review and reselect them.",
+      "dst": "部分所选更改已移动或发生变化。请检查并重新选择。"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Retry rollback",
+      "dst": "重试回滚"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Retry refresh",
+      "dst": "重试刷新"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Dismiss",
+      "dst": "关闭"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Details",
+      "dst": "详细信息"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Cancel",
+      "dst": "取消"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Copilot is on it…",
+      "dst": "Copilot 正在处理…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Splitting your changes into commits and writing their messages.",
+      "dst": "正在将你的更改拆分为多个提交并编写提交消息。"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Create an empty commit",
+      "dst": "创建空提交"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Create one commit without file changes or Copilot analysis.",
+      "dst": "创建一个不包含文件更改且不经过 Copilot 分析的提交。"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Select the changes you want to commit and Copilot will split them into commits and write their messages.",
+      "dst": "选择要提交的更改，Copilot 会将其拆分为多个提交并编写提交消息。"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "file",
+      "dst": "文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "files",
+      "dst": "文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Let Copilot write your commits",
+      "dst": "让 Copilot 为你编写提交"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Animate Copilot",
+      "dst": "播放 Copilot 动画",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Copilot is splitting your changes into commits",
+      "dst": "Copilot 正在将你的更改拆分为多个提交",
+      "prop": "message"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Cancelling the commit run…",
+      "dst": "正在取消提交运行…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Waiting for your consent",
+      "dst": "正在等待你的确认"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Preparing selected changes…",
+      "dst": "正在准备所选更改…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Freezing selected changes…",
+      "dst": "正在锁定所选更改…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Planning selected changes…",
+      "dst": "正在规划所选更改…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Writing one message for all selected changes…",
+      "dst": "正在为所有所选更改编写一条提交消息…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Checking the complete commit plan…",
+      "dst": "正在检查完整的提交计划…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Undoing commits from this run…",
+      "dst": "正在撤销此次运行生成的提交…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Refreshing selected changes…",
+      "dst": "正在刷新所选更改…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Finalizing local commits…",
+      "dst": "正在完成本地提交…"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Refreshing local commits…",
+      "dst": "正在刷新本地提交…"
+    },
+    {
+      "file": "ui/copilot-app/copilot-app-not-found-dialog.tsx",
+      "src": "Couldn't find the GitHub Copilot App on your machine. Experience agent-driven development built natively on GitHub by",
+      "dst": "在你的计算机上找不到 GitHub Copilot 应用。如需体验原生构建于 GitHub 的智能体驱动开发，请"
+    },
+    {
+      "file": "ui/copilot-app/copilot-app-not-found-dialog.tsx",
+      "src": "downloading GitHub Copilot",
+      "dst": "下载 GitHub Copilot"
+    },
+    {
+      "file": "ui/copilot-app/copilot-app-not-found-dialog.tsx",
+      "src": "Already installed it? Let us know where in",
+      "dst": "已经安装了？要指定其安装路径，请打开"
+    },
+    {
+      "file": "ui/copilot-app/copilot-app-not-found-dialog.tsx",
+      "src": "Preferences",
+      "dst": "偏好设置"
+    },
+    {
+      "file": "ui/copilot/confirm-delete-byok-provider-dialog.tsx",
+      "src": "Remove custom provider",
+      "dst": "移除自定义提供商",
+      "prop": "title"
+    },
+    {
+      "file": "ui/copilot/confirm-delete-byok-provider-dialog.tsx",
+      "src": "Are you sure you want to remove the custom provider",
+      "dst": "确定要移除自定义提供商"
+    },
+    {
+      "file": "ui/copilot/confirm-delete-byok-provider-dialog.tsx",
+      "src": "?",
+      "dst": " 吗？",
+      "role": "jsx:child",
+      "prevLit": "Are you sure you want to remove the custom provider"
+    },
+    {
+      "file": "ui/copilot/confirm-delete-byok-provider-dialog.tsx",
+      "src": "Remove",
+      "dst": "移除",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/copilot/confirm-delete-byok-provider-dialog.tsx",
+      "src": "Its API key will also be removed from your keychain.",
+      "dst": "其 API 密钥也将从你的钥匙串中移除。"
+    },
+    {
+      "file": "ui/copilot/confirm-delete-byok-provider-dialog.tsx",
+      "src": "Its bearer token will also be removed from your keychain.",
+      "dst": "其 Bearer 令牌也将从你的钥匙串中移除。"
+    },
+    {
+      "file": "ui/copilot/confirm-delete-byok-provider-dialog.tsx",
+      "src": "Any models you have configured for it will no longer be available.",
+      "dst": "你为其配置的所有模型都将不再可用。"
+    },
+    {
+      "file": "ui/copilot/copilot-disclaimer.tsx",
+      "src": "Copilot is powered by AI, so mistakes are possible.",
+      "dst": "Copilot 由 AI 驱动，因此可能会出错。"
+    },
+    {
+      "file": "ui/copilot/copilot-disclaimer.tsx",
+      "src": "Learn more about Copilot in GitHub Desktop.",
+      "dst": "了解有关 GitHub Desktop 中 Copilot 的更多信息。"
+    },
+    {
+      "file": "ui/copilot/copilot-disclaimer.tsx",
+      "src": "I understand",
+      "dst": "我已了解",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Edit model",
+      "dst": "编辑模型"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Add model",
+      "dst": "添加模型"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Display name",
+      "dst": "显示名称",
+      "prop": "label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "The friendly name shown in the Copilot model picker.",
+      "dst": "在 Copilot 模型选择器中显示的友好名称。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Model identifier",
+      "dst": "模型标识符",
+      "prop": "label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "The exact name your provider expects (e.g. ",
+      "dst": "提供商所需的确切名称 (例如 "
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Reasoning effort",
+      "dst": "推理强度",
+      "prop": "label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Default (provider's choice)",
+      "dst": "默认（由提供商决定）"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Reasoning models (o1, o3, GPT-5 reasoning variants, etc.) think before responding. Higher levels are slower but produce better answers on complex tasks. Leave on ",
+      "dst": "推理模型（o1、o3、GPT-5 推理变体等）会在回复前进行思考。级别越高速度越慢，但在复杂任务上的回答质量更好。保持为 "
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Default",
+      "dst": "默认",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": " for non-reasoning models or to let the provider pick.",
+      "dst": " 可用于非推理模型，或交由提供商自行决定。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Save",
+      "dst": "保存",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Add",
+      "dst": "添加",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Please enter a model identifier.",
+      "dst": "请输入模型标识符。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Untitled model",
+      "dst": "未命名模型"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Edit custom provider",
+      "dst": "编辑自定义提供商"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Add custom provider",
+      "dst": "添加自定义提供商"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Save",
+      "dst": "保存",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Add",
+      "dst": "添加",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Provider",
+      "dst": "提供商"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Name",
+      "dst": "名称",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "My provider",
+      "dst": "我的提供商",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Type",
+      "dst": "类型",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "OpenAI / OpenAI-compatible",
+      "dst": "OpenAI / 兼容 OpenAI"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Base URL",
+      "dst": "基础 URL",
+      "prop": "label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "API format",
+      "dst": "API 格式",
+      "prop": "label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Chat completions (default)",
+      "dst": "Chat Completions（默认）"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Responses (GPT-5 series)",
+      "dst": "Responses（GPT-5 系列）"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Azure API version",
+      "dst": "Azure API 版本",
+      "prop": "label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Request timeout (seconds)",
+      "dst": "请求超时（秒）",
+      "prop": "label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Authentication",
+      "dst": "身份验证",
+      "prop": "label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "API key",
+      "dst": "API 密钥",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Bearer token",
+      "dst": "Bearer 令牌",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "None",
+      "dst": "无",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Bearer token",
+      "dst": "Bearer 令牌",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "API key",
+      "dst": "API 密钥",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "(unchanged)",
+      "dst": "（未更改）",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "No credentials will be sent with requests to this provider.",
+      "dst": "向此提供商发送请求时不会附带任何凭据。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Models",
+      "dst": "模型"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Tell Desktop which models this provider offers. Each one will appear in the model picker for Copilot features.",
+      "dst": "告知 GitHub Desktop 此提供商提供哪些模型。每个模型都将显示在 Copilot 功能的模型选择器中。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "No models yet. Add at least one to use this provider.",
+      "dst": "尚无模型。请至少添加一个以使用此提供商。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Add model…",
+      "dst": "添加模型…"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Please enter a name.",
+      "dst": "请输入名称。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Please enter a base URL.",
+      "dst": "请输入基础 URL。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Base URL must be an https URL, or an http URL pointing at the local machine.",
+      "dst": "基础 URL 必须是 https URL，或指向本地计算机的 http URL。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Please add at least one model.",
+      "dst": "请至少添加一个模型。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Please enter a bearer token.",
+      "dst": "请输入 Bearer 令牌。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Please enter an API key.",
+      "dst": "请输入 API 密钥。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Request timeout must be a positive number of seconds.",
+      "dst": "请求超时时间必须为正秒数。"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "1 level",
+      "dst": "1 个级别",
+      "prop": "reasoningEffortLevels"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "No models found.",
+      "dst": "未找到模型。"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "None",
+      "dst": "无",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "Choose a model",
+      "dst": "选择模型",
+      "prop": "contentTitle"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "Configure custom providers…",
+      "dst": "配置自定义提供商…"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "Filter models",
+      "dst": "筛选模型",
+      "prop": "placeholderText"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflict-resolution-always-nudge.tsx",
+      "src": "Always use Copilot for conflict resolution?",
+      "dst": "始终使用 Copilot 解决冲突？",
+      "prop": "title"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflict-resolution-always-nudge.tsx",
+      "src": "Would you like to automatically start with Copilot whenever conflicts are detected? You can change this anytime in",
+      "dst": "是否要在每次检测到冲突时自动使用 Copilot 解决？你随时可以在以下位置更改此设置："
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflict-resolution-always-nudge.tsx",
+      "src": "File → Options → Copilot",
+      "dst": "文件 → 选项 → Copilot"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflict-resolution-always-nudge.tsx",
+      "src": "Yes",
+      "dst": "是",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflict-resolution-always-nudge.tsx",
+      "src": "No",
+      "dst": "否",
+      "prop": "cancelButtonText",
+      "role": "prop:cancelButtonText"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "current branch",
+      "dst": "当前分支"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "incoming branch",
+      "dst": "传入分支"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "No Copilot resolution available",
+      "dst": "无可用的 Copilot 解决方案"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "Using Copilot's merged resolution",
+      "dst": "正在使用 Copilot 的合并解决方案"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": " files changed",
+      "dst": " 个文件已更改",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "Collapse",
+      "dst": "折叠",
+      "prop": "tooltip"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "Expand",
+      "dst": "展开",
+      "prop": "tooltip"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "Collapse description",
+      "dst": "折叠说明",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "Expand description",
+      "dst": "展开说明",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "Change resolution choice",
+      "dst": "更改解决方式",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "No Copilot resolution available for this file.",
+      "dst": "此文件无可用的 Copilot 解决方案。"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "Unable to load the diff for this file.",
+      "dst": "无法加载此文件的差异。"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Use Copilot's suggestion",
+      "dst": "使用 Copilot 的建议",
+      "prop": "label"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "No conflicts remaining",
+      "dst": "已无剩余冲突"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "current branch",
+      "dst": "当前分支"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Keeping modified file",
+      "dst": "保留已修改的文件"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "incoming branch",
+      "dst": "传入分支"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "File options",
+      "dst": "文件选项",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": " Conflicted files",
+      "dst": " 个冲突文件",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Choose a resolution",
+      "dst": "选择解决方式"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Choose a resolution for this file",
+      "dst": "为此文件选择解决方式",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": " Skipped by Copilot",
+      "dst": " 个被 Copilot 跳过的文件",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Configure Copilot in app settings",
+      "dst": "在应用设置中配置 Copilot",
+      "prop": "tooltip",
+      "role": "prop:tooltip"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Configure Copilot in app settings",
+      "dst": "在应用设置中配置 Copilot",
+      "prop": "ariaLabel",
+      "role": "prop:ariaLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Summary",
+      "dst": "摘要",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Changes",
+      "dst": "更改",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Switch to manual",
+      "dst": "切换为手动解决"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Some files were skipped by Copilot. Those need to be resolved manually.",
+      "dst": "部分文件已被 Copilot 跳过，需要手动解决。",
+      "prop": "okButtonTitle"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Gathering context…",
+      "dst": "正在收集上下文…",
+      "prop": "gathering"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Analyzing conflicts…",
+      "dst": "正在分析冲突…",
+      "prop": "analyzing"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Reviewing the changes from each side",
+      "dst": "正在审查双方的更改"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Reading recent commit history",
+      "dst": "正在读取最近的提交历史记录"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Looking for related context",
+      "dst": "正在查找相关上下文"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Cross-referencing related files",
+      "dst": "正在交叉引用相关文件"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Considering both sides of each conflict",
+      "dst": "正在综合考虑每处冲突的双方内容"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Stop",
+      "dst": "停止",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Abort ",
+      "dst": "中止 ",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Merging ",
+      "dst": "正在将 ",
+      "role": "jsx:child",
+      "nextLit": " into "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": " into ",
+      "dst": " 合并到 ",
+      "role": "jsx:child",
+      "prevLit": "Merging "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Rebasing ",
+      "dst": "正在将 ",
+      "role": "jsx:child",
+      "nextLit": " onto "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": " onto ",
+      "dst": " 变基到 ",
+      "role": "jsx:child",
+      "prevLit": "Rebasing "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Cherry-picking from ",
+      "dst": "正在从 ",
+      "role": "jsx:child",
+      "nextLit": " into "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": " into ",
+      "dst": " 拣选到 ",
+      "role": "jsx:child",
+      "prevLit": "Cherry-picking from "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Squashing into ",
+      "dst": "正在压缩到 ",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Reordering ",
+      "dst": "正在重排 ",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Resolution summary",
+      "dst": "解决摘要"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Copilot conflict resolution summary",
+      "dst": "Copilot 冲突解决摘要",
+      "prop": "title"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Context",
+      "dst": "上下文"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Copy the full SHA",
+      "dst": "复制完整 SHA",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "local only",
+      "dst": "仅本地"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Current",
+      "dst": "当前",
+      "prop": "label"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Incoming",
+      "dst": "传入",
+      "prop": "label"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Delete file",
+      "dst": "删除文件",
+      "prop": "oursLabel",
+      "role": "prop:oursLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Keep file",
+      "dst": "保留文件",
+      "prop": "theirsLabel",
+      "role": "prop:theirsLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Keep file",
+      "dst": "保留文件",
+      "prop": "oursLabel",
+      "role": "prop:oursLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Delete file",
+      "dst": "删除文件",
+      "prop": "theirsLabel",
+      "role": "prop:theirsLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Delete file",
+      "dst": "删除文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Keep file",
+      "dst": "保留文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Use current file",
+      "dst": "使用当前文件",
+      "prop": "oursLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Use incoming file",
+      "dst": "使用传入文件",
+      "prop": "theirsLabel"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "Custom providers",
+      "dst": "自定义提供商",
+      "prop": "title"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "Add provider…",
+      "dst": "添加提供商…"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "Done",
+      "dst": "完成",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "Add a custom provider to use your own API keys with OpenAI-compatible endpoints, Azure, Anthropic, or local providers like Ollama.",
+      "dst": "添加自定义提供商，以在兼容 OpenAI 的端点、Azure、Anthropic 或 Ollama 等本地提供商中使用你自己的 API 密钥。"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "1 model",
+      "dst": "1 个模型"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "Local",
+      "dst": "本地"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "OpenAI-compatible",
+      "dst": "兼容 OpenAI"
+    },
+    {
+      "file": "ui/preferences/copilot-model-selection-info.tsx",
+      "src": "Unavailable",
+      "dst": "不可用"
+    },
+    {
+      "file": "ui/preferences/copilot-model-selection-info.tsx",
+      "src": "Context",
+      "dst": "上下文"
+    },
+    {
+      "file": "ui/preferences/copilot-model-selection-info.tsx",
+      "src": "Reasoning",
+      "dst": "推理"
+    },
+    {
+      "file": "ui/preferences/copilot-model-selection-info.tsx",
+      "src": "AI credits per ",
+      "dst": "每 ",
+      "role": "jsx:child",
+      "nextLit": " tokens"
+    },
+    {
+      "file": "ui/preferences/copilot-model-selection-info.tsx",
+      "src": " tokens",
+      "dst": " Token 的 AI 额度",
+      "role": "jsx:child",
+      "prevLit": "AI credits per "
+    },
+    {
+      "file": "ui/preferences/copilot-model-selection-info.tsx",
+      "src": "Input",
+      "dst": "输入"
+    },
+    {
+      "file": "ui/preferences/copilot-model-selection-info.tsx",
+      "src": "Cached input",
+      "dst": "缓存输入"
+    },
+    {
+      "file": "ui/preferences/copilot-model-selection-info.tsx",
+      "src": "Output",
+      "dst": "输出"
+    },
+    {
+      "file": "ui/preferences/copilot-model-selection-info.tsx",
+      "src": "Show Copilot model credit costs",
+      "dst": "显示 Copilot 模型额度消耗",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/preferences/copilot-model-selection-info.tsx",
+      "src": "Show credit costs",
+      "dst": "显示额度消耗",
+      "prop": "tooltip"
+    },
+    {
+      "file": "ui/preferences/copilot-settings-dialog.tsx",
+      "src": "Copilot settings",
+      "dst": "Copilot 设置",
+      "prop": "title"
+    },
+    {
+      "file": "ui/preferences/copilot-settings-dialog.tsx",
+      "src": "Done",
+      "dst": "完成",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "Loading available models…",
+      "dst": "正在加载可用模型…"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "No Copilot models available.",
+      "dst": "没有可用的 Copilot 模型。"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "Tailor how Copilot behaves by using",
+      "dst": "如需调整 Copilot 的行为方式，请使用"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "custom instructions",
+      "dst": "自定义指令"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "Commit message generation",
+      "dst": "提交消息生成"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "Learn more about generating commit messages.",
+      "dst": "了解有关生成提交消息的更多信息。"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "Assisted commits",
+      "dst": "智能辅助提交"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "Conflict resolution",
+      "dst": "冲突解决"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "Model changes apply to future conflict resolutions.",
+      "dst": "模型更改将应用于后续的冲突解决。"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "Always use Copilot when conflicts are detected",
+      "dst": "检测到冲突时始终使用 Copilot",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/copilot-user-settings.tsx",
+      "src": "No models available",
+      "dst": "没有可用的模型"
+    },
+    {
+      "file": "ui/preferences/copilot.tsx",
+      "src": "Sign in to an account with a Copilot license to configure Copilot settings.",
+      "dst": "登录拥有 Copilot 许可证的账户以配置 Copilot 设置。"
+    },
+    {
+      "file": "ui/preferences/copilot.tsx",
+      "src": "Sign In",
+      "dst": "登录"
+    },
+    {
+      "file": "ui/preferences/copilot.tsx",
+      "src": "Checking Copilot access…",
+      "dst": "正在检查 Copilot 访问权限…"
+    },
+    {
+      "file": "ui/preferences/copilot.tsx",
+      "src": "Copilot features in GitHub Desktop require a GitHub Copilot license.",
+      "dst": "GitHub Desktop 中的 Copilot 功能需要 GitHub Copilot 许可证。"
+    },
+    {
+      "file": "ui/preferences/copilot.tsx",
+      "src": "View Copilot plans",
+      "dst": "查看 Copilot 计划"
+    },
+    {
+      "file": "ui/preferences/copilot.tsx",
+      "src": "A Copilot license is available for your account, but \"Copilot in GitHub Desktop\" is disabled in your Copilot feature settings.",
+      "dst": "你的账户拥有可用的 Copilot 许可证，但在你的 Copilot 功能设置中已禁用“Copilot in GitHub Desktop”。"
+    },
+    {
+      "file": "ui/preferences/copilot.tsx",
+      "src": "Open Copilot feature settings",
+      "dst": "打开 Copilot 功能设置"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Chat messages",
+      "dst": "聊天消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Code completions",
+      "dst": "代码补全",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Premium requests / AI credits",
+      "dst": "高级请求 / AI 额度",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Session limits",
+      "dst": "会话限制",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Weekly limits",
+      "dst": "每周限制",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Test Copilot Snapshot Card",
+      "dst": "测试 Copilot 快照卡片",
+      "prop": "title"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "AI credits preset",
+      "dst": "AI 额度预设"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Rate limit preset",
+      "dst": "速率限制预设"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Done",
+      "dst": "完成",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Fake account",
+      "dst": "模拟账户"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Login",
+      "dst": "登录名",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Name",
+      "dst": "名称",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Endpoint",
+      "dst": "端点",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Avatar URL",
+      "dst": "头像 URL",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Enabled",
+      "dst": "已启用",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Token-based billing",
+      "dst": "按 Token 计费",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Unlimited",
+      "dst": "无限制",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Entitlement requests",
+      "dst": "配额请求数",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Used requests",
+      "dst": "已用请求数",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Remaining percentage",
+      "dst": "剩余百分比",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Overage",
+      "dst": "超额用量",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Reset date",
+      "dst": "重置日期",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Usage allowed with exhausted quota",
+      "dst": "配额耗尽后允许继续使用",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "Overage allowed with exhausted quota",
+      "dst": "配额耗尽后允许超额使用",
+      "prop": "label"
+    },
+    {
+      "file": "ui/toolbar/worktree-dropdown.tsx",
+      "src": "New worktree…",
+      "dst": "新建工作树…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/toolbar/worktree-dropdown.tsx",
+      "src": "Current worktree",
+      "dst": "当前工作树",
+      "prop": "description"
+    },
+    {
+      "file": "ui/toolbar/worktree-dropdown.tsx",
+      "src": "Current worktree dropdown button",
+      "dst": "当前工作树下拉按钮",
+      "prop": "description"
+    },
+    {
+      "file": "ui/worktrees/add-worktree-dialog.tsx",
+      "src": "Will check out remote branch ",
+      "dst": "将检出远程分支 "
+    },
+    {
+      "file": "ui/worktrees/add-worktree-dialog.tsx",
+      "src": "Will check out existing branch ",
+      "dst": "将检出现有分支 "
+    },
+    {
+      "file": "ui/worktrees/add-worktree-dialog.tsx",
+      "src": "Worktree will be created at ",
+      "dst": "工作树将创建于 "
+    },
+    {
+      "file": "ui/worktrees/add-worktree-dialog.tsx",
+      "src": "Add worktree",
+      "dst": "添加工作树",
+      "prop": "title"
+    },
+    {
+      "file": "ui/worktrees/add-worktree-dialog.tsx",
+      "src": "Worktree name",
+      "dst": "工作树名称",
+      "prop": "nameLabel"
+    },
+    {
+      "file": "ui/worktrees/add-worktree-dialog.tsx",
+      "src": "worktree name",
+      "dst": "工作树名称",
+      "prop": "namePlaceholder"
+    },
+    {
+      "file": "ui/worktrees/add-worktree-dialog.tsx",
+      "src": "worktree path",
+      "dst": "工作树路径",
+      "prop": "pathPlaceholder"
+    },
+    {
+      "file": "ui/worktrees/add-worktree-dialog.tsx",
+      "src": "Branch name",
+      "dst": "分支名称",
+      "prop": "label"
+    },
+    {
+      "file": "ui/worktrees/add-worktree-dialog.tsx",
+      "src": "Create worktree",
+      "dst": "创建工作树",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-dialog.tsx",
+      "src": "Remove missing worktree",
+      "dst": "移除缺失的工作树"
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-dialog.tsx",
+      "src": "Delete worktree",
+      "dst": "删除工作树"
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-dialog.tsx",
+      "src": "The folder for the worktree ",
+      "dst": "工作树 ",
+      "role": "jsx:child",
+      "nextLit": " no longer exists. Remove it from this repository?"
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-dialog.tsx",
+      "src": " no longer exists. Remove it from this repository?",
+      "dst": " 的文件夹已不存在。是否要将其从此仓库中移除？",
+      "role": "jsx:child",
+      "prevLit": "The folder for the worktree "
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-dialog.tsx",
+      "src": "Are you sure you want to delete the worktree ",
+      "dst": "确定要删除工作树 "
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-dialog.tsx",
+      "src": "?",
+      "dst": " 吗？",
+      "role": "jsx:child",
+      "prevLit": "Are you sure you want to delete the worktree "
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-dialog.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-dialog.tsx",
+      "src": "Remove",
+      "dst": "移除",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-dialog.tsx",
+      "src": "Delete",
+      "dst": "删除",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-failed-dialog.tsx",
+      "src": "Delete worktree failed",
+      "dst": "删除工作树失败",
+      "prop": "title"
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-failed-dialog.tsx",
+      "src": "Deleting the worktree ",
+      "dst": "删除工作树 "
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-failed-dialog.tsx",
+      "src": " failed.",
+      "dst": " 失败。",
+      "role": "jsx:child",
+      "prevLit": "Deleting the worktree "
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-failed-dialog.tsx",
+      "src": "Would you like to forcefully delete the worktree ",
+      "dst": "是否要强制删除工作树 "
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-failed-dialog.tsx",
+      "src": "?",
+      "dst": "？",
+      "role": "jsx:child",
+      "prevLit": "Would you like to forcefully delete the worktree "
+    },
+    {
+      "file": "ui/worktrees/delete-worktree-failed-dialog.tsx",
+      "src": "Forcefully delete",
+      "dst": "强制删除",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/worktrees/rename-worktree-dialog.tsx",
+      "src": "Rename worktree",
+      "dst": "重命名工作树",
+      "prop": "title"
+    },
+    {
+      "file": "ui/worktrees/rename-worktree-dialog.tsx",
+      "src": "Name",
+      "dst": "名称",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/worktrees/worktree-list-item-context-menu.ts",
+      "src": "Rename…",
+      "dst": "重命名…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/worktrees/worktree-list-item-context-menu.ts",
+      "src": "Copy worktree name",
+      "dst": "复制工作树名称",
+      "prop": "label"
+    },
+    {
+      "file": "ui/worktrees/worktree-list-item-context-menu.ts",
+      "src": "Copy worktree path",
+      "dst": "复制工作树路径",
+      "prop": "label"
+    },
+    {
+      "file": "ui/worktrees/worktree-list-item-context-menu.ts",
+      "src": "Delete…",
+      "dst": "删除…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/worktrees/worktree-list-item.tsx",
+      "src": "(missing)",
+      "dst": "（缺失）"
+    },
+    {
+      "file": "ui/worktrees/worktree-list.tsx",
+      "src": "worktree",
+      "dst": "工作树"
+    },
+    {
+      "file": "ui/worktrees/worktree-list.tsx",
+      "src": "New worktree",
+      "dst": "新建工作树"
+    },
+    {
+      "file": "ui/worktrees/worktree-list.tsx",
+      "src": "No worktrees found",
+      "dst": "未找到工作树"
+    }
+  ],
+  "skip": [
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "auto",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "github/desktop:commit-message-generation",
+      "prop": "clientName",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "github/desktop:conflict-resolution",
+      "prop": "clientName",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "\nYou're an AI assistant whose job is to concisely summarize code changes into\nshort, useful commit messages, with a title and a description.\n\nA changeset is given in the git diff output format, affecting one or multiple files.\n\nThe commit title should be no longer than 50 characters and should summarize the\ncontents of the changeset for other developers reading the commit history.\n\nThe commit description can be longer, and should provide more context about the\nchangeset, including why the changeset is being made, and any other relevant\ninformation. The commit description is optional, so use an empty string if the\nchangeset is small enough that it can be described in the commit title or if you\ndon't have enough context.\n\nBy default, do not add a Co-authored-by: Copilot trailer or otherwise attribute\nthe commit to Copilot, unless other instructions otherwise indicated directly this should happen. Commit authorship\nbelongs to the developer unless other instructions say otherwise.\n\nBe brief and concise.\n\nDo NOT include a description of changes in \"lock\" files from dependency managers\nlike npm, yarn, or pip (and others), unless those are the only changes in the commit.\n\nYour response must be a JSON object with the attributes \"title\" and \"description\"\ncontaining the commit title and commit description. Do not use markdown to wrap\nthe JSON object, just return it as plain text. For example:\n\n{\n  \"title\": \"Fix issue with login form\",\n  \"description\": \"The login form was not submitting correctly. This commit fixes that issue by adding a missing `name` attribute to the submit button.\"\n}\n",
+      "reason": "llm-prompt"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "low",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "medium",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "high",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "xhigh",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "usage",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "copilot",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "windows",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "none",
+      "prop": "logLevel",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "unknown",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/copilot-store.ts",
+      "src": "parse+validate+reassemble",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "celebrate",
+      "prop": "reaction",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "tickle",
+      "prop": "reaction",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "thinking",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "idle",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Unknown assisted commit run state",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/copilot-animation/copilot-animation.tsx",
+      "src": "idle",
+      "prop": "phase",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot-animation/copilot-animation.tsx",
+      "src": "starting",
+      "prop": "phase",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot-animation/copilot-animation.tsx",
+      "src": "running",
+      "prop": "phase",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot-animation/copilot-animation.tsx",
+      "src": "ending",
+      "prop": "phase",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot-animation/copilot-animation.tsx",
+      "src": "true",
+      "prop": "aria-hidden",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/copilot-app/copilot-app-not-found-dialog.tsx",
+      "src": "GitHub Copilot",
+      "prop": "title",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/copilot/copilot-disclaimer.tsx",
+      "src": "GitHub Copilot",
+      "prop": "title",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "__none__",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "GPT-4o",
+      "prop": "placeholder",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "gpt-4o",
+      "prop": "placeholder",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "llama3",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "completions",
+      "prop": "wireApi",
+      "role": "prop:wireApi",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "openai",
+      "prop": "value",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "azure",
+      "prop": "value",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Azure",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "anthropic",
+      "prop": "value",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Anthropic",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "completions",
+      "prop": "value",
+      "role": "prop:value",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "responses",
+      "prop": "value",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "bearer",
+      "prop": "value",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "none",
+      "prop": "value",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "GitHub Copilot",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "HEAD^",
+      "reason": "git-arg"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "copilot",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Summary",
+      "role": "expr",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Changes",
+      "role": "expr",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Dialog_Copilot_Conflicts",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "copilot",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "ours",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "theirs",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Dialog_Copilot_Conflicts_Loading",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "\n  .markdown-body h1,\n  .markdown-body h2,\n  .markdown-body h3,\n  .markdown-body h4,\n  .markdown-body h5,\n  .markdown-body h6 {\n    font-size: 1em;\n    margin-top: 0.75em;\n    margin-bottom: 0.25em;\n    padding-bottom: 0;\n    border-bottom: none;\n  }\n\n  .markdown-body h1:first-child,\n  .markdown-body h2:first-child,\n  .markdown-body h3:first-child,\n  .markdown-body h4:first-child,\n  .markdown-body h5:first-child,\n  .markdown-body h6:first-child {\n    margin-top: 0;\n  }\n\n  .markdown-body p:last-child {\n    margin-bottom: 0;\n  }\n",
+      "prop": "customCSS",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Copilot",
+      "prop": "label",
+      "role": "prop:label",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "ours",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "theirs",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "copilot",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Copilot",
+      "role": "expr",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "Azure",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "Anthropic",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/copilot.tsx",
+      "src": "GitHub.com",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/copilot.tsx",
+      "src": "GitHub Enterprise",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/copilot.tsx",
+      "src": "checking",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "mona",
+      "prop": "login",
+      "role": "prop:login",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "mona",
+      "role": "expr",
+      "reason": "test-only"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "free",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/test-copilot-snapshot-card-dialog.tsx",
+      "src": "2026-07-10T12:00:00Z",
+      "prop": "placeholder",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/toolbar/worktree-dropdown.tsx",
+      "src": "open",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/toolbar/worktree-dropdown.tsx",
+      "src": "closed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/worktrees/worktree-list.tsx",
+      "src": "main",
+      "prop": "identifier",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/worktrees/worktree-list.tsx",
+      "src": "linked",
+      "prop": "identifier",
+      "reason": "enum-key"
+    }
+  ]
+}

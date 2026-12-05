@@ -1,0 +1,1935 @@
+{
+  "domain": "renderer-branches-prs",
+  "scoped": [
+    {
+      "file": "ui/branches/branch-list-item-context-menu.tsx",
+      "src": "Rename…",
+      "dst": "重命名…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/branches/branch-list-item-context-menu.tsx",
+      "src": "Copy branch name",
+      "dst": "复制分支名称",
+      "prop": "label"
+    },
+    {
+      "file": "ui/branches/branch-list-item-context-menu.tsx",
+      "src": "View Branch on GitHub",
+      "dst": "在 GitHub 上查看分支",
+      "prop": "label"
+    },
+    {
+      "file": "ui/branches/branch-list-item-context-menu.tsx",
+      "src": "View Pull Request on GitHub",
+      "dst": "在 GitHub 上查看 Pull Request",
+      "prop": "label"
+    },
+    {
+      "file": "ui/branches/branch-list-item-context-menu.tsx",
+      "src": "Checkout in new worktree…",
+      "dst": "在新工作树中检出…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/branches/branch-list-item-context-menu.tsx",
+      "src": "Delete…",
+      "dst": "删除…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/branches/branch-list.tsx",
+      "src": "Full Name: ",
+      "dst": "完整名称："
+    },
+    {
+      "file": "ui/branches/branch-list.tsx",
+      "src": "Last Modified: ",
+      "dst": "最后修改时间："
+    },
+    {
+      "file": "ui/branches/branch-list.tsx",
+      "src": "Default branch",
+      "dst": "默认分支"
+    },
+    {
+      "file": "ui/branches/branch-list.tsx",
+      "src": "Recent branches",
+      "dst": "最近的分支"
+    },
+    {
+      "file": "ui/branches/branch-list.tsx",
+      "src": "Other branches",
+      "dst": "其他分支"
+    },
+    {
+      "file": "ui/branches/branch-list.tsx",
+      "src": "New branch",
+      "dst": "新建分支"
+    },
+    {
+      "file": "ui/branches/branch-select.tsx",
+      "src": "base:",
+      "dst": "基础分支：",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/branches/branch-select.tsx",
+      "src": "Choose a base branch",
+      "dst": "选择基础分支",
+      "prop": "contentTitle"
+    },
+    {
+      "file": "ui/branches/branches-container.tsx",
+      "src": "Choose a branch to merge into ",
+      "dst": "选择分支以合并到 "
+    },
+    {
+      "file": "ui/branches/branches-container.tsx",
+      "src": "Branches",
+      "dst": "分支"
+    },
+    {
+      "file": "ui/branches/branches-container.tsx",
+      "src": "Pull requests",
+      "dst": "Pull Request"
+    },
+    {
+      "file": "ui/branches/branches-container.tsx",
+      "src": "New branch",
+      "dst": "新建分支"
+    },
+    {
+      "file": "ui/branches/branches-container.tsx",
+      "src": "a new branch",
+      "dst": "新分支",
+      "prop": "branchName"
+    },
+    {
+      "file": "ui/branches/no-branches.tsx",
+      "src": "Sorry, I can't find that branch",
+      "dst": "抱歉，找不到该分支"
+    },
+    {
+      "file": "ui/branches/no-branches.tsx",
+      "src": "Do you want to create a new branch instead?",
+      "dst": "要改为创建新分支吗？"
+    },
+    {
+      "file": "ui/branches/no-branches.tsx",
+      "src": "Create new branch",
+      "dst": "创建新分支"
+    },
+    {
+      "file": "ui/branches/no-branches.tsx",
+      "src": "ProTip! Press",
+      "dst": "小提示：按"
+    },
+    {
+      "file": "ui/branches/no-branches.tsx",
+      "src": "to quickly create a new branch from anywhere within the app",
+      "dst": "即可在应用任意位置快速创建新分支"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "Sorry, I can't find that pull request!",
+      "dst": "抱歉，找不到该 Pull Request！"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "Hang tight",
+      "dst": "请稍候"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "You're all set!",
+      "dst": "一切就绪！"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "No open pull requests in ",
+      "dst": "以下仓库中没有已开启的 Pull Request："
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "Loading pull requests as fast as I can!",
+      "dst": "正在全力加载 Pull Request！"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "Would you like to",
+      "dst": "是否要",
+      "role": "jsx:child",
+      "nextLit": "and get going on your next project?"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "create a new branch",
+      "dst": "创建新分支"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "and get going on your next project?",
+      "dst": "并开始你的下一个项目？"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "Would you like to",
+      "dst": "想要基于当前分支",
+      "role": "jsx:child",
+      "nextLit": "from the current branch?"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "create a pull request",
+      "dst": "创建 Pull Request"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "from the current branch?",
+      "dst": "吗？"
+    },
+    {
+      "file": "ui/branches/pull-request-list-item-context-menu.tsx",
+      "src": "View Pull Request on GitHub",
+      "dst": "在 GitHub 上查看 Pull Request",
+      "prop": "label"
+    },
+    {
+      "file": "ui/branches/pull-request-list-item-context-menu.tsx",
+      "src": "Checkout in new worktree…",
+      "dst": "在新工作树中检出…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/branches/pull-request-list.tsx",
+      "src": "Hang Tight. Loading pull requests as fast as I can!",
+      "dst": "请稍候，正在全力加载 Pull Request！"
+    },
+    {
+      "file": "ui/branches/pull-request-list.tsx",
+      "src": "Pull requests in ",
+      "dst": "以下仓库中的 Pull Request："
+    },
+    {
+      "file": "ui/branches/pull-request-list.tsx",
+      "src": "Refresh the list of pull requests",
+      "dst": "刷新 Pull Request 列表"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": "Your branch must be published before opening a pull request.",
+      "dst": "打开 Pull Request 前必须先发布此分支。"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": "Would you like to publish ",
+      "dst": "是否立即发布分支 "
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": " now and open a pull request?",
+      "dst": " 并打开 Pull Request？"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": "local commit",
+      "dst": "个本地提交"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": "You have ",
+      "dst": "你有 "
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": " that haven't been pushed to the remote yet.",
+      "dst": " 尚未推送到远程仓库。"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": "Would you like to push your changes to",
+      "dst": "是否先将更改推送到"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": " before creating your pull request?",
+      "dst": "，然后再创建 Pull Request？"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": "Publish branch?",
+      "dst": "发布分支？"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": "Push local changes?",
+      "dst": "推送本地更改？"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": "Publish branch",
+      "dst": "发布分支",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": "Push commits",
+      "dst": "推送提交",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/branches/push-branch-commits.tsx",
+      "src": "Create without pushing",
+      "dst": "不推送直接创建",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/check-runs/ci-check-re-run-button.tsx",
+      "src": "Re-run failed checks",
+      "dst": "重新运行失败的检查",
+      "prop": "label"
+    },
+    {
+      "file": "ui/check-runs/ci-check-re-run-button.tsx",
+      "src": "Re-run all checks",
+      "dst": "重新运行所有检查",
+      "prop": "label"
+    },
+    {
+      "file": "ui/check-runs/ci-check-re-run-button.tsx",
+      "src": "Re-run ",
+      "dst": "重新运行 "
+    },
+    {
+      "file": "ui/check-runs/ci-check-re-run-button.tsx",
+      "src": "Re-run Checks",
+      "dst": "重新运行检查"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-no-steps.tsx",
+      "src": "There are no steps to display for this check.",
+      "dst": "此检查没有可显示的步骤。"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-no-steps.tsx",
+      "src": "View check details",
+      "dst": "查看检查详情"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "check",
+      "dst": "检查",
+      "role": "expr"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "Stand By",
+      "dst": "请稍候"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "Check runs incoming!",
+      "dst": "检查运行结果即将显示！"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "Checks Summary",
+      "dst": "检查摘要"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "Some checks haven't completed yet",
+      "dst": "部分检查尚未完成"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "All checks have failed",
+      "dst": "所有检查均已失败"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "All checks have passed",
+      "dst": "所有检查均已通过"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "Some checks were not successful",
+      "dst": "部分检查未成功"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "these workflows",
+      "dst": "这些工作流"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "its",
+      "dst": "其",
+      "role": "expr"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "their",
+      "dst": "它们的",
+      "role": "expr"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "A new attempt of ",
+      "dst": "将启动 "
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": " will be started, including all of ",
+      "dst": " 的新一次运行尝试，包括"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "dependents:",
+      "dst": "所有依赖项："
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "check",
+      "dst": "检查",
+      "role": "expr"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "are",
+      "dst": "有",
+      "role": "expr"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "failed ",
+      "dst": "失败的"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "single ",
+      "dst": "单个"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "Please wait",
+      "dst": "请稍候"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "Determining which checks can be re-run.",
+      "dst": "正在确定哪些检查可以重新运行。"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-step-list-header.tsx",
+      "src": "step",
+      "dst": "步骤",
+      "role": "expr"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Your new branch will be based on the commit '",
+      "dst": "你的新分支将基于仓库中的提交 '"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": ") from your repository.",
+      "dst": ")。"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "You do not currently have any branch checked out (your HEAD reference is detached). As such your new branch will be based on your currently checked out commit (",
+      "dst": "你当前未检出任何分支（处于分离头指针状态，Detached HEAD）。因此，新分支将基于当前检出的提交 ("
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Your current branch is unborn (does not contain any commits). Creating a new branch will rename the current branch.",
+      "dst": "当前分支尚未初始化（不包含任何提交）。创建新分支将会重命名当前分支。"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Name",
+      "dst": "名称",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Create a branch",
+      "dst": "创建分支"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Create branch",
+      "dst": "创建分支"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Could not determine the default branch.",
+      "dst": "无法确定默认分支。"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Your new branch will be based on your currently checked out branch (",
+      "dst": "你的新分支将基于当前检出的分支 ("
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": " is the ",
+      "dst": " 是你仓库的",
+      "role": "jsx:child",
+      "nextLit": " for your repository."
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": " for your repository.",
+      "dst": "。"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "The default branch in your repository. Pick this to start on something new that's not dependent on your current branch.",
+      "dst": "你仓库中的默认分支。如果你要开始不依赖于当前分支的新工作，请选择此项。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "The currently checked out branch. Pick this if you need to build on work done on this branch.",
+      "dst": "当前检出的分支。如果你需要基于此分支上已完成的工作继续开发，请选择此项。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Your new branch will be based on",
+      "dst": "你的新分支将基于"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "'s ",
+      "dst": " 的",
+      "role": "jsx:child",
+      "prevLit": "Your new branch will be based on",
+      "nextLit": " ("
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "The default branch of the upstream repository. Pick this to start on something new that's not dependent on your current branch.",
+      "dst": "上游仓库的默认分支。如果你要开始不依赖于当前分支的新工作，请选择此项。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Your default branch source is determined by your",
+      "dst": "默认分支来源取决于你的"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "fork behavior settings",
+      "dst": "Fork 行为设置"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": " as determined by your",
+      "dst": "，取决于你的"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Create branch based on…",
+      "dst": "基于以下分支创建…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "default branch",
+      "dst": "默认分支"
+    },
+    {
+      "file": "ui/create-tag/create-tag-dialog.tsx",
+      "src": " characters",
+      "dst": " 个字符"
+    },
+    {
+      "file": "ui/create-tag/create-tag-dialog.tsx",
+      "src": "Create a tag",
+      "dst": "创建标签",
+      "prop": "title"
+    },
+    {
+      "file": "ui/create-tag/create-tag-dialog.tsx",
+      "src": "Name",
+      "dst": "名称",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/create-tag/create-tag-dialog.tsx",
+      "src": "Create tag",
+      "dst": "创建标签",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/create-tag/create-tag-dialog.tsx",
+      "src": "Previous tags",
+      "dst": "之前的标签"
+    },
+    {
+      "file": "ui/create-tag/create-tag-dialog.tsx",
+      "src": "The tag name cannot be longer than ",
+      "dst": "标签名称不能超过 "
+    },
+    {
+      "file": "ui/create-tag/create-tag-dialog.tsx",
+      "src": "A tag named ",
+      "dst": "名为 "
+    },
+    {
+      "file": "ui/create-tag/create-tag-dialog.tsx",
+      "src": " already exists",
+      "dst": " 的标签已存在"
+    },
+    {
+      "file": "ui/delete-branch/delete-branch-dialog.tsx",
+      "src": "Delete branch",
+      "dst": "删除分支",
+      "prop": "title"
+    },
+    {
+      "file": "ui/delete-branch/delete-branch-dialog.tsx",
+      "src": "Delete branch ",
+      "dst": "确定要删除分支 "
+    },
+    {
+      "file": "ui/delete-branch/delete-branch-dialog.tsx",
+      "src": "?",
+      "dst": " 吗？",
+      "role": "jsx:child",
+      "prevLit": "Delete branch "
+    },
+    {
+      "file": "ui/delete-branch/delete-branch-dialog.tsx",
+      "src": "This action cannot be undone.",
+      "dst": "此操作无法撤销。"
+    },
+    {
+      "file": "ui/delete-branch/delete-branch-dialog.tsx",
+      "src": "Delete",
+      "dst": "删除",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/delete-branch/delete-branch-dialog.tsx",
+      "src": "The branch also exists on the remote, do you wish to delete it there as well?",
+      "dst": "此分支在远程仓库中也存在，是否一并删除？"
+    },
+    {
+      "file": "ui/delete-branch/delete-branch-dialog.tsx",
+      "src": "Yes, delete this branch on the remote",
+      "dst": "是，同时删除远程仓库上的此分支",
+      "prop": "label"
+    },
+    {
+      "file": "ui/delete-branch/delete-pull-request-dialog.tsx",
+      "src": "Delete branch",
+      "dst": "删除分支",
+      "prop": "title"
+    },
+    {
+      "file": "ui/delete-branch/delete-pull-request-dialog.tsx",
+      "src": "This branch may have an open pull request associated with it.",
+      "dst": "此分支可能关联了一个已开启的 Pull Request。"
+    },
+    {
+      "file": "ui/delete-branch/delete-pull-request-dialog.tsx",
+      "src": "If",
+      "dst": "如果",
+      "role": "jsx:child",
+      "nextLit": "has been merged, you can also go to GitHub to delete the remote branch."
+    },
+    {
+      "file": "ui/delete-branch/delete-pull-request-dialog.tsx",
+      "src": "has been merged, you can also go to GitHub to delete the remote branch.",
+      "dst": "已合并，你也可以前往 GitHub 删除远程分支。"
+    },
+    {
+      "file": "ui/delete-branch/delete-pull-request-dialog.tsx",
+      "src": "Delete",
+      "dst": "删除",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/delete-branch/delete-remote-branch-dialog.tsx",
+      "src": "Delete remote branch",
+      "dst": "删除远程分支",
+      "prop": "title"
+    },
+    {
+      "file": "ui/delete-branch/delete-remote-branch-dialog.tsx",
+      "src": "Delete remote branch ",
+      "dst": "确定要删除远程分支 "
+    },
+    {
+      "file": "ui/delete-branch/delete-remote-branch-dialog.tsx",
+      "src": "?",
+      "dst": " 吗？",
+      "role": "jsx:child",
+      "prevLit": "Delete remote branch "
+    },
+    {
+      "file": "ui/delete-branch/delete-remote-branch-dialog.tsx",
+      "src": "This action cannot be undone.",
+      "dst": "此操作无法撤销。"
+    },
+    {
+      "file": "ui/delete-branch/delete-remote-branch-dialog.tsx",
+      "src": "This branch does not exist locally. Deleting it may impact others collaborating on this branch.",
+      "dst": "此分支在本地不存在。删除它可能会影响协作开发此分支的其他人。"
+    },
+    {
+      "file": "ui/delete-branch/delete-remote-branch-dialog.tsx",
+      "src": "Delete",
+      "dst": "删除",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/delete-tag/delete-tag-dialog.tsx",
+      "src": "Delete tag",
+      "dst": "删除标签",
+      "prop": "title"
+    },
+    {
+      "file": "ui/delete-tag/delete-tag-dialog.tsx",
+      "src": "Are you sure you want to delete the tag",
+      "dst": "确定要删除标签"
+    },
+    {
+      "file": "ui/delete-tag/delete-tag-dialog.tsx",
+      "src": "?",
+      "dst": " 吗？",
+      "role": "jsx:child",
+      "prevLit": "Are you sure you want to delete the tag"
+    },
+    {
+      "file": "ui/delete-tag/delete-tag-dialog.tsx",
+      "src": "Delete",
+      "dst": "删除",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/history/commit-list-item.tsx",
+      "src": "Empty commit message",
+      "dst": "空提交消息"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "This commit has not been pushed to the remote repository",
+      "dst": "此提交尚未推送到远程仓库"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Unknown user",
+      "dst": "未知用户"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Date: ",
+      "dst": "日期：",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "No commits to list",
+      "dst": "没有可列出的提交"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Commits",
+      "dst": "提交",
+      "prop": "ariaLabel",
+      "role": "prop:ariaLabel"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Reorder commits",
+      "dst": "重排提交顺序"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Use ",
+      "dst": "使用 ",
+      "role": "jsx:child",
+      "nextLit": " to choose a new location."
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": " to choose a new location.",
+      "dst": " 选择新位置。"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Press ",
+      "dst": "按 ",
+      "role": "jsx:child",
+      "nextLit": " to confirm."
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": " to confirm.",
+      "dst": " 确认。"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "View on GitHub",
+      "dst": "在 GitHub 上查看"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "View on GitHub Enterprise",
+      "dst": "在 GitHub Enterprise 上查看"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Amend commit…",
+      "dst": "修补提交…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Undo commit…",
+      "dst": "撤销提交…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Reset to commit…",
+      "dst": "重置到此提交…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Checkout commit",
+      "dst": "检出提交",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Reorder commit",
+      "dst": "重排提交顺序",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Revert changes in commit",
+      "dst": "还原提交中的更改",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Create branch from commit",
+      "dst": "从此提交创建分支",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Create Tag…",
+      "dst": "创建标签…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Copy tags",
+      "dst": "复制标签"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Copy tag",
+      "dst": "复制标签"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Cherry-pick commit…",
+      "dst": "拣选提交…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Copy SHA",
+      "dst": "复制 SHA",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Delete tag…",
+      "dst": "删除标签…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "Branch filter",
+      "dst": "筛选分支",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "No history",
+      "dst": "无历史记录"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "The compared branch (",
+      "dst": "对比分支 ("
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": ") is up to date with your branch",
+      "dst": ") 已与当前分支保持同步"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "Your branch is up to date with the compared branch (",
+      "dst": "当前分支已与对比分支保持同步 ("
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "Unable to reorder. Reordering replays all commits up to the last one required for the reorder. A merge commit cannot exist among those commits.",
+      "dst": "无法重排提交顺序。重排操作会重放直至最后一个所需提交之间的所有提交，这些提交中不能包含合并提交。"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "Unable to squash. Squashing replays all commits up to the last one required for the squash. A merge commit cannot exist among those commits.",
+      "dst": "无法压缩提交。压缩操作会重放直至最后一个所需提交之间的所有提交，这些提交中不能包含合并提交。"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "No branches to compare",
+      "dst": "没有可对比的分支"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "Select branch to compare…",
+      "dst": "选择要对比的分支…"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "Empty commit message",
+      "dst": "空提交消息"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "Collapse",
+      "dst": "折叠",
+      "prop": "tooltip"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "Expand",
+      "dst": "展开",
+      "prop": "tooltip"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "Collapse commit details",
+      "dst": "折叠提交详情",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "Expand commit details",
+      "dst": "展开提交详情",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "commits",
+      "dst": "提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "commit",
+      "dst": "提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": " unreachable ",
+      "dst": " 个不可达"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "not included.",
+      "dst": "未包含在内。"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "Unknown user",
+      "dst": "未知用户"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "Copy the full SHA",
+      "dst": "复制完整 SHA",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": "Showing changes from",
+      "dst": "正在显示以下更改，共"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": " added lines",
+      "dst": " 行新增"
+    },
+    {
+      "file": "ui/history/expandable-commit-summary.tsx",
+      "src": " removed lines",
+      "dst": " 行删除"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "Merge options",
+      "dst": "合并选项",
+      "prop": "dropdownAriaLabel"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "Checking for ability to ",
+      "dst": "正在检查能否自动执行 "
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "automatically…",
+      "dst": "操作…"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "commit",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "commits",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "This will update ",
+      "dst": "此操作将更新 "
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": " by applying its ",
+      "dst": "，将其 "
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": " on top of ",
+      "dst": "应用到以下分支之上：",
+      "role": "jsx:child",
+      "prevLit": " by applying its "
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "This will merge",
+      "dst": "此操作将合并"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": " from ",
+      "dst": "，从 ",
+      "role": "jsx:child",
+      "prevLit": "This will merge",
+      "nextLit": " into "
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": " into ",
+      "dst": " 合并到 ",
+      "role": "jsx:child",
+      "prevLit": " from "
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "Unable to start rebase. Check you have chosen a valid branch.",
+      "dst": "无法开始变基，请检查是否选择了有效的分支。"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "Unable to merge unrelated histories in this repository",
+      "dst": "无法合并此仓库中不相关的历史记录"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "file",
+      "dst": "文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "files",
+      "dst": "文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "There will be",
+      "dst": "将存在"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": " when merging ",
+      "dst": "：将 "
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": " into ",
+      "dst": " 合并到 ",
+      "role": "jsx:child",
+      "prevLit": " when merging "
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "No file selected",
+      "dst": "未选择文件"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "No files in commit",
+      "dst": "提交中没有文件"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "file",
+      "dst": "文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "files",
+      "dst": "文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": " changed ",
+      "dst": " 个已更改"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "Selected commit file list",
+      "dst": "所选提交的文件列表",
+      "prop": "description"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "Unable to display diff when multiple non-consecutive selected.",
+      "dst": "选择多个不连续的提交时无法显示差异。"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "You can:",
+      "dst": "你可以："
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "Select a single commit or a range of consecutive commits to view a diff.",
+      "dst": "选择单个提交或一组连续提交以查看差异。"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "Drag the commits to the branch menu to cherry-pick them.",
+      "dst": "将提交拖到分支菜单以拣选它们。"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "Drag the commits to squash or reorder them.",
+      "dst": "拖动提交以压缩或重排顺序。"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "Right click on multiple commits to see options.",
+      "dst": "右键单击多个提交以查看可用选项。"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "File does not exist on disk",
+      "dst": "磁盘上不存在此文件",
+      "prop": "label"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "View on GitHub",
+      "dst": "在 GitHub 上查看"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "View on GitHub Enterprise",
+      "dst": "在 GitHub Enterprise 上查看"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "No commit selected",
+      "dst": "未选择提交"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "Unreachable",
+      "dst": "不可达",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "Reachable",
+      "dst": "可达",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "commits",
+      "dst": "提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "commit",
+      "dst": "提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "they're",
+      "dst": "它们",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "it's",
+      "dst": "它",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "You will",
+      "dst": "你将"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "not",
+      "dst": "不会",
+      "role": "jsx:child",
+      "prevLit": "You will",
+      "nextLit": "see changes from the following "
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "see changes from the following ",
+      "dst": "看到以下"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": " because",
+      "dst": "的更改，因为",
+      "role": "jsx:child",
+      "prevLit": "see changes from the following ",
+      "nextLit": "in the ancestry path of the most recent commit in your selection."
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "not",
+      "dst": "不",
+      "role": "jsx:child",
+      "prevLit": " because",
+      "nextLit": "in the ancestry path of the most recent commit in your selection."
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "in the ancestry path of the most recent commit in your selection.",
+      "dst": "在所选最新提交的祖先路径中。"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "Learn more about unreachable commits.",
+      "dst": "详细了解不可达提交。"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "Commit reachability",
+      "dst": "提交可达性",
+      "prop": "title"
+    },
+    {
+      "file": "ui/merge-conflicts/commit-conflicts-warning.tsx",
+      "src": "Confirm committing conflicted files",
+      "dst": "确认提交冲突文件",
+      "prop": "title"
+    },
+    {
+      "file": "ui/merge-conflicts/commit-conflicts-warning.tsx",
+      "src": "If you choose to commit, you’ll be committing the following conflicted files into your repository:",
+      "dst": "如果选择提交，以下冲突文件将被提交到你的仓库中："
+    },
+    {
+      "file": "ui/merge-conflicts/commit-conflicts-warning.tsx",
+      "src": "Are you sure you want to commit these conflicted files?",
+      "dst": "确定要提交这些冲突文件吗？"
+    },
+    {
+      "file": "ui/merge-conflicts/commit-conflicts-warning.tsx",
+      "src": "Yes, commit files",
+      "dst": "是，提交文件",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/multi-commit-operation/cherry-pick.tsx",
+      "src": "cherry-picking onto",
+      "dst": "拣选到"
+    },
+    {
+      "file": "ui/multi-commit-operation/cherry-pick.tsx",
+      "src": "Create branch and cherry-pick",
+      "dst": "创建分支并拣选",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/multi-commit-operation/cherry-pick.tsx",
+      "src": "Cherry-pick to new branch",
+      "dst": "拣选到新分支",
+      "prop": "headerText"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/base-choose-branch-dialog.tsx",
+      "src": "Merge options",
+      "dst": "合并选项",
+      "prop": "dropdownAriaLabel"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/choose-target-branch.tsx",
+      "src": "Cherry-pick to new branch",
+      "dst": "拣选到新分支"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/choose-target-branch.tsx",
+      "src": "commits",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/choose-target-branch.tsx",
+      "src": "commit",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/choose-target-branch.tsx",
+      "src": " to ",
+      "dst": "到 ",
+      "role": "jsx:child",
+      "nextLit": "…"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/choose-target-branch.tsx",
+      "src": "You are not able to cherry-pick from and to the same branch",
+      "dst": "无法在同一分支内拣选提交"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/choose-target-branch.tsx",
+      "src": "Cherry-pick ",
+      "dst": "拣选 "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/choose-target-branch.tsx",
+      "src": " to a branch",
+      "dst": "到目标分支"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "Squash and ",
+      "dst": "压缩并"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "Merge into ",
+      "dst": "合并到 "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "Checking for ability to merge automatically...",
+      "dst": "正在检查能否自动合并…"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "is already up to date with ",
+      "dst": "已与以下分支保持同步："
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "commit",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "commits",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "This will merge",
+      "dst": "此操作将合并"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": " from ",
+      "dst": "，从 ",
+      "role": "jsx:child",
+      "prevLit": "This will merge",
+      "nextLit": " into "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": " into ",
+      "dst": " 合并到 ",
+      "role": "jsx:child",
+      "prevLit": " from "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "Unable to merge unrelated histories in this repository",
+      "dst": "无法合并此仓库中不相关的历史记录"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "file",
+      "dst": "文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "files",
+      "dst": "文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": "There will be",
+      "dst": "将存在"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": " when merging ",
+      "dst": "：将 "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": " into ",
+      "dst": " 合并到 ",
+      "role": "jsx:child",
+      "prevLit": " when merging "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": "You are not able to rebase this branch onto itself.",
+      "dst": "无法将此分支变基到其自身。"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": "The current branch is already up to date with the selected branch.",
+      "dst": "当前分支已与所选分支保持同步。"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": "Rebase ",
+      "dst": "变基 "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": "Checking for ability to rebase automatically…",
+      "dst": "正在检查能否自动变基…"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": "Unable to start rebase. Check you have chosen a valid branch.",
+      "dst": "无法开始变基，请检查是否选择了有效的分支。"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": "commit",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": "commits",
+      "dst": "个提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": "This will fast-forward ",
+      "dst": "此操作将快进 "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": " by",
+      "dst": "，前进",
+      "role": "jsx:child",
+      "prevLit": "This will fast-forward ",
+      "nextLit": " to match "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": " to match ",
+      "dst": "以匹配 ",
+      "role": "jsx:child",
+      "prevLit": " by"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": "This will update ",
+      "dst": "此操作将更新 "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": " by applying its ",
+      "dst": "，将其 "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": " on top of ",
+      "dst": "应用到以下分支之上：",
+      "role": "jsx:child",
+      "prevLit": " by applying its "
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx",
+      "src": "is already up to date with ",
+      "dst": "已与以下分支保持同步："
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/confirm-abort-dialog.tsx",
+      "src": "Are you sure you want to abort this ",
+      "dst": "确定要中止此 "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/confirm-abort-dialog.tsx",
+      "src": "?",
+      "dst": " 操作吗？",
+      "role": "jsx:child",
+      "prevLit": "Are you sure you want to abort this "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/confirm-abort-dialog.tsx",
+      "src": "This will take you back to the original branch state and the conflicts you have already resolved will be discarded.",
+      "dst": "此操作将使你回到原始分支状态，并放弃已解决的所有冲突。"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": "All resolutions have been undone.",
+      "dst": "已撤销所有冲突解决方案。"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": "All conflicted files have been resolved. ",
+      "dst": "所有冲突文件均已解决。"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": "file has",
+      "dst": "文件"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": "files have",
+      "dst": "文件"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": " conflicted ",
+      "dst": " 个冲突"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": " been resolved.",
+      "dst": "已解决。"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": "Cannot resolve while operation is being aborted",
+      "dst": "正在中止操作，无法解决冲突",
+      "prop": "tooltip"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": "Use Copilot to suggest resolutions for conflicted files",
+      "dst": "使用 Copilot 为冲突文件提供解决建议",
+      "prop": "tooltip"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": " Resolve with Copilot",
+      "dst": " 使用 Copilot 解决"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": "New",
+      "dst": "新功能",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/conflicts-dialog.tsx",
+      "src": "Resolve all changes before continuing",
+      "dst": "请先解决所有冲突再继续"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/progress-dialog.tsx",
+      "src": "Commit ",
+      "dst": "提交 ",
+      "role": "jsx:child",
+      "nextLit": " of "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/progress-dialog.tsx",
+      "src": " of ",
+      "dst": " / ",
+      "role": "jsx:child",
+      "prevLit": "Commit "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/warn-force-push-dialog.tsx",
+      "src": "Are you sure you want to ",
+      "dst": "确定要执行 "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/warn-force-push-dialog.tsx",
+      "src": "?",
+      "dst": " 操作吗？",
+      "role": "jsx:child",
+      "prevLit": "Are you sure you want to "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/warn-force-push-dialog.tsx",
+      "src": "At the end of the ",
+      "dst": "在 "
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/warn-force-push-dialog.tsx",
+      "src": " flow, GitHub Desktop will enable you to force push the branch to update the upstream branch. Force pushing will alter the history on the remote and potentially cause problems for others collaborating on this branch.",
+      "dst": " 流程结束时，GitHub Desktop 将允许你强制推送此分支以更新上游分支。强制推送会修改远程仓库的历史记录，可能会对协作开发此分支的其他人造成影响。"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/warn-force-push-dialog.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/multi-commit-operation/merge.tsx",
+      "src": "merge into",
+      "dst": "合并到"
+    },
+    {
+      "file": "ui/multi-commit-operation/rebase.tsx",
+      "src": "rebasing",
+      "dst": "变基"
+    },
+    {
+      "file": "ui/multi-commit-operation/reorder.tsx",
+      "src": "reordering commits on",
+      "dst": "重排以下分支的提交顺序："
+    },
+    {
+      "file": "ui/multi-commit-operation/squash.tsx",
+      "src": "squashing commits on",
+      "dst": "压缩以下分支的提交："
+    },
+    {
+      "file": "ui/pull-request-quick-view.tsx",
+      "src": "Review requested",
+      "dst": "已请求审核"
+    },
+    {
+      "file": "ui/pull-request-quick-view.tsx",
+      "src": "View on GitHub",
+      "dst": "在 GitHub 上查看"
+    },
+    {
+      "file": "ui/pull-request-quick-view.tsx",
+      "src": "Draft",
+      "dst": "草稿",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/pull-request-quick-view.tsx",
+      "src": "Open",
+      "dst": "已开启",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/pull-request-quick-view.tsx",
+      "src": "_No description provided._",
+      "dst": "_未提供说明。_"
+    },
+    {
+      "file": "ui/pull-request-quick-view.tsx",
+      "src": "Pull request markdown body",
+      "dst": "Pull Request Markdown 正文",
+      "prop": "title"
+    },
+    {
+      "file": "ui/push-needs-pull/push-needs-pull-warning.tsx",
+      "src": "Newer commits on remote",
+      "dst": "远程仓库有更新的提交",
+      "prop": "title"
+    },
+    {
+      "file": "ui/push-needs-pull/push-needs-pull-warning.tsx",
+      "src": "GitHub Desktop is unable to push commits to this branch because there are commits on the remote that are not present on your local branch. Fetch these new commits before pushing in order to reconcile them with your local commits.",
+      "dst": "GitHub Desktop 无法将提交推送到此分支，因为远程仓库中存在本地分支尚无的提交。请在推送前先获取这些新提交，以便与本地提交协调同步。"
+    },
+    {
+      "file": "ui/push-needs-pull/push-needs-pull-warning.tsx",
+      "src": "Fetch",
+      "dst": "获取",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/rename-branch/rename-branch-dialog.tsx",
+      "src": "Rename branch",
+      "dst": "重命名分支",
+      "prop": "title"
+    },
+    {
+      "file": "ui/rename-branch/rename-branch-dialog.tsx",
+      "src": "Name",
+      "dst": "名称",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": "Upstream already exists",
+      "dst": "上游远程仓库已存在",
+      "prop": "title"
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": "The repository ",
+      "dst": "仓库 "
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": " is a fork of",
+      "dst": " 派生自"
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": ", but its ",
+      "dst": "，但其 "
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": "remote points elsewhere.",
+      "dst": "远程仓库指向了其他位置。"
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": "Current: ",
+      "dst": "当前："
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": "Expected: ",
+      "dst": "预期："
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": "Would you like to update the remote to use the expected URL?",
+      "dst": "是否更新该远程仓库以使用预期的 URL？"
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": "Update",
+      "dst": "更新",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": "Ignore",
+      "dst": "忽略",
+      "prop": "cancelButtonText"
+    }
+  ],
+  "skip": [
+    {
+      "file": "ui/branches/branches-container.tsx",
+      "src": "checkout branch from list",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/branches/ci-status.tsx",
+      "src": "pending",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/branches/group-branches.ts",
+      "src": "recent",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/branches/group-branches.ts",
+      "src": "other",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/branches/no-branches.tsx",
+      "src": "static/empty-no-branches.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/branches/no-branches.tsx",
+      "src": "N",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/branches/no-branches.tsx",
+      "src": "Ctrl",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/branches/no-branches.tsx",
+      "src": "Shift",
+      "reason": "shortcut"
+    },
+    {
+      "file": "ui/branches/no-pull-requests.tsx",
+      "src": "static/empty-no-pull-requests.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/branches/pull-request-list.tsx",
+      "src": "checkout pull request from list",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-no-steps.tsx",
+      "src": "static/paper-stack.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "static/empty-no-pull-requests.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "conclusion",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "static/empty-no-pull-requests.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "days",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "create branch",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/create-tag/create-tag-dialog.tsx",
+      "src": "create tag",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/history/commit-list-item.tsx",
+      "src": "summary",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "multi",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "down",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": "Merge",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "expanded",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "collapsed",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "static/empty-no-commit.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "Unreachable",
+      "reason": "enum-key",
+      "role": "expr"
+    },
+    {
+      "file": "ui/history/unreachable-commits-dialog.tsx",
+      "src": "Reachable",
+      "reason": "enum-key",
+      "role": "expr"
+    },
+    {
+      "file": "ui/multi-commit-operation/rebase.tsx",
+      "src": "Rebase",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/reorder.tsx",
+      "src": "Reorder",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/multi-commit-operation/squash.tsx",
+      "src": "Squash",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/pull-request-quick-view.tsx",
+      "src": "status",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/pull-request-quick-view.tsx",
+      "src": "PullRequest",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": "A repository must have a GitHub repository to add an upstream remote",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/upstream-already-exists/upstream-already-exists.tsx",
+      "src": "A repository must have a parent repository to add an upstream remote",
+      "reason": "log-or-assert"
+    }
+  ]
+}

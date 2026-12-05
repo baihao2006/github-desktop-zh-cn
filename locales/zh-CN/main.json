@@ -1,0 +1,1072 @@
+{
+  "domain": "main",
+  "scoped": [
+    {
+      "file": "lib/process/win32.ts",
+      "src": "Could not find PATH environment variable",
+      "dst": "找不到 PATH 环境变量"
+    },
+    {
+      "file": "lib/process/win32.ts",
+      "src": "Could not set the PATH environment variable",
+      "dst": "无法设置 PATH 环境变量"
+    },
+    {
+      "file": "main-process/main.ts",
+      "src": "Reveal Repository in Finder?",
+      "dst": "在访达中显示仓库？",
+      "prop": "title"
+    },
+    {
+      "file": "main-process/main.ts",
+      "src": "This repository might be an application.",
+      "dst": "此仓库可能是一个应用程序。",
+      "prop": "message"
+    },
+    {
+      "file": "main-process/main.ts",
+      "src": "Opening it directly could run software. You can reveal and select it in Finder without opening it.",
+      "dst": "直接打开它可能会运行软件。你可以在访达中显示并选中它，而无需打开。",
+      "prop": "detail"
+    },
+    {
+      "file": "main-process/main.ts",
+      "src": "Reveal in Finder",
+      "dst": "在访达中显示",
+      "prop": "buttons"
+    },
+    {
+      "file": "main-process/main.ts",
+      "src": "Cancel",
+      "dst": "取消",
+      "prop": "buttons"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Create &pull request",
+      "dst": "创建 Pull Request(&P)"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "View &pull request on GitHub",
+      "dst": "在 GitHub 上查看 Pull Request(&P)"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "default branch",
+      "dst": "默认分支"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Remove…",
+      "dst": "移除(&R)…"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Remove",
+      "dst": "移除(&R)"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Stash all changes…",
+      "dst": "贮藏所有更改(&S)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Stash all changes",
+      "dst": "贮藏所有更改(&S)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&File",
+      "dst": "文件(&F)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "New &repository…",
+      "dst": "新建仓库(&R)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Add &local repository…",
+      "dst": "添加本地仓库(&L)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Clo&ne repository…",
+      "dst": "克隆仓库(&N)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Options…",
+      "dst": "选项(&O)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "E&xit",
+      "dst": "退出(&X)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Edit",
+      "dst": "编辑(&E)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Undo",
+      "dst": "撤销(&U)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Redo",
+      "dst": "重做(&R)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Cu&t",
+      "dst": "剪切(&T)",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Copy",
+      "dst": "复制(&C)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Paste",
+      "dst": "粘贴(&P)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Select &all",
+      "dst": "全选(&A)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Find",
+      "dst": "查找(&F)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&View",
+      "dst": "查看(&V)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Changes",
+      "dst": "更改(&C)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&History",
+      "dst": "历史记录(&H)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Repository &list",
+      "dst": "仓库列表(&L)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Branches list",
+      "dst": "分支列表(&B)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Wor&ktrees list",
+      "dst": "工作树列表(&K)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Go to &Summary",
+      "dst": "转到摘要(&S)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": " Toggle Chan&ges Filter",
+      "dst": "更改筛选器(&G)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Hide",
+      "dst": "隐藏",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Show",
+      "dst": "显示",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Toggle &full screen",
+      "dst": "切换全屏(&F)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Reset zoom",
+      "dst": "重置缩放",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Zoom in",
+      "dst": "放大",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Zoom out",
+      "dst": "缩小",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Expand active resizable",
+      "dst": "加宽当前可调整面板",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Contract active resizable",
+      "dst": "缩窄当前可调整面板",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Reload",
+      "dst": "重新加载(&R)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Toggle developer tools",
+      "dst": "切换开发者工具(&T)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Repository",
+      "dst": "仓库(&R)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Pu&ll",
+      "dst": "拉取(&L)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Fetch",
+      "dst": "获取(&F)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&View on GitHub",
+      "dst": "在 GitHub 上查看(&V)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "shell",
+      "dst": "终端"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Show in E&xplorer",
+      "dst": "在文件资源管理器中显示(&X)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "external editor",
+      "dst": "外部编辑器"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Open in GitHub &Copilot",
+      "dst": "在 GitHub Copilot 中打开(&C)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Open &with…",
+      "dst": "打开方式(&W)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Create &issue on GitHub",
+      "dst": "在 GitHub 上创建 Issue(&I)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "New work&tree…",
+      "dst": "新建工作树(&T)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Repository &settings…",
+      "dst": "仓库设置(&S)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "New &branch…",
+      "dst": "新建分支(&B)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Rename…",
+      "dst": "重命名(&R)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Delete…",
+      "dst": "删除(&D)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Discard all changes…",
+      "dst": "放弃所有更改…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Compare to branch",
+      "dst": "与分支比较(&C)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Merge into current branch…",
+      "dst": "合并到当前分支(&M)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Squas&h and merge into current branch…",
+      "dst": "压缩并合并到当前分支(&H)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "R&ebase current branch…",
+      "dst": "变基当前分支(&E)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Compare on &GitHub",
+      "dst": "在 GitHub 上比较(&G)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "View branch on GitHub",
+      "dst": "在 GitHub 上查看分支",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Preview pull request",
+      "dst": "预览 Pull Request",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Branch",
+      "dst": "分支(&B)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Report issue…",
+      "dst": "报告问题…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Contact GitHub support…",
+      "dst": "联系 GitHub 支持(&C)…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Show User Guides",
+      "dst": "显示用户指南",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Show keyboard shortcuts",
+      "dst": "显示键盘快捷键",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "S&how logs in Explorer",
+      "dst": "在文件资源管理器中显示日志(&H)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&Help",
+      "dst": "帮助(&H)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "&About GitHub Desktop",
+      "dst": "关于 GitHub Desktop(&A)",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "P&ush",
+      "dst": "推送(&U)"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Force P&ush…",
+      "dst": "强制推送(&U)…"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Force P&ush",
+      "dst": "强制推送(&U)"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "H&ide stashed changes",
+      "dst": "隐藏已贮藏的更改(&I)"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Sho&w stashed changes",
+      "dst": "显示已贮藏的更改(&W)"
+    },
+    {
+      "file": "main-process/menu/build-spell-check-menu.ts",
+      "src": "Add to dictionary",
+      "dst": "添加到词典",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-spell-check-menu.ts",
+      "src": "Set spellcheck to English",
+      "dst": "将拼写检查设为英语"
+    },
+    {
+      "file": "main-process/menu/build-spell-check-menu.ts",
+      "src": "Set spellcheck to system language",
+      "dst": "将拼写检查设为系统语言"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Command Line Tool",
+      "dst": "命令行工具",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Install",
+      "dst": "安装",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Uninstall",
+      "dst": "卸载",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Confirm Committing Conflicted Files",
+      "dst": "确认提交冲突文件",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Discarded Changes Will Be Unrecoverable",
+      "dst": "放弃的更改将无法恢复",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Do you want to fork this repository?",
+      "dst": "是否要 Fork 此仓库？",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Newer Commits On Remote",
+      "dst": "远程仓库存在更新的提交",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Files Too Large",
+      "dst": "文件过大",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Generic Git Authentication",
+      "dst": "通用 Git 身份验证",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Invalidated Account Token",
+      "dst": "账户令牌已失效",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Push Rejected",
+      "dst": "推送被拒绝",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Re-Authorization Required",
+      "dst": "需要重新授权",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Unable to Locate Git",
+      "dst": "无法找到 Git",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Unable to Open External Editor",
+      "dst": "无法打开外部编辑器",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Unable to Open Shell",
+      "dst": "无法打开终端",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Untrusted Server",
+      "dst": "不受信任的服务器",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Update Existing Git LFS Filters?",
+      "dst": "更新现有的 Git LFS 筛选器？",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Upstream Already Exists",
+      "dst": "上游仓库已存在",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Crash main process…",
+      "dst": "使主进程崩溃…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Crash renderer process…",
+      "dst": "使渲染进程崩溃…",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Prune branches",
+      "dst": "清理分支",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Show notification",
+      "dst": "显示通知",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Dispatch CLI action",
+      "dst": "派发 CLI 操作",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Send stats",
+      "dst": "发送统计信息",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Show popup",
+      "dst": "显示弹窗",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Release notes",
+      "dst": "发行说明",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Thank you",
+      "dst": "致谢",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Show App Error",
+      "dst": "显示应用错误",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "About dialog (test mode)",
+      "dst": "“关于”对话框（测试模式）",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Copilot snapshot card",
+      "dst": "Copilot 快照卡片",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Token expiration",
+      "dst": "令牌过期",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Show banner",
+      "dst": "显示横幅",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Update banner",
+      "dst": "更新横幅",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Update banner (priority)",
+      "dst": "更新横幅（高优先级）",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Showcase Update banner",
+      "dst": "功能亮点更新横幅",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Arm64 banner",
+      "dst": "Arm64 横幅",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Reorder Successful",
+      "dst": "重排提交顺序成功",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Reorder Undone",
+      "dst": "已撤销重排提交顺序",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Cherry Pick Conflicts",
+      "dst": "拣选冲突",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Merge Successful",
+      "dst": "合并成功",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "OS Version No Longer Supported",
+      "dst": "不再支持当前操作系统版本",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Show Error Dialogs",
+      "dst": "显示错误对话框",
+      "prop": "label"
+    },
+    {
+      "file": "main-process/show-uncaught-exception.ts",
+      "src": "Unrecoverable error",
+      "dst": "不可恢复的错误",
+      "prop": "title"
+    }
+  ],
+  "skip": [
+    {
+      "file": "lib/api.ts",
+      "src": "queued",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "completed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "cancelled",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "failure",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "neutral",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "success",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "skipped",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "stale",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "creation",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "update",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "contains",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "regex",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/compute-bundle-hash.ts",
+      "src": "sha256",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/endpoint-capabilities.ts",
+      "src": "Need to provide a version to compare against",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/get-updater-guid.ts",
+      "src": ".update-id",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/http-status-code.ts",
+      "src": "Unauthorized",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/http-status-code.ts",
+      "src": "Forbidden",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/process/win32.ts",
+      "src": "Environment",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/process/win32.ts",
+      "src": "Path",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/source-map-support.ts",
+      "src": "node",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/source-map-support.ts",
+      "src": "null",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/source-map-support.ts",
+      "src": "[Unknown]",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/window-state.ts",
+      "src": "full-screen",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/window-state.ts",
+      "src": "maximized",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/window-state.ts",
+      "src": "minimized",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/window-state.ts",
+      "src": "hidden",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/window-state.ts",
+      "src": "normal",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/app-window.ts",
+      "src": "Auxclick",
+      "reason": "code-internal"
+    },
+    {
+      "file": "main-process/app-window.ts",
+      "src": "focus",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/app-window.ts",
+      "src": "blur",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/app-window.ts",
+      "src": "updated",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/authenticated-image-token-resolver.ts",
+      "src": "Image authentication unavailable",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "main-process/crash-window.ts",
+      "src": "Auxclick",
+      "reason": "code-internal"
+    },
+    {
+      "file": "main-process/crash-window.ts",
+      "src": "error",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/desktop-file-transport.ts",
+      "src": ".desktop.production.log",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "main-process/desktop-file-transport.ts",
+      "src": "(\\d{4}-\\d{2}-\\d{2})",
+      "reason": "code-internal"
+    },
+    {
+      "file": "main-process/log.ts",
+      "src": "info",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/log.ts",
+      "src": "error",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/main.ts",
+      "src": "log",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/main.ts",
+      "src": "deny",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/menu/build-context-menu.ts",
+      "src": "pasteandmatchstyle",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/menu/build-context-menu.ts",
+      "src": "editmenu",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Reset",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "In",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Out",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "force-push",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "push",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "pull",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "fetch",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/menu/build-spell-check-menu.ts",
+      "src": "en-US",
+      "reason": "code-internal"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Boomtown!",
+      "reason": "test-only"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "boomtown",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/menu/build-test-menu.ts",
+      "src": "Octicons",
+      "reason": "brand"
+    },
+    {
+      "file": "main-process/menu/ensure-item-ids.ts",
+      "src": "unknown",
+      "reason": "code-internal"
+    },
+    {
+      "file": "main-process/notifications.ts",
+      "src": "{27D44D0C-A542-5B90-BCDB-AC3126048BA2}",
+      "reason": "code-internal"
+    },
+    {
+      "file": "main-process/same-origin-filter.ts",
+      "src": "devtools:",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/same-origin-filter.ts",
+      "src": "chrome-extension:",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/same-origin-filter.ts",
+      "src": "authentication",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/same-origin-filter.ts",
+      "src": "authorization",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/same-origin-filter.ts",
+      "src": "cookie",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "main-process/show-uncaught-exception.ts",
+      "src": "launch",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/show-uncaught-exception.ts",
+      "src": "generic",
+      "reason": "enum-key"
+    }
+  ]
+}

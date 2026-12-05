@@ -1,0 +1,113 @@
+{
+  "domain": "cli-and-hooks",
+  "scoped": [
+    {
+      "file": "cli/main.ts",
+      "src": "GitHub Desktop CLI usage: \n  github                            Open the current directory\n  github open [path]                Open the provided path\n  github clone [-b branch] <url>    Clone the repository by url or name/owner\n                                    (ex torvalds/linux), optionally checking out\n                                    the branch\n",
+      "dst": "GitHub Desktop CLI 用法：\n  github                            打开当前目录\n  github open [path]                打开指定路径\n  github clone [-b branch] <url>    通过 URL 或“所有者/仓库名”（例如 torvalds/linux）\n                                    克隆仓库，并可选择检出指定分支\n"
+    },
+    {
+      "file": "lib/hooks/hooks-proxy.ts",
+      "src": "\n\nConfigure the shell to use in Preferences > Git > Hooks.",
+      "dst": "\n\n请在“选项 > Git > 钩子”中配置要使用的 Shell。"
+    },
+    {
+      "file": "lib/hooks/hooks-proxy.ts",
+      "src": "done",
+      "dst": "已完成",
+      "role": "expr"
+    }
+  ],
+  "skip": [
+    {
+      "file": "cli/main.ts",
+      "src": "GitHubDesktop.exe",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "cli/main.ts",
+      "src": "help",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/hooks/get-repo-hooks.ts",
+      "src": "pre-commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/hooks/get-repo-hooks.ts",
+      "src": "pre-push",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/hooks/get-repo-hooks.ts",
+      "src": "update",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/hooks/get-repo-hooks.ts",
+      "src": "hooks",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/hooks/get-repo-hooks.ts",
+      "src": "config",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/hooks/get-shell.ts",
+      "src": "git",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/hooks/get-shell.ts",
+      "src": "usr/bin/bash.exe",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/hooks/get-shell.ts",
+      "src": "cmd",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/hooks/hooks-proxy.ts",
+      "src": "Failed to get GIT_EXEC_PATH from Git",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/hooks/hooks-proxy.ts",
+      "src": "Failed to find system git in PATH",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/hooks/hooks-proxy.ts",
+      "src": "GIT_",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/hooks/hooks-proxy.ts",
+      "src": "GITHEAD_",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/hooks/hooks-proxy.ts",
+      "src": "hook",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/hooks/hooks-proxy.ts",
+      "src": "run",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/hooks/hooks-proxy.ts",
+      "src": "git",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/hooks/with-hooks-env.ts",
+      "src": "global",
+      "reason": "code-internal"
+    }
+  ]
+}

@@ -1,0 +1,2734 @@
+{
+  "domain": "renderer-settings-dialogs-part2",
+  "scoped": [
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "Let's get started!",
+      "dst": "让我们开始吧！",
+      "prop": "aria-label",
+      "role": "prop:aria-label"
+    },
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "Let's get started!",
+      "dst": "让我们开始吧！",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "Add a repository to GitHub Desktop to start collaborating",
+      "dst": "向 GitHub Desktop 添加仓库以开始协作"
+    },
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "Clone",
+      "dst": "克隆"
+    },
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "Return to in progress tutorial",
+      "dst": "返回正在进行的教程"
+    },
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "Create a tutorial repository…",
+      "dst": "创建教程仓库…"
+    },
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "Clone a repository from the Internet…",
+      "dst": "从互联网克隆仓库…"
+    },
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "Create a New Repository on your local drive…",
+      "dst": "在本地驱动器上新建仓库…"
+    },
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "Add an Existing Repository from your local drive…",
+      "dst": "从本地驱动器添加现有仓库…"
+    },
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "ProTip!",
+      "dst": "小提示！"
+    },
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": " You can drag & drop an existing repository folder here to add it to Desktop",
+      "dst": " 你可以将现有的仓库文件夹拖放到此处，以将其添加到 GitHub Desktop"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "Switch to pull request",
+      "dst": "切换到 Pull Request"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "Switch to repository and pull request",
+      "dst": "切换到仓库和 Pull Request"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "checks",
+      "dst": "项检查"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "check",
+      "dst": "项检查"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": " failed in your pull request",
+      "dst": "在你的 Pull Request 中失败"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "Dismiss",
+      "dst": "忽略",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "them",
+      "dst": "它们",
+      "role": "expr"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "Do you want to switch to that Pull Request now and start fixing",
+      "dst": "是否要立即切换到该 Pull Request 并开始修复",
+      "role": "jsx:child",
+      "nextLit": "?"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "?",
+      "dst": "吗？",
+      "role": "jsx:child",
+      "prevLit": "Do you want to switch to that Pull Request now and start fixing"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "Stand By",
+      "dst": "请稍候"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "Check run steps incoming!",
+      "dst": "正在加载检查运行步骤！"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment-like.tsx",
+      "src": " your pull request",
+      "dst": "你的 Pull Request"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment-like.tsx",
+      "src": "Pull request markdown comment",
+      "dst": "Pull Request Markdown 评论",
+      "prop": "title"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment.tsx",
+      "src": "commented on",
+      "dst": "评论了",
+      "prop": "eventVerb"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment.tsx",
+      "src": "Switch to repository and pull request",
+      "dst": "切换到仓库和 Pull Request"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment.tsx",
+      "src": "Switch to pull request",
+      "dst": "切换到 Pull Request"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment.tsx",
+      "src": "Dismiss",
+      "dst": "忽略",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment.tsx",
+      "src": "Open in browser",
+      "dst": "在浏览器中打开"
+    },
+    {
+      "file": "ui/notifications/pull-request-review-helpers.ts",
+      "src": "approved",
+      "dst": "批准了"
+    },
+    {
+      "file": "ui/notifications/pull-request-review-helpers.ts",
+      "src": "requested changes on",
+      "dst": "请求修改"
+    },
+    {
+      "file": "ui/notifications/pull-request-review-helpers.ts",
+      "src": "reviewed",
+      "dst": "审查了"
+    },
+    {
+      "file": "ui/notifications/pull-request-review.tsx",
+      "src": "Switch to repository and pull request",
+      "dst": "切换到仓库和 Pull Request"
+    },
+    {
+      "file": "ui/notifications/pull-request-review.tsx",
+      "src": "Switch to pull request",
+      "dst": "切换到 Pull Request"
+    },
+    {
+      "file": "ui/notifications/pull-request-review.tsx",
+      "src": "Dismiss",
+      "dst": "忽略",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/notifications/pull-request-review.tsx",
+      "src": "Open in browser",
+      "dst": "在浏览器中打开"
+    },
+    {
+      "file": "ui/octicons/icon-preview-dialog.tsx",
+      "src": "Icon Preview",
+      "dst": "图标预览",
+      "prop": "title"
+    },
+    {
+      "file": "ui/open-with-external-editor/open-with-external-editor.tsx",
+      "src": "Select an editor",
+      "dst": "选择编辑器",
+      "prop": "label"
+    },
+    {
+      "file": "ui/open-with-external-editor/open-with-external-editor.tsx",
+      "src": "Configure custom editor…",
+      "dst": "配置自定义编辑器…"
+    },
+    {
+      "file": "ui/open-with-external-editor/open-with-external-editor.tsx",
+      "src": "Open with…",
+      "dst": "打开方式…",
+      "prop": "title"
+    },
+    {
+      "file": "ui/open-with-external-editor/open-with-external-editor.tsx",
+      "src": "Open",
+      "dst": "打开",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/preferences/accessibility.tsx",
+      "src": "Accessibility",
+      "dst": "辅助功能"
+    },
+    {
+      "file": "ui/preferences/accessibility.tsx",
+      "src": "Underline links",
+      "dst": "为链接添加下划线",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/accessibility.tsx",
+      "src": "When enabled, GitHub Desktop will underline links in commit messages, comments, and other text fields. This can help make links easier to distinguish. ",
+      "dst": "启用后，GitHub Desktop 将为提交消息、评论和其他文本字段中的链接添加下划线，以便更轻松地辨识链接。"
+    },
+    {
+      "file": "ui/preferences/accessibility.tsx",
+      "src": "Show check marks in the diff",
+      "dst": "在差异视图中显示复选标记",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/accessibility.tsx",
+      "src": "When enabled, check marks will be displayed along side the line numbers and groups of line numbers in the diff when committing. When disabled, the line number controls will be less prominent.",
+      "dst": "启用后，提交时会在差异视图的行号及行号组旁边显示复选标记。禁用后，行号控件的显示会更低调简洁。"
+    },
+    {
+      "file": "ui/preferences/accessibility.tsx",
+      "src": "This is an example link",
+      "dst": "这是一个示例链接"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": "Add GitHub.com account",
+      "dst": "添加 GitHub.com 账户"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": "Add GitHub Enterprise account",
+      "dst": "添加 GitHub Enterprise 账户"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": "Sign out",
+      "dst": "退出登录"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": "Sign into",
+      "dst": "登录"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": "Sign in to your GitHub.com account to access your repositories.",
+      "dst": "登录你的 GitHub.com 账户以访问你的仓库。"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": "If you are using GitHub Enterprise at work, sign in to it to get access to your repositories.",
+      "dst": "如果你在工作中使用 GitHub Enterprise（企业版），请登录以访问你的仓库。"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "Help GitHub Desktop improve by submitting",
+      "dst": "帮助改进 GitHub Desktop，提交"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "usage stats",
+      "dst": "使用情况统计信息"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "Background updates",
+      "dst": "后台更新"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "Show status icons in the repository list",
+      "dst": "在仓库列表中显示状态图标",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "These icons indicate which repositories have local or remote changes, and require the periodic fetching of repositories that are not currently selected.",
+      "dst": "这些图标用于指示哪些仓库存在本地或远程更改，需要定期获取当前未选中的仓库。"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "Turning this off will not stop the periodic fetching of your currently selected repository, but may improve overall app performance for users with many repositories.",
+      "dst": "关闭此选项不会停止定期获取当前选中的仓库，但对于拥有大量仓库的用户，可能有助于提升应用整体性能。"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "Usage",
+      "dst": "使用情况"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "Network and credentials",
+      "dst": "网络与凭据"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "Use Git Credential Manager",
+      "dst": "使用 Git Credential Manager",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "Use",
+      "dst": "使用",
+      "role": "jsx:child",
+      "nextLit": "for private repositories outside of GitHub.com. This feature is experimental and subject to change."
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "for private repositories outside of GitHub.com. This feature is experimental and subject to change.",
+      "dst": "访问 GitHub.com 之外的私有仓库。此功能处于实验阶段，后续可能会有变动。",
+      "role": "jsx:child",
+      "prevLit": "Use"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "Use system OpenSSH (recommended)",
+      "dst": "使用系统 OpenSSH（推荐）",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Light",
+      "dst": "浅色"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Dark",
+      "dst": "深色",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "System",
+      "dst": "跟随系统"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Loading system theme",
+      "dst": "正在加载系统主题"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Theme",
+      "dst": "主题"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Formatting",
+      "dst": "格式设置"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Date format",
+      "dst": "日期格式",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Time format",
+      "dst": "时间格式",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Number format",
+      "dst": "数字格式",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Prefer absolute dates over relative",
+      "dst": "优先使用绝对日期而非相对日期",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Miscellaneous",
+      "dst": "其他"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Diff tab size",
+      "dst": "差异视图制表符宽度",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "Always show worktree list",
+      "dst": "始终显示工作树列表",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/custom-integration-form.tsx",
+      "src": "Path",
+      "dst": "路径",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/preferences/custom-integration-form.tsx",
+      "src": "Path to executable",
+      "dst": "可执行文件路径",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/preferences/custom-integration-form.tsx",
+      "src": "Choose…",
+      "dst": "选择…"
+    },
+    {
+      "file": "ui/preferences/custom-integration-form.tsx",
+      "src": "Arguments",
+      "dst": "参数",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/custom-integration-form.tsx",
+      "src": "Command line arguments",
+      "dst": "命令行参数",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/preferences/custom-integration-form.tsx",
+      "src": "This path does not appear to be a valid executable.",
+      "dst": "此路径似乎不是有效的可执行文件。"
+    },
+    {
+      "file": "ui/preferences/custom-integration-form.tsx",
+      "src": "These arguments are not valid.",
+      "dst": "这些参数无效。"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "Load Git hook environment variables from shell",
+      "dst": "从 Shell 加载 Git 钩子环境变量",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "When enabled, GitHub Desktop will attempt to load environment variables from your shell when executing Git hooks. This is useful if your Git hooks depend on environment variables set in your shell configuration files, a common practice for version managers such as nvm, rbenv, asdf, etc.",
+      "dst": "启用后，GitHub Desktop 在执行 Git 钩子时会尝试从你的 Shell 加载环境变量。如果你的 Git 钩子依赖于 Shell 配置文件中设置的环境变量（如 nvm、rbenv、asdf 等版本管理器的常见做法），此选项会非常有用。"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "Shell to use when loading environment",
+      "dst": "加载环境时使用的 Shell",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "Cache Git hook environment variables",
+      "dst": "缓存 Git 钩子环境变量",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "Cache hook environment variables to improve performance. Disable if your hooks rely on frequently changing environment variables.",
+      "dst": "缓存钩子环境变量以提升性能。如果你的钩子依赖于频繁变化的环境变量，请禁用此选项。"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "Author",
+      "dst": "作者"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "Default branch",
+      "dst": "默认分支"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "Hooks",
+      "dst": "钩子"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "Default branch name for new repositories",
+      "dst": "新建仓库的默认分支名称"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "saved",
+      "dst": "保存",
+      "prop": "warningMessageVerb"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "GitHub's default branch name is ",
+      "dst": "GitHub 的默认分支名称为 ",
+      "role": "jsx:child",
+      "nextLit": ". You may want to change it due to different workflows, or because your integrations still require the historical default branch name of "
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": ". You may want to change it due to different workflows, or because your integrations still require the historical default branch name of ",
+      "dst": "。你可能需要因不同的工作流而更改此名称，或者因为你的集成工具仍需使用历史默认分支名称 ",
+      "role": "jsx:child",
+      "prevLit": "GitHub's default branch name is ",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "These preferences will",
+      "dst": "这些偏好设置将会",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "edit your global Git config file",
+      "dst": "编辑你的全局 Git 配置文件"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "External editor",
+      "dst": "外部编辑器",
+      "prop": "aria-label",
+      "role": "prop:aria-label"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "Configure custom editor…",
+      "dst": "配置自定义编辑器…"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "No other editors found.",
+      "dst": "未找到其他编辑器。"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "Install ",
+      "dst": "是否安装 ",
+      "role": "jsx:child",
+      "nextLit": "?"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "?",
+      "dst": "？",
+      "role": "jsx:child",
+      "prevLit": "Install "
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "Shell",
+      "dst": "终端",
+      "prop": "aria-label",
+      "role": "prop:aria-label"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "Configure custom shell…",
+      "dst": "配置自定义终端…"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "Choose GitHub Copilot",
+      "dst": "选择 GitHub Copilot",
+      "prop": "title"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "Experience agent-driven development built natively on GitHub.",
+      "dst": "体验原生构建于 GitHub 之上的智能体驱动开发。",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "Learn more about GitHub Copilot",
+      "dst": "进一步了解 GitHub Copilot"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "App location",
+      "dst": "应用位置",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "path to github.exe",
+      "dst": "github.exe 的路径",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "Choose…",
+      "dst": "选择…"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "External editor",
+      "dst": "外部编辑器",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "Shell",
+      "dst": "终端",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": "Notifications",
+      "dst": "通知"
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": "Enable notifications",
+      "dst": "启用通知",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": "Allows the display of notifications when high-signal events take place in the current repository.",
+      "dst": "允许在当前仓库发生重要事件时显示通知。"
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": "You need to",
+      "dst": "你需要",
+      "role": "jsx:child",
+      "nextLit": "to display these notifications from GitHub Desktop."
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": "grant permission",
+      "dst": "授予权限"
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": "to display these notifications from GitHub Desktop.",
+      "dst": "才能显示来自 GitHub Desktop 的这些通知。",
+      "role": "jsx:child",
+      "prevLit": "You need to"
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": " GitHub Desktop has no permission to display notifications. Please, enable them in the",
+      "dst": " GitHub Desktop 没有显示通知的权限。请在以下页面启用通知：",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": "Notifications Settings",
+      "dst": "通知设置"
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": "properly configured",
+      "dst": "已正确配置"
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": "enabled",
+      "dst": "已启用"
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": "Make sure notifications are ",
+      "dst": "请确保 GitHub Desktop 的通知",
+      "role": "jsx:child",
+      "nextLit": " for GitHub Desktop in the"
+    },
+    {
+      "file": "ui/preferences/notifications.tsx",
+      "src": " for GitHub Desktop in the",
+      "dst": "，可查看",
+      "role": "jsx:child",
+      "prevLit": "Make sure notifications are ",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Options",
+      "dst": "选项",
+      "prop": "title"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Accounts",
+      "dst": "账户"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Integrations",
+      "dst": "集成"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Appearance",
+      "dst": "外观"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Notifications",
+      "dst": "通知"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Prompts",
+      "dst": "确认提示"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Advanced",
+      "dst": "高级"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Accessibility",
+      "dst": "辅助功能"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Save",
+      "dst": "保存",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Choose the GitHub Copilot executable (github.exe).",
+      "dst": "请选择 GitHub Copilot 可执行文件（github.exe）。",
+      "prop": "copilotAppPathError"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Ask me where I want the changes to go",
+      "dst": "询问我如何处理这些更改"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Always bring my changes to my new branch",
+      "dst": "始终将我的更改带到新分支"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Always stash and leave my changes on the current branch",
+      "dst": "始终贮藏并将我的更改留在当前分支"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "If I have changes and I switch branches...",
+      "dst": "如果我在有更改时切换分支…"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Committing changes hidden by filter",
+      "dst": "提交被筛选器隐藏的更改",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Show a confirmation dialog before...",
+      "dst": "执行以下操作前显示确认对话框…"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Removing repositories",
+      "dst": "移除仓库",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Discarding changes",
+      "dst": "放弃更改",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Discarding changes permanently",
+      "dst": "永久放弃更改",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Discarding stash",
+      "dst": "放弃贮藏",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Checking out a commit",
+      "dst": "检出提交",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Force pushing",
+      "dst": "强制推送",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Undo commit",
+      "dst": "撤销提交",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Overriding commit message with generated message",
+      "dst": "使用生成的提交消息覆盖当前消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Removing worktrees",
+      "dst": "移除工作树",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Commit Length",
+      "dst": "提交消息长度"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Show commit length warning",
+      "dst": "显示提交消息长度警告",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "Chat messages",
+      "dst": "聊天消息",
+      "prop": "chat"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "Code completions",
+      "dst": "代码补全",
+      "prop": "completions"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "Premium requests",
+      "dst": "高级请求",
+      "prop": "premium_interactions"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "Session limits",
+      "dst": "会话限制",
+      "prop": "session"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "Weekly limits",
+      "dst": "每周限制",
+      "prop": "weekly"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "AI credits",
+      "dst": "AI 额度",
+      "prop": "premium_interactions"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "minute",
+      "dst": "分钟"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "hour",
+      "dst": "小时",
+      "role": "expr"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "day",
+      "dst": "天",
+      "role": "expr"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "No usage limit",
+      "dst": "无使用限制",
+      "prop": "aria-valuetext",
+      "role": "prop:aria-valuetext"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "No usage limit",
+      "dst": "无使用限制",
+      "prop": "aria-label",
+      "role": "prop:aria-label"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "No usage limit",
+      "dst": "无使用限制",
+      "role": "expr"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "(resets monthly)",
+      "dst": "（每月重置）"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "Configure…",
+      "dst": "配置…"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "Loading Copilot usage…",
+      "dst": "正在加载 Copilot 使用情况…"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "No Copilot usage data available yet.",
+      "dst": "暂无 Copilot 使用情况数据。"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Unknown",
+      "dst": "未知"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Expired",
+      "dst": "已过期",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "In 10 min",
+      "dst": "10 分钟后",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "In 1h",
+      "dst": "1 小时后",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "In 62 min",
+      "dst": "62 分钟后",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "In 8h",
+      "dst": "8 小时后",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Test Token Expiration",
+      "dst": "测试令牌过期",
+      "prop": "title"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Change Desktop's local access-token expiration, not GitHub's actual token lifetime. Overrides reset on token renewal or app restart. No credentials are displayed or saved by this dialog.",
+      "dst": "更改 GitHub Desktop 的本地访问令牌过期时间，不会影响 GitHub 上令牌的实际有效期。覆盖设置会在令牌续期或应用重启时重置。此对话框不会显示或保存任何凭据。"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Sign in to an account with a refreshable token to test expiration.",
+      "dst": "请登录具有可刷新令牌的账户以测试过期行为。"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Account",
+      "dst": "账户",
+      "prop": "label"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Current local expiry:",
+      "dst": "当前本地过期时间："
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": " (overridden)",
+      "dst": "（已覆盖）",
+      "role": "jsx:child",
+      "prevLit": "Current local expiry:"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Original expiry:",
+      "dst": "原始过期时间："
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "This account does not have a refreshable token. Sign in again with short-lived tokens enabled to test expiration.",
+      "dst": "此账户没有可刷新的令牌。请启用短期令牌后重新登录以测试过期行为。"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Expiration (local time)",
+      "dst": "过期时间（本地时间）"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Ordinary requests refresh within 10 minutes of expiry. Copilot session creation refreshes within 61 minutes and 1 second. Renewal happens when authenticated work next requests a token.",
+      "dst": "普通请求会在过期前 10 分钟内刷新。创建 Copilot 会话时会在过期前 61 分钟 1 秒内刷新。续期将在下次需要身份验证的操作请求令牌时发生。"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Reset override",
+      "dst": "重置覆盖"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Reload details",
+      "dst": "重新加载详情"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Apply expiry",
+      "dst": "应用过期时间",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Unable to read token expiration. See the log for details.",
+      "dst": "无法读取令牌过期时间。请查看日志了解详情。",
+      "prop": "error"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Choose a valid token expiration date and time.",
+      "dst": "请选择有效的令牌过期日期和时间。",
+      "prop": "error"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Select a signed-in account.",
+      "dst": "请选择已登录的账户。",
+      "prop": "error"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Original expiration restored.",
+      "dst": "已恢复原始过期时间。",
+      "prop": "message"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Expiration override applied.",
+      "dst": "已应用过期时间覆盖。",
+      "prop": "message"
+    },
+    {
+      "file": "ui/preferences/test-token-expiration-dialog.tsx",
+      "src": "Unable to change token expiration. See the log for details.",
+      "dst": "无法更改令牌过期时间。请查看日志了解详情。",
+      "prop": "error"
+    },
+    {
+      "file": "ui/rebase/confirm-force-push.tsx",
+      "src": "Are you sure you want to force push?",
+      "dst": "确定要强制推送吗？",
+      "prop": "title"
+    },
+    {
+      "file": "ui/rebase/confirm-force-push.tsx",
+      "src": "A force push will rewrite history on",
+      "dst": "强制推送将重写",
+      "role": "jsx:child",
+      "nextLit": ". Any collaborators working on this branch will need to reset their own local branch to match the history of the remote."
+    },
+    {
+      "file": "ui/rebase/confirm-force-push.tsx",
+      "src": ". Any collaborators working on this branch will need to reset their own local branch to match the history of the remote.",
+      "dst": " 上的历史记录。正在此分支上协作的其他成员都需要重置各自的本地分支，以匹配远程仓库的历史记录。",
+      "role": "jsx:child",
+      "prevLit": "A force push will rewrite history on"
+    },
+    {
+      "file": "ui/rebase/confirm-force-push.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/rebase/confirm-force-push.tsx",
+      "src": "I'm sure",
+      "dst": "我确定",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/relative-time.tsx",
+      "src": "just now",
+      "dst": "刚刚",
+      "prop": "relativeText"
+    },
+    {
+      "file": "ui/release-notes/release-notes-dialog.tsx",
+      "src": "Bugfixes",
+      "dst": "问题修复"
+    },
+    {
+      "file": "ui/release-notes/release-notes-dialog.tsx",
+      "src": "Enhancements",
+      "dst": "功能改进"
+    },
+    {
+      "file": "ui/release-notes/release-notes-dialog.tsx",
+      "src": "Other",
+      "dst": "其他"
+    },
+    {
+      "file": "ui/release-notes/release-notes-dialog.tsx",
+      "src": "Release notes generated from markdown",
+      "dst": "由 Markdown 生成的发行说明",
+      "prop": "title"
+    },
+    {
+      "file": "ui/release-notes/release-notes-dialog.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/release-notes/release-notes-dialog.tsx",
+      "src": "Install and restart",
+      "dst": "安装并重启",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/release-notes/release-notes-dialog.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "cancelButtonText",
+      "role": "prop:cancelButtonText"
+    },
+    {
+      "file": "ui/release-notes/release-notes-dialog.tsx",
+      "src": "Version ",
+      "dst": "版本 "
+    },
+    {
+      "file": "ui/release-notes/release-notes-dialog.tsx",
+      "src": "View all release notes",
+      "dst": "查看所有发行说明"
+    },
+    {
+      "file": "ui/repository-account/confirm-account-sign-out.tsx",
+      "src": "repository is",
+      "dst": "个仓库已",
+      "role": "jsx:child",
+      "nextLit": "assigned to @"
+    },
+    {
+      "file": "ui/repository-account/confirm-account-sign-out.tsx",
+      "src": "repositories are",
+      "dst": "个仓库已",
+      "role": "jsx:child",
+      "nextLit": "assigned to @"
+    },
+    {
+      "file": "ui/repository-account/confirm-account-sign-out.tsx",
+      "src": "assigned to @",
+      "dst": "分配给 @",
+      "role": "jsx:child",
+      "nextLit": " on "
+    },
+    {
+      "file": "ui/repository-account/confirm-account-sign-out.tsx",
+      "src": " on ",
+      "dst": "，位于 ",
+      "role": "jsx:child",
+      "prevLit": "assigned to @",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/repository-account/confirm-account-sign-out.tsx",
+      "src": "Keep these assignments to use this account when you sign in again, or clear them to choose an account the next time you use these repositories.",
+      "dst": "保留这些分配以便下次重新登录时继续使用此账户，或清除它们以便下次使用这些仓库时重新选择账户。"
+    },
+    {
+      "file": "ui/repository-account/confirm-account-sign-out.tsx",
+      "src": "Clear repository account assignments",
+      "dst": "清除仓库账户分配",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repository-account/confirm-account-sign-out.tsx",
+      "src": "Sign out",
+      "dst": "退出登录",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/repository-account/repository-account-dialog.tsx",
+      "src": " is assigned to @",
+      "dst": " 已分配给 @",
+      "role": "jsx:child",
+      "nextLit": " on "
+    },
+    {
+      "file": "ui/repository-account/repository-account-dialog.tsx",
+      "src": " on ",
+      "dst": "（",
+      "role": "jsx:child",
+      "prevLit": " is assigned to @",
+      "nextLit": ". Sign in to continue using this account."
+    },
+    {
+      "file": "ui/repository-account/repository-account-dialog.tsx",
+      "src": ". Sign in to continue using this account.",
+      "dst": "）。请登录以继续使用此账户。",
+      "role": "jsx:child",
+      "prevLit": " on "
+    },
+    {
+      "file": "ui/repository-account/repository-account-dialog.tsx",
+      "src": "Choose another account",
+      "dst": "选择其他账户"
+    },
+    {
+      "file": "ui/repository-account/repository-account-dialog.tsx",
+      "src": "Choose the account to use for GitHub API requests and HTTPS authentication for ",
+      "dst": "请选择用于 GitHub API 请求和 HTTPS 身份验证的账户，目标仓库为 ",
+      "role": "jsx:child",
+      "nextLit": " on "
+    },
+    {
+      "file": "ui/repository-account/repository-account-dialog.tsx",
+      "src": " on ",
+      "dst": "（",
+      "role": "jsx:child",
+      "prevLit": "Choose the account to use for GitHub API requests and HTTPS authentication for ",
+      "nextLit": ". This does not change your Git author name or email."
+    },
+    {
+      "file": "ui/repository-account/repository-account-dialog.tsx",
+      "src": ". This does not change your Git author name or email.",
+      "dst": "）。这不会更改你的 Git 作者姓名或邮箱。",
+      "role": "jsx:child",
+      "prevLit": " on "
+    },
+    {
+      "file": "ui/repository-account/repository-account-dialog.tsx",
+      "src": "Repository account",
+      "dst": "仓库账户",
+      "prop": "title"
+    },
+    {
+      "file": "ui/repository-account/repository-account-dialog.tsx",
+      "src": "Sign in",
+      "dst": "登录",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/repository-account/repository-account-dialog.tsx",
+      "src": "Use account",
+      "dst": "使用此账户",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/repository-rules/repo-rules-failure-list.tsx",
+      "src": "them",
+      "dst": "它们",
+      "role": "expr"
+    },
+    {
+      "file": "ui/repository-rules/repo-rules-failure-list.tsx",
+      "src": " fails ",
+      "dst": " 未通过 ",
+      "role": "jsx:child",
+      "nextLit": " rule"
+    },
+    {
+      "file": "ui/repository-rules/repo-rules-failure-list.tsx",
+      "src": " rule",
+      "dst": " 条规则",
+      "role": "jsx:child",
+      "prevLit": " fails "
+    },
+    {
+      "file": "ui/repository-rules/repo-rules-failure-list.tsx",
+      "src": "s",
+      "dst": "",
+      "role": "jsx:child",
+      "prevLit": " rule"
+    },
+    {
+      "file": "ui/repository-rules/repo-rules-failure-list.tsx",
+      "src": "View all rulesets for this branch.",
+      "dst": "查看此分支的所有规则集。"
+    },
+    {
+      "file": "ui/repository-rules/repo-rules-failure-list.tsx",
+      "src": "Failed",
+      "dst": "未通过"
+    },
+    {
+      "file": "ui/repository-rules/repo-rules-failure-list.tsx",
+      "src": "Bypassed",
+      "dst": "已绕过"
+    },
+    {
+      "file": "ui/repository-rules/repo-rules-failure-list.tsx",
+      "src": "rules",
+      "dst": "规则",
+      "role": "jsx:child",
+      "nextLit": ":"
+    },
+    {
+      "file": "ui/repository-settings/fork-contribution-target-description.tsx",
+      "src": "Pull requests targeting ",
+      "dst": "以 ",
+      "role": "jsx:child",
+      "nextLit": "will be shown in the pull request list."
+    },
+    {
+      "file": "ui/repository-settings/fork-contribution-target-description.tsx",
+      "src": "will be shown in the pull request list.",
+      "dst": "为目标的 Pull Request 将显示在 Pull Request 列表中。",
+      "role": "jsx:child",
+      "prevLit": "Pull requests targeting "
+    },
+    {
+      "file": "ui/repository-settings/fork-contribution-target-description.tsx",
+      "src": "Issues will be created in ",
+      "dst": "Issue 将创建在 ",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/repository-settings/fork-contribution-target-description.tsx",
+      "src": "\"View on GitHub\" will open ",
+      "dst": "“在 GitHub 上查看”将在浏览器中打开 ",
+      "role": "jsx:child",
+      "nextLit": "in the browser."
+    },
+    {
+      "file": "ui/repository-settings/fork-contribution-target-description.tsx",
+      "src": "in the browser.",
+      "dst": "页面。",
+      "role": "jsx:child",
+      "prevLit": "\"View on GitHub\" will open "
+    },
+    {
+      "file": "ui/repository-settings/fork-contribution-target-description.tsx",
+      "src": "New branches will be based on",
+      "dst": "新分支将基于",
+      "role": "jsx:child",
+      "nextLit": "'s default branch."
+    },
+    {
+      "file": "ui/repository-settings/fork-contribution-target-description.tsx",
+      "src": "'s default branch.",
+      "dst": " 的默认分支创建。",
+      "role": "jsx:child",
+      "prevLit": "New branches will be based on"
+    },
+    {
+      "file": "ui/repository-settings/fork-contribution-target-description.tsx",
+      "src": "Autocompletion of user and issues will be based on",
+      "dst": "用户和 Issue 的自动补全将基于",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/repository-settings/fork-settings.tsx",
+      "src": "To contribute to the parent repository",
+      "dst": "向父仓库贡献代码"
+    },
+    {
+      "file": "ui/repository-settings/fork-settings.tsx",
+      "src": "For my own purposes",
+      "dst": "仅用于个人用途"
+    },
+    {
+      "file": "ui/repository-settings/fork-settings.tsx",
+      "src": "I'll be using this fork…",
+      "dst": "我将使用此 Fork…"
+    },
+    {
+      "file": "ui/repository-settings/git-config.tsx",
+      "src": "Use my global Git config",
+      "dst": "使用全局 Git 配置"
+    },
+    {
+      "file": "ui/repository-settings/git-config.tsx",
+      "src": "Use a local Git config",
+      "dst": "使用本地 Git 配置"
+    },
+    {
+      "file": "ui/repository-settings/git-config.tsx",
+      "src": "For this repository I wish to",
+      "dst": "对于此仓库，我希望"
+    },
+    {
+      "file": "ui/repository-settings/git-ignore.tsx",
+      "src": "Editing ",
+      "dst": "正在编辑 ",
+      "role": "jsx:child",
+      "nextLit": ". This file specifies intentionally untracked files that Git should ignore. Files already tracked by Git are not affected."
+    },
+    {
+      "file": "ui/repository-settings/git-ignore.tsx",
+      "src": ". This file specifies intentionally untracked files that Git should ignore. Files already tracked by Git are not affected.",
+      "dst": "。此文件用于指定 Git 应忽略的有意未跟踪的文件。已由 Git 跟踪的文件不受影响。",
+      "role": "jsx:child",
+      "prevLit": "Editing "
+    },
+    {
+      "file": "ui/repository-settings/git-ignore.tsx",
+      "src": "Learn more about gitignore files",
+      "dst": "进一步了解 gitignore 文件"
+    },
+    {
+      "file": "ui/repository-settings/git-ignore.tsx",
+      "src": "Ignored files",
+      "dst": "忽略文件",
+      "prop": "ariaLabel",
+      "role": "prop:ariaLabel"
+    },
+    {
+      "file": "ui/repository-settings/git-ignore.tsx",
+      "src": "Ignored files",
+      "dst": "忽略文件",
+      "prop": "placeholder",
+      "role": "prop:placeholder"
+    },
+    {
+      "file": "ui/repository-settings/no-remote.tsx",
+      "src": "Publish",
+      "dst": "发布",
+      "prop": "actionTitle"
+    },
+    {
+      "file": "ui/repository-settings/no-remote.tsx",
+      "src": "Publish your repository to GitHub. Need help?",
+      "dst": "将你的仓库发布到 GitHub。需要帮助？"
+    },
+    {
+      "file": "ui/repository-settings/no-remote.tsx",
+      "src": "Learn more about remote repositories.",
+      "dst": "进一步了解远程仓库。"
+    },
+    {
+      "file": "ui/repository-settings/remote.tsx",
+      "src": "Remote URL",
+      "dst": "远程 URL",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Repository settings",
+      "dst": "仓库设置",
+      "prop": "title"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Remote",
+      "dst": "远程",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Ignored files",
+      "dst": "忽略文件"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Git config",
+      "dst": "Git 配置"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Fork behavior",
+      "dst": "Fork 行为"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Save",
+      "dst": "保存",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Account",
+      "dst": "账户",
+      "prop": "label"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "None (unassigned)",
+      "dst": "无（未分配）"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": " (signed out)",
+      "dst": "（已退出登录）",
+      "role": "jsx:child",
+      "prevLit": "@"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "The account used for GitHub API requests and HTTPS authentication. This does not change your Git author name or email.",
+      "dst": "用于 GitHub API 请求和 HTTPS 身份验证的账户。这不会更改你的 Git 作者姓名或邮箱。"
+    },
+    {
+      "file": "ui/reset/warning-before-reset.tsx",
+      "src": "Reset to commit",
+      "dst": "重置到提交",
+      "prop": "title"
+    },
+    {
+      "file": "ui/reset/warning-before-reset.tsx",
+      "src": "You have changes in progress. Resetting to a previous commit might result in some of these changes being lost. Do you want to continue anyway?",
+      "dst": "你有正在进行的更改。重置到之前的提交可能会导致其中部分更改丢失。确定仍要继续吗？"
+    },
+    {
+      "file": "ui/reset/warning-before-reset.tsx",
+      "src": "Continue",
+      "dst": "继续",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/resizable/resizable.tsx",
+      "src": "increased",
+      "dst": "已增加"
+    },
+    {
+      "file": "ui/resizable/resizable.tsx",
+      "src": "decreased",
+      "dst": "已减小"
+    },
+    {
+      "file": "ui/resizable/resizable.tsx",
+      "src": "Resize handle",
+      "dst": "调整大小手柄",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/saml-reauth-required/saml-reauth-required.tsx",
+      "src": "Continue in browser",
+      "dst": "在浏览器中继续",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/saml-reauth-required/saml-reauth-required.tsx",
+      "src": "Re-authorization required",
+      "dst": "需要重新授权",
+      "prop": "title"
+    },
+    {
+      "file": "ui/saml-reauth-required/saml-reauth-required.tsx",
+      "src": "The \"",
+      "dst": "“",
+      "role": "jsx:child",
+      "nextLit": "\" organization has enabled or enforced SAML SSO. To access this repository, you must sign in again and grant GitHub Desktop permission to access the organization's repositories."
+    },
+    {
+      "file": "ui/saml-reauth-required/saml-reauth-required.tsx",
+      "src": "\" organization has enabled or enforced SAML SSO. To access this repository, you must sign in again and grant GitHub Desktop permission to access the organization's repositories.",
+      "dst": "”组织已启用或强制实施 SAML SSO。要访问此仓库，你必须重新登录并授予 GitHub Desktop 访问该组织仓库的权限。",
+      "role": "jsx:child",
+      "prevLit": "The \""
+    },
+    {
+      "file": "ui/saml-reauth-required/saml-reauth-required.tsx",
+      "src": "Would you like to open a browser to grant GitHub Desktop permission to access the repository?",
+      "dst": "是否要打开浏览器以授予 GitHub Desktop 访问此仓库的权限？"
+    },
+    {
+      "file": "ui/secret-scanning/bypass-push-protection-dialog.tsx",
+      "src": "It's used in tests",
+      "dst": "用于测试",
+      "prop": "title"
+    },
+    {
+      "file": "ui/secret-scanning/bypass-push-protection-dialog.tsx",
+      "src": "The secret poses no risk. If anyone finds it, they cannot do any damage or gain access to sensitive information.",
+      "dst": "该机密不存在风险。即使有人发现它，也无法造成任何损害或获取敏感信息。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/secret-scanning/bypass-push-protection-dialog.tsx",
+      "src": "It's a false positive",
+      "dst": "这是误报",
+      "prop": "title"
+    },
+    {
+      "file": "ui/secret-scanning/bypass-push-protection-dialog.tsx",
+      "src": "The detected string is not a secret",
+      "dst": "检测到的字符串不是机密",
+      "prop": "description"
+    },
+    {
+      "file": "ui/secret-scanning/bypass-push-protection-dialog.tsx",
+      "src": "I'll fix it later",
+      "dst": "我稍后修复",
+      "prop": "title"
+    },
+    {
+      "file": "ui/secret-scanning/bypass-push-protection-dialog.tsx",
+      "src": "The secret is real, I understand the risk, and I will need to revoke it. This will open a security alert and notify admins of this repository.",
+      "dst": "该机密是真实的，我了解相关风险，并将需要撤销它。此操作将创建一个安全警报并通知此仓库的管理员。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/secret-scanning/bypass-push-protection-dialog.tsx",
+      "src": "Bypass push detection",
+      "dst": "绕过推送检测",
+      "prop": "title"
+    },
+    {
+      "file": "ui/secret-scanning/bypass-push-protection-dialog.tsx",
+      "src": "Allow me to expose this secret",
+      "dst": "允许我公开此机密",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Push blocked: secret detected",
+      "dst": "推送已阻止：检测到机密",
+      "prop": "title"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Secret Scanning",
+      "dst": "机密扫描"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "found secret(s) in the commit(s) you attempted to push.",
+      "dst": "在你尝试推送的提交中发现了机密。"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Allowing secrets risks exposure. Consider",
+      "dst": "允许包含机密存在泄露风险。建议"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "removing the secret from your commit and commit history.",
+      "dst": "从提交和提交历史记录中移除该机密。"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Exposing this secret can allow someone to:",
+      "dst": "公开此机密可能会让他人能够："
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Verify the identity of the secret(s)",
+      "dst": "验证机密的身份"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Know which resources the secret(s) can access",
+      "dst": "了解机密可访问的资源"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Act on behalf of the secret's owner",
+      "dst": "代表机密所有者执行操作"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Push the secret(s) to this repository without being blocked",
+      "dst": "将机密推送到此仓库而不被阻止"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Bypass",
+      "dst": "绕过"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Bypassed",
+      "dst": "已绕过"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Secrets",
+      "dst": "机密列表",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-location.tsx",
+      "src": "Copy the full SHA",
+      "dst": "复制完整 SHA",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-location.tsx",
+      "src": "at line ",
+      "dst": "，行 "
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-location.tsx",
+      "src": "Show Less Locations",
+      "dst": "收起更多位置"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-location.tsx",
+      "src": "Show More locations",
+      "dst": "显示更多位置"
+    },
+    {
+      "file": "ui/shell/shell-error.tsx",
+      "src": "Unable to open shell",
+      "dst": "无法打开终端",
+      "prop": "title"
+    },
+    {
+      "file": "ui/shell/shell-error.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/shell/shell-error.tsx",
+      "src": "Open options",
+      "dst": "打开选项",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/sign-in/sign-in.tsx",
+      "src": "Sign in using your browser",
+      "dst": "使用浏览器登录"
+    },
+    {
+      "file": "ui/sign-in/sign-in.tsx",
+      "src": "Sign in",
+      "dst": "登录"
+    },
+    {
+      "file": "ui/sign-in/sign-in.tsx",
+      "src": "Your browser will redirect you back to GitHub Desktop once you've signed in. If your browser asks for your permission to launch GitHub Desktop, please allow it.",
+      "dst": "登录完成后，浏览器会将你重定向回 GitHub Desktop。如果浏览器请求允许启动 GitHub Desktop，请点击允许。"
+    },
+    {
+      "file": "ui/sign-in/sign-in.tsx",
+      "src": "Continue with browser",
+      "dst": "在浏览器中继续"
+    },
+    {
+      "file": "ui/sign-in/sign-in.tsx",
+      "src": "Continue",
+      "dst": "继续"
+    },
+    {
+      "file": "ui/sign-in/sign-in.tsx",
+      "src": "Enterprise address",
+      "dst": "Enterprise 地址",
+      "prop": "label"
+    },
+    {
+      "file": "ui/sign-in/sign-in.tsx",
+      "src": "Sign in as ",
+      "dst": "请使用账户 ",
+      "role": "jsx:child",
+      "nextLit": " on"
+    },
+    {
+      "file": "ui/sign-in/sign-in.tsx",
+      "src": " on",
+      "dst": " 登录",
+      "role": "jsx:child",
+      "prevLit": "Sign in as ",
+      "nextLit": " to continue."
+    },
+    {
+      "file": "ui/sign-in/sign-in.tsx",
+      "src": " to continue.",
+      "dst": " 以继续。",
+      "role": "jsx:child",
+      "prevLit": " on"
+    },
+    {
+      "file": "ui/ssh/add-ssh-host.tsx",
+      "src": "SSH Host",
+      "dst": "SSH 主机",
+      "prop": "title"
+    },
+    {
+      "file": "ui/ssh/add-ssh-host.tsx",
+      "src": "The authenticity of host '",
+      "dst": "无法验证主机“",
+      "role": "jsx:child",
+      "nextLit": " ("
+    },
+    {
+      "file": "ui/ssh/add-ssh-host.tsx",
+      "src": ")' can't be established. ",
+      "dst": ")”的真实性。",
+      "role": "jsx:child",
+      "prevLit": " (",
+      "nextLit": " key fingerprint is"
+    },
+    {
+      "file": "ui/ssh/add-ssh-host.tsx",
+      "src": " key fingerprint is",
+      "dst": " 密钥指纹为",
+      "role": "jsx:child",
+      "prevLit": ")' can't be established. ",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/ssh/add-ssh-host.tsx",
+      "src": "Are you sure you want to continue connecting?",
+      "dst": "确定要继续连接吗？"
+    },
+    {
+      "file": "ui/ssh/add-ssh-host.tsx",
+      "src": "Yes",
+      "dst": "是",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/ssh/add-ssh-host.tsx",
+      "src": "No",
+      "dst": "否",
+      "prop": "cancelButtonText",
+      "role": "prop:cancelButtonText"
+    },
+    {
+      "file": "ui/ssh/ssh-key-passphrase.tsx",
+      "src": "SSH Key Passphrase",
+      "dst": "SSH 密钥密码",
+      "prop": "title"
+    },
+    {
+      "file": "ui/ssh/ssh-key-passphrase.tsx",
+      "src": "Remember passphrase",
+      "dst": "记住密码",
+      "prop": "label"
+    },
+    {
+      "file": "ui/ssh/ssh-user-password.tsx",
+      "src": "SSH User Password",
+      "dst": "SSH 用户密码",
+      "prop": "title"
+    },
+    {
+      "file": "ui/ssh/ssh-user-password.tsx",
+      "src": "Remember password",
+      "dst": "记住密码",
+      "prop": "label"
+    },
+    {
+      "file": "ui/stash-changes/overwrite-stashed-changes-dialog.tsx",
+      "src": "Overwrite stash?",
+      "dst": "覆盖贮藏？",
+      "prop": "title"
+    },
+    {
+      "file": "ui/stash-changes/overwrite-stashed-changes-dialog.tsx",
+      "src": "Are you sure you want to proceed? This will overwrite your existing stash with your current changes.",
+      "dst": "确定要继续吗？这将使用你当前的更改覆盖现有的贮藏。"
+    },
+    {
+      "file": "ui/stash-changes/overwrite-stashed-changes-dialog.tsx",
+      "src": "Overwrite",
+      "dst": "覆盖",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/stash-changes/stash-and-switch-branch-dialog.tsx",
+      "src": "Switch branch",
+      "dst": "切换分支",
+      "prop": "title",
+      "role": "prop:title"
+    },
+    {
+      "file": "ui/stash-changes/stash-and-switch-branch-dialog.tsx",
+      "src": "Switch branch",
+      "dst": "切换分支",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/stash-changes/stash-and-switch-branch-dialog.tsx",
+      "src": " Your current stash will be overwritten by creating a new stash",
+      "dst": " 创建新贮藏将覆盖你当前的贮藏"
+    },
+    {
+      "file": "ui/stash-changes/stash-and-switch-branch-dialog.tsx",
+      "src": "Your in-progress work will be stashed on this branch for you to return to later",
+      "dst": "你正在进行的工作将贮藏在此分支上，以便稍后返回继续",
+      "prop": "description"
+    },
+    {
+      "file": "ui/stash-changes/stash-and-switch-branch-dialog.tsx",
+      "src": "Your in-progress work will follow you to the new branch",
+      "dst": "你正在进行的工作将随你一起移至新分支",
+      "prop": "description"
+    },
+    {
+      "file": "ui/stash-changes/stash-and-switch-branch-dialog.tsx",
+      "src": "You have changes on this branch. What would you like to do with them?",
+      "dst": "你在此分支上有未提交的更改。你想如何处理它们？",
+      "prop": "label"
+    },
+    {
+      "file": "ui/suggested-actions/dropdown-suggested-action.tsx",
+      "src": "Suggested actions for this branch",
+      "dst": "此分支的建议操作",
+      "prop": "dropdownAriaLabel"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "GitHub Open Source Applications Terms and Conditions",
+      "dst": "GitHub 开源应用程序条款和条件",
+      "prop": "title"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "You need to",
+      "dst": "你需要",
+      "role": "jsx:child",
+      "nextLit": "to display these notifications from GitHub Desktop."
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "grant permission",
+      "dst": "授予权限"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "to display these notifications from GitHub Desktop.",
+      "dst": "才能显示来自 GitHub Desktop 的这些通知。",
+      "role": "jsx:child",
+      "prevLit": "You need to"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": " GitHub Desktop has no permission to display notifications. Please, enable them in the",
+      "dst": " GitHub Desktop 没有显示通知的权限。请在以下页面启用通知：",
+      "role": "jsx:child",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Notifications Settings",
+      "dst": "通知设置"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "properly configured",
+      "dst": "已正确配置"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "enabled",
+      "dst": "已启用"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Make sure notifications are ",
+      "dst": "请确保 GitHub Desktop 的通知",
+      "role": "jsx:child",
+      "nextLit": " for GitHub Desktop in the"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": " for GitHub Desktop in the",
+      "dst": "，可查看",
+      "role": "jsx:child",
+      "prevLit": "Make sure notifications are ",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Pull Request Review",
+      "dst": "Pull Request 审查"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Pull Request Comment",
+      "dst": "Pull Request 评论"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Pull Request Checks Failed",
+      "dst": "Pull Request 检查失败"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Select the type of notification to display:",
+      "dst": "选择要显示的通知类型："
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Done!",
+      "dst": "完成！"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "No pull requests found",
+      "dst": "未找到 Pull Request"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Pull requests for ",
+      "dst": "Pull Request 列表 — ",
+      "role": "jsx:child",
+      "nextLit": ":"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "No reviews found",
+      "dst": "未找到审查"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Reviews:",
+      "dst": "审查："
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "No comments found",
+      "dst": "未找到评论"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Comments:",
+      "dst": "评论："
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "by ",
+      "dst": "作者：",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Review without body",
+      "dst": "无正文的审查"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": " (Draft)",
+      "dst": "（草稿）",
+      "role": "jsx:child",
+      "prevLit": "#",
+      "nextLit": ":"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Test Notifications",
+      "dst": "测试通知",
+      "prop": "title"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Back",
+      "dst": "返回",
+      "prop": "cancelButtonText",
+      "role": "prop:cancelButtonText"
+    },
+    {
+      "file": "ui/thank-you/thank-you.tsx",
+      "src": "Thanks so much for all your hard work on GitHub Desktop",
+      "dst": "非常感谢你为 GitHub Desktop",
+      "role": "jsx:child",
+      "nextLit": ". We're so grateful for your willingness to contribute and make the app better for everyone!"
+    },
+    {
+      "file": "ui/thank-you/thank-you.tsx",
+      "src": ". We're so grateful for your willingness to contribute and make the app better for everyone!",
+      "dst": " 付出的辛勤努力。衷心感谢你乐于贡献，让这款应用惠及每一个人！",
+      "role": "jsx:child",
+      "prevLit": "Thanks so much for all your hard work on GitHub Desktop"
+    },
+    {
+      "file": "ui/thank-you/thank-you.tsx",
+      "src": "You contributed:",
+      "dst": "你的贡献："
+    },
+    {
+      "file": "ui/unknown-authors/unknown-authors-dialog.tsx",
+      "src": "Unknown co-authors",
+      "dst": "未知的共同作者",
+      "prop": "title"
+    },
+    {
+      "file": "ui/unknown-authors/unknown-authors-dialog.tsx",
+      "src": "Commit anyway",
+      "dst": "仍然提交",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/unknown-authors/unknown-authors-dialog.tsx",
+      "src": " users weren't found and won't be added as co-authors of this commit. Are you sure you want to commit?",
+      "dst": " 位用户未找到，将不会添加为此提交的共同作者。确定要提交吗？"
+    },
+    {
+      "file": "ui/unknown-authors/unknown-authors-dialog.tsx",
+      "src": "These users weren't found and won't be added as co-authors of this commit. Are you sure you want to commit?",
+      "dst": "未找到这些用户，他们将不会添加为此提交的共同作者。确定要提交吗？"
+    },
+    {
+      "file": "ui/untrusted-certificate/untrusted-certificate.tsx",
+      "src": "Untrusted server",
+      "dst": "不受信任的服务器",
+      "prop": "title"
+    },
+    {
+      "file": "ui/untrusted-certificate/untrusted-certificate.tsx",
+      "src": "GitHub Desktop cannot verify the identity of ",
+      "dst": "GitHub Desktop 无法验证 ",
+      "role": "jsx:child",
+      "nextLit": ". The certificate ("
+    },
+    {
+      "file": "ui/untrusted-certificate/untrusted-certificate.tsx",
+      "src": ". The certificate (",
+      "dst": " 的身份。证书（",
+      "role": "jsx:child",
+      "prevLit": "GitHub Desktop cannot verify the identity of ",
+      "nextLit": ") is invalid or untrusted."
+    },
+    {
+      "file": "ui/untrusted-certificate/untrusted-certificate.tsx",
+      "src": ") is invalid or untrusted.",
+      "dst": "）无效或不受信任。",
+      "role": "jsx:child",
+      "prevLit": ". The certificate ("
+    },
+    {
+      "file": "ui/untrusted-certificate/untrusted-certificate.tsx",
+      "src": "This may indicate attackers are trying to steal your data.",
+      "dst": "这可能意味着攻击者正试图窃取你的数据。"
+    },
+    {
+      "file": "ui/untrusted-certificate/untrusted-certificate.tsx",
+      "src": "In some cases, this may be expected. For example:",
+      "dst": "在某些情况下，这可能是正常现象。例如："
+    },
+    {
+      "file": "ui/untrusted-certificate/untrusted-certificate.tsx",
+      "src": "If this is a GitHub Enterprise trial.",
+      "dst": "这是 GitHub Enterprise 试用版。"
+    },
+    {
+      "file": "ui/untrusted-certificate/untrusted-certificate.tsx",
+      "src": "If your GitHub Enterprise instance is run on an unusual top-level domain.",
+      "dst": "你的 GitHub Enterprise 实例运行在非常见顶级域名上。"
+    },
+    {
+      "file": "ui/untrusted-certificate/untrusted-certificate.tsx",
+      "src": "If you are unsure of what to do, cancel and contact your system administrator.",
+      "dst": "如果你不确定该如何操作，请取消并联系系统管理员。"
+    },
+    {
+      "file": "ui/untrusted-certificate/untrusted-certificate.tsx",
+      "src": "Add certificate",
+      "dst": "添加证书",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/workflow-push-rejected/workflow-push-rejected.tsx",
+      "src": "Continue in browser",
+      "dst": "在浏览器中继续",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/workflow-push-rejected/workflow-push-rejected.tsx",
+      "src": "Push rejected",
+      "dst": "推送被拒绝",
+      "prop": "title"
+    },
+    {
+      "file": "ui/workflow-push-rejected/workflow-push-rejected.tsx",
+      "src": "The push was rejected by the server for containing a modification to the workflow file ",
+      "dst": "推送被服务器拒绝，因为其中包含对工作流文件 ",
+      "role": "jsx:child",
+      "nextLit": ". In order to be able to push to workflow files GitHub Desktop needs to request additional permissions."
+    },
+    {
+      "file": "ui/workflow-push-rejected/workflow-push-rejected.tsx",
+      "src": ". In order to be able to push to workflow files GitHub Desktop needs to request additional permissions.",
+      "dst": " 的修改。若要推送工作流文件，GitHub Desktop 需要请求额外的权限。",
+      "role": "jsx:child",
+      "prevLit": "The push was rejected by the server for containing a modification to the workflow file "
+    },
+    {
+      "file": "ui/workflow-push-rejected/workflow-push-rejected.tsx",
+      "src": "Would you like to open a browser to grant GitHub Desktop permission to update workflow files?",
+      "dst": "是否要打开浏览器以授予 GitHub Desktop 更新工作流文件的权限？"
+    }
+  ],
+  "skip": [
+    {
+      "file": "ui/no-repositories/no-repositories-view.tsx",
+      "src": "submit",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "static/empty-no-pull-requests.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment-like.tsx",
+      "src": "bottom",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment-like.tsx",
+      "src": "top",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment-like.tsx",
+      "src": "true",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment-like.tsx",
+      "src": "PullRequestComment",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/notifications/pull-request-comment.tsx",
+      "src": "COMMENTED",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/notifications/pull-request-review-helpers.ts",
+      "src": "$EG",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/octicons/octicon.tsx",
+      "src": "octicon",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/octicons/octicon.tsx",
+      "src": "true",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/open-with-external-editor/open-with-external-editor.tsx",
+      "src": "other",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/accessibility.tsx",
+      "src": "underline",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/preferences/accessibility.tsx",
+      "src": "none",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": "Enterprise",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": "GitHub.com",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": "GitHub Enterprise",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": " GitHub.com",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": " GitHub Enterprise",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/advanced.tsx",
+      "src": "Git Credential Manager",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "static/ghd_dark.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "static/ghd_light.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "pwsh",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "powershell",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "cmd",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "main",
+      "reason": "git-arg"
+    },
+    {
+      "file": "ui/preferences/git.tsx",
+      "src": "master",
+      "reason": "git-arg"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "other",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "exe",
+      "reason": "file-ext"
+    },
+    {
+      "file": "ui/preferences/integrations.tsx",
+      "src": "GitHub Copilot",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Copilot",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Git",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "accounts",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "integrations",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "copilot",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "git",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "appearance",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "notifications",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "prompts",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "advanced",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "accessibility",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "chat",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "completions",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "session",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "weekly",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/repository-settings/git-config.tsx",
+      "src": "Global",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/repository-settings/git-config.tsx",
+      "src": "Local",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/repository-settings/git-ignore.tsx",
+      "src": "gitignore",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Remote",
+      "reason": "enum-key",
+      "role": "expr"
+    },
+    {
+      "file": "ui/resizable/resizable.tsx",
+      "src": "Increase",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/resizable/resizable.tsx",
+      "src": "Decrease",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/stash-changes/stash-and-switch-branch-dialog.tsx",
+      "src": "stash and checkout",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/suggested-actions/dropdown-suggested-action.tsx",
+      "src": "The DropdownSuggestedActions component was provided an empty array. It requires an array of at least one item.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/suggested-actions/dropdown-suggested-action.tsx",
+      "src": "primary",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/suggested-actions/suggested-action-group.tsx",
+      "src": "normal",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/suggested-actions/suggested-action-group.tsx",
+      "src": "div",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/tab-bar-item.tsx",
+      "src": "previous",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/tab-bar-item.tsx",
+      "src": "next",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/tab-bar-type.ts",
+      "src": "Tabs",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/tab-bar-type.ts",
+      "src": "Switch",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/tab-bar-type.ts",
+      "src": "Vertical",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/terminal.tsx",
+      "src": "\u001b[?25l",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "These GitHub Open Source Applications Terms and Conditions (\"Application Terms\") are a legal agreement between you (either as an individual or on behalf of an entity) and GitHub, Inc. regarding your use of GitHub's applications, such as GitHub Desktop™ and associated documentation (\"Software\"). These Application Terms apply to the executable code version of the Software. Source code for the Software is available separately and free of charge under open source software license agreements. If you do not agree to all of the terms in these Application Terms, do not download, install, use, or copy the Software.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Connecting to GitHub",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "If you configure the Software to work with one or more accounts on the GitHub.com website or with an instance of GitHub Enterprise Server, your use of the Software will also be governed your applicable GitHub.com website Terms of Service and/or the license agreement applicable to your instance of GitHub Enterprise (\"GitHub Terms\").",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Any use of the Software that violates your applicable GitHub Terms will also be a violation of these Application Terms.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Open Source Licenses and Notices",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "The open source license for the Software is included in the \"Open Source Notices\" documentation that is included with the Software. That documentation also includes copies of all applicable open source licenses.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "To the extent the terms of the licenses applicable to open source components require GitHub to make an offer to provide source code in connection with the Software, such offer is hereby made, and you may exercise it by contacting GitHub:",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "contact",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Unless otherwise agreed to in writing with GitHub, your agreement with GitHub will always include, at a minimum, these Application Terms. Open source software licenses for the Software's source code constitute separate written agreements. To the limited extent that the open source software licenses expressly supersede these Application Terms, the open source licenses govern your agreement with GitHub for the use of the Software or specific included components of the Software.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "GitHub's Logos",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "The license grant included with the Software is not for GitHub's trademarks, which include the Software logo designs. GitHub reserves all trademark and copyright rights in and to all GitHub trademarks. GitHub's logos include, for instance, the stylized designs that include \"logo\" in the file title in the \"logos\" folder.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "The names GitHub, GitHub Desktop, GitHub for Mac, GitHub for Windows, Atom, the Octocat, and related GitHub logos and/or stylized names are trademarks of GitHub. You agree not to display or use these trademarks in any manner without GitHub's prior, written permission, except as allowed by GitHub's Logos and Usage Policy:",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "logos",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Privacy",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "The Software may collect personal information. You may control what information the Software collects in the settings panel. If the Software does collect personal information on GitHub's behalf, GitHub will process that information in accordance with the",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "GitHub Privacy Statement",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Additional Services",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Auto-Update Services",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "The Software may include an auto-update service (\"Service\"). If you choose to use the Service or you download Software that automatically enables the Service, GitHub will automatically update the Software when a new version is available.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Disclaimers and Limitations of Liability",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "THE SERVICE IS PROVIDED ON AN \"AS IS\" BASIS, AND NO WARRANTY, EITHER EXPRESS OR IMPLIED, IS GIVEN. YOUR USE OF THE SERVICE IS AT YOUR SOLE RISK. GitHub does not warrant that (i) the Service will meet your specific requirements; (ii) the Service is fully compatible with any particular platform; (iii) your use of the Service will be uninterrupted, timely, secure, or error-free; (iv) the results that may be obtained from the use of the Service will be accurate or reliable; (v) the quality of any products, services, information, or other material purchased or obtained by you through the Service will meet your expectations; or (vi) any errors in the Service will be corrected.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT GITHUB SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA OR OTHER INTANGIBLE LOSSES (EVEN IF GITHUB HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RELATED TO THE SERVICE, including, for example: (i) the use or the inability to use the Service; (ii) the cost of procurement of substitute goods and services resulting from any goods, data, information or services purchased or obtained or messages received or transactions entered into through or from the Service; (iii) unauthorized access to or alteration of your transmissions or data; (iv) statements or conduct of any third-party on the Service; (v) or any other matter relating to the Service.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "GitHub reserves the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Service (or any part thereof) with or without notice. GitHub shall not be liable to you or to any third-party for any price change, suspension or discontinuance of the Service.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Miscellanea",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "No Waiver. The failure of GitHub to exercise or enforce any right or provision of these Application Terms shall not constitute a waiver of such right or provision.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Entire Agreement. These Application Terms, together with any applicable Privacy Notices, constitutes the entire agreement between you and GitHub and governs your use of the Software, superseding any prior agreements between you and GitHub (including, but not limited to, any prior versions of the Application Terms).",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Governing Law. You agree that these Application Terms and your use of the Software are governed under California law and any dispute related to the Software must be brought in a tribunal of competent jurisdiction located in or near San Francisco, California.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Third-Party Packages. The Software supports third-party \"Packages\" which may modify, add, remove, or alter the functionality of the Software. These Packages are not covered by these Application Terms and may include their own license which governs your use of that particular package.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "No Modifications; Complete Agreement. These Application Terms may only be modified by a written amendment signed by an authorized representative of GitHub, or by the posting by GitHub of a revised version. These Application Terms, together with any applicable Open Source Licenses and Notices and GitHub's Privacy Statement, represent the complete and exclusive statement of the agreement between you and us. These Application Terms supersede any proposal or prior agreement oral or written, and any other communications between you and GitHub relating to the subject matter of these terms.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "License to GitHub Policies. These Application Terms are licensed under the",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Creative Commons Attribution license",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": ". You may use it freely under the terms of the Creative Commons license.",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "Contact Us. Please send any questions about these Application Terms to ",
+      "reason": "license-legal"
+    },
+    {
+      "file": "ui/terms-and-conditions/terms-and-conditions.tsx",
+      "src": "support@github.com",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "PullRequestReview",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "PullRequestComment",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "COMMENTED",
+      "reason": "enum-key"
+    }
+  ]
+}

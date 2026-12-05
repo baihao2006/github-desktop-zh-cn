@@ -1,0 +1,2514 @@
+{
+  "domain": "renderer-lib-errors",
+  "scoped": [
+    {
+      "file": "lib/account-credential.ts",
+      "src": "Unable to read stored OAuth credentials. Please sign in again.",
+      "dst": "无法读取已存储的 OAuth 凭据。请重新登录。"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "Unable to publish repository. Please check if you have an internet connection and try again.",
+      "dst": "无法发布仓库。请检查网络连接后重试。"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "No Copilot endpoint available",
+      "dst": "没有可用的 Copilot 端点"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "Rate limited, try again in a few minutes.",
+      "dst": "请求受到速率限制，请几分钟后重试。"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "Unauthorized: error with authentication.",
+      "dst": "未授权：身份验证出错。"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "Unauthorized: not licensed to use Copilot.",
+      "dst": "未授权：未获得 Copilot 使用许可。"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "Unauthorized: not authorized to use this Copilot feature.",
+      "dst": "未授权：无权使用此 Copilot 功能。"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "Integration does not have GitHub chat enabled.",
+      "dst": "此集成未启用 GitHub 聊天功能。"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "Unauthorized: unknown.",
+      "dst": "未授权：未知错误。"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "Client issue: unsupported API version.",
+      "dst": "客户端问题：不支持的 API 版本。"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "Something went wrong. Please, try again later.",
+      "dst": "出现错误，请稍后重试。"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "No data line found in response",
+      "dst": "响应中未找到数据行"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "No choice found in response",
+      "dst": "响应中未找到候选项"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "No message found in response",
+      "dst": "响应中未找到消息"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "In progress",
+      "dst": "进行中"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "Action required",
+      "dst": "需要操作"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "Canceled",
+      "dst": "已取消"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "Timed out",
+      "dst": "已超时"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "Failed",
+      "dst": "失败"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "Neutral",
+      "dst": "中性"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "Successful",
+      "dst": "成功"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "Skipped",
+      "dst": "已跳过"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "Marked as stale",
+      "dst": "已标记为过期"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "after",
+      "dst": "耗时",
+      "role": "expr"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "Code scanning results",
+      "dst": "代码扫描结果"
+    },
+    {
+      "file": "lib/credential-sessions.ts",
+      "src": "Your GitHub session could not be renewed. Please sign in again.",
+      "dst": "无法续订你的 GitHub 会话。请重新登录。"
+    },
+    {
+      "file": "lib/credential-sessions.ts",
+      "src": "This account does not have a refreshable token.",
+      "dst": "此账户没有可刷新的令牌。"
+    },
+    {
+      "file": "lib/credential-sessions.ts",
+      "src": "Token renewal is in progress. Try again when it finishes.",
+      "dst": "令牌正在续订中，请完成后重试。"
+    },
+    {
+      "file": "lib/credential-sessions.ts",
+      "src": "Choose a valid token expiration date and time.",
+      "dst": "请选择有效的令牌过期日期和时间。"
+    },
+    {
+      "file": "lib/credential-sessions.ts",
+      "src": "Token expiration controls are only available when the test menu is enabled.",
+      "dst": "令牌过期控制项仅在启用测试菜单时可用。"
+    },
+    {
+      "file": "lib/credential-sessions.ts",
+      "src": "OAuth revocation timed out.",
+      "dst": "OAuth 撤销超时。"
+    },
+    {
+      "file": "lib/credential-sessions.ts",
+      "src": "Cannot renew a credential without a refresh token.",
+      "dst": "缺少刷新令牌，无法续订凭据。"
+    },
+    {
+      "file": "lib/credential-sessions.ts",
+      "src": "Unable to renew your GitHub session. Check your connection and try again shortly.",
+      "dst": "无法续订你的 GitHub 会话。请检查网络连接并稍后重试。"
+    },
+    {
+      "file": "lib/credential-sessions.ts",
+      "src": "Unable to save renewed GitHub credentials. Please sign in again.",
+      "dst": "无法保存续订后的 GitHub 凭据。请重新登录。"
+    },
+    {
+      "file": "lib/editors/launch.ts",
+      "src": "Options",
+      "dst": "选项"
+    },
+    {
+      "file": "lib/format-date.ts",
+      "src": "Invalid date",
+      "dst": "无效日期"
+    },
+    {
+      "file": "lib/format-relative.ts",
+      "src": "en-US",
+      "dst": "zh-CN",
+      "role": "expr"
+    },
+    {
+      "file": "lib/git/checkout.ts",
+      "src": "Switching to branch",
+      "dst": "正在切换分支"
+    },
+    {
+      "file": "lib/git/checkout.ts",
+      "src": "Checking out commit",
+      "dst": "正在检出提交"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "Authentication failed. Some common reasons include:\n\n- You are not logged in to your account: see File > Options.\n- You may need to log out and log back in to refresh your token.\n- You do not have permission to access this repository.\n- The repository is archived on GitHub. Check the repository settings to confirm you are still permitted to push commits.\n- If you use SSH authentication, check that your key is added to the ssh-agent and associated with your account.\n- If you use SSH authentication, ensure the host key verification passes for your repository hosting service.\n- If you used username / password authentication, you might need to use a Personal Access Token instead of your account password. Check the documentation of your repository hosting service.",
+      "dst": "身份验证失败。常见原因包括：\n\n- 你尚未登录账户：请查看“文件 > 选项”。\n- 你可能需要退出登录并重新登录以刷新令牌。\n- 你没有访问此仓库的权限。\n- 该仓库已在 GitHub 上归档。请检查仓库设置以确认你仍有权限推送提交。\n- 如果你使用 SSH 身份验证，请检查你的密钥是否已添加到 ssh-agent 并关联到你的账户。\n- 如果你使用 SSH 身份验证，请确保通过了仓库托管服务的主机密钥验证。\n- 如果你使用用户名/密码进行身份验证，可能需要改用个人访问令牌代替账户密码。请查阅仓库托管服务的相关文档。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "Unsupported git configuration value.",
+      "dst": "不支持的 Git 配置值。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The SSH key is unverified.",
+      "dst": "SSH 密钥未经验证。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The remote disconnected. Check your Internet connection and try again.",
+      "dst": "远程连接已断开。请检查网络连接后重试。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The host is down. Check your Internet connection and try again.",
+      "dst": "主机不可用。请检查网络连接后重试。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "We found some conflicts while trying to rebase. Please resolve the conflicts before continuing.",
+      "dst": "尝试变基时发现冲突。请先解决冲突再继续。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "We found some conflicts while trying to merge. Please resolve the conflicts and commit the changes.",
+      "dst": "尝试合并时发现冲突。请解决冲突并提交更改。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The repository does not seem to exist anymore. You may not have access, or it may have been deleted or renamed.",
+      "dst": "该仓库似乎已不存在。你可能没有访问权限，或者该仓库已被删除或重命名。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The repository has been updated since you last pulled. Try pulling before pushing.",
+      "dst": "自上次拉取以来，该仓库已有更新。请尝试先拉取再推送。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "Could not delete the branch. It was probably already deleted.",
+      "dst": "无法删除该分支。它可能已被删除。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The branch is the repository's default branch and cannot be deleted.",
+      "dst": "该分支是仓库的默认分支，无法删除。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "To finish reverting, please merge and commit the changes.",
+      "dst": "要完成还原，请合并并提交更改。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "There aren’t any changes left to apply.",
+      "dst": "没有剩余可应用的更改。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "There aren’t any remote branches that match the current branch.",
+      "dst": "没有与当前分支匹配的远程分支。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "There are no changes to commit.",
+      "dst": "没有要提交的更改。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "A submodule was removed from .gitmodules, but the folder still exists in the repository. Delete the folder, commit the change, then try again.",
+      "dst": "已从 .gitmodules 中移除某个子模块，但该文件夹仍存在于仓库中。请删除该文件夹、提交更改，然后重试。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "A submodule points to a location which does not exist.",
+      "dst": "某个子模块指向的位置不存在。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "A submodule points to a commit which does not exist.",
+      "dst": "某个子模块指向的提交不存在。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "Permission denied.",
+      "dst": "权限被拒绝。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "This is not something we can merge.",
+      "dst": "无法合并此内容。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "This is not something we can rebase.",
+      "dst": "无法对此内容执行变基。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The merge you attempted is not a fast-forward, so it cannot be performed on an empty branch.",
+      "dst": "你尝试的合并不是快进合并，因此无法在空分支上执行。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The requested changes conflict with one or more files in the repository.",
+      "dst": "请求的更改与仓库中的一个或多个文件冲突。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "A branch with that name already exists.",
+      "dst": "已存在同名分支。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "Bad revision.",
+      "dst": "无效的修订版本。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "This is not a git repository.",
+      "dst": "这不是一个 Git 仓库。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "This branch is protected from force-push operations.",
+      "dst": "此分支受保护，禁止执行强制推送操作。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "This branch is protected and any changes requires an approved review. Open a pull request with changes targeting this branch instead.",
+      "dst": "此分支是受保护分支，任何更改都需要经过批准的审核。请改为打开指向此分支的 Pull Request 来提交更改。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The push operation includes a file which exceeds GitHub's file size restriction of 100MB. Please remove the file from history and try again.",
+      "dst": "推送操作包含超出 GitHub 100 MB 文件大小限制的文件。请从历史记录中移除该文件后重试。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The branch name cannot be a 40-character string of hexadecimal characters, as this is the format that Git uses for representing objects.",
+      "dst": "分支名称不能为 40 位十六进制字符串，因为这是 Git 用于表示对象的格式。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The force push has been rejected for the current branch.",
+      "dst": "当前分支的强制推送已被拒绝。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "A ref cannot be longer than 255 characters.",
+      "dst": "引用名称不能超过 255 个字符。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "Unable to merge unrelated histories in this repository.",
+      "dst": "无法在此仓库中合并无关的历史记录。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "Cannot push these commits as they contain an email address marked as private on GitHub. To push anyway, visit https://github.com/settings/emails, uncheck \"Keep my email address private\", then switch back to GitHub Desktop to push your commits. You can then enable the setting again.",
+      "dst": "无法推送这些提交，因为其中包含在 GitHub 上标记为私密的电子邮件地址。若仍需推送，请访问 https://github.com/settings/emails，取消勾选“Keep my email address private”（保持我的电子邮件地址私密），然后切回 GitHub Desktop 推送你的提交。推送完成后可重新启用该设置。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "Git LFS attribute found in global Git configuration does not match expected value.",
+      "dst": "全局 Git 配置中的 Git LFS 属性与预期值不匹配。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "This branch cannot be deleted from the remote repository because it is marked as protected.",
+      "dst": "无法从远程仓库删除此分支，因为它已被标记为受保护分支。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The push was rejected by the remote server because a required status check has not been satisfied.",
+      "dst": "由于未满足必需的状态检查，推送已被远程服务器拒绝。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The branch could not be renamed.",
+      "dst": "无法重命名该分支。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The path does not exist on disk.",
+      "dst": "磁盘上不存在该路径。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The object was not found in the Git repository.",
+      "dst": "在 Git 仓库中找不到该对象。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "This path is not a valid path inside the repository.",
+      "dst": "此路径不是仓库内的有效路径。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "A lock file already exists in the repository, which blocks this operation from completing.",
+      "dst": "仓库中已存在锁文件，导致此操作无法完成。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "There is no merge in progress, so there is nothing to abort.",
+      "dst": "当前没有正在进行的合并，无需中止。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "The remote branch does not exist.",
+      "dst": "远程分支不存在。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "Unable to switch branches as there are working directory changes which would be overwritten. Please commit or stash your changes.",
+      "dst": "无法切换分支，因为工作目录中的更改将被覆盖。请先提交或贮藏你的更改。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "There are unresolved conflicts in the working directory.",
+      "dst": "工作目录中存在未解决的冲突。"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "A tag with that name already exists",
+      "dst": "已存在同名标签"
+    },
+    {
+      "file": "lib/git/diff.ts",
+      "src": "No commits to diff...",
+      "dst": "没有可比较差异的提交…"
+    },
+    {
+      "file": "lib/git/diff.ts",
+      "src": "Diff is too large to render",
+      "dst": "差异过大，无法渲染"
+    },
+    {
+      "file": "lib/git/gitignore.ts",
+      "src": "Cannot use a symbolic link as the root .gitignore file",
+      "dst": "不能将符号链接用作根目录 .gitignore 文件"
+    },
+    {
+      "file": "lib/git/pull.ts",
+      "src": "Cannot pull from a remote whose name starts with '-'.",
+      "dst": "无法从名称以“-”开头的远程仓库拉取。"
+    },
+    {
+      "file": "lib/git/remote.ts",
+      "src": "Remote URL configuration is missing a value",
+      "dst": "远程 URL 配置缺少值"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "Finish or cancel the assisted commit run before changing this repository",
+      "dst": "更改此仓库前，请先完成或取消当前的智能辅助提交任务"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "An assisted commit run depends on files or Git metadata in this directory",
+      "dst": "当前智能辅助提交任务依赖于此目录中的文件或 Git 元数据"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "This directory is already being removed",
+      "dst": "此目录正在被移除"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "Git returned an unterminated alternate object directory",
+      "dst": "Git 返回了未闭合的备用对象目录"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "Git returned unsupported alternate path quoting",
+      "dst": "Git 返回了不受支持的备用路径引号格式"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "An assisted commit run protects these working files or shared Git metadata",
+      "dst": "智能辅助提交运行正在保护这些工作文件或共享 Git 元数据"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "An assisted commit run owns this repository",
+      "dst": "智能辅助提交运行正占用此仓库"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "Another Git operation owns repository metadata needed for assisted push",
+      "dst": "另一个 Git 操作正占用智能辅助推送所需的仓库元数据"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "An assisted commit run already owns this repository",
+      "dst": "已有智能辅助提交运行正占用此仓库"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "Assisted commit Git ownership was released",
+      "dst": "智能辅助提交的 Git 所有权已释放"
+    },
+    {
+      "file": "lib/git/submodule.ts",
+      "src": "Updating submodules",
+      "dst": "正在更新子模块",
+      "prop": "description"
+    },
+    {
+      "file": "lib/git/submodule.ts",
+      "src": "Submodules updated",
+      "dst": "子模块已更新",
+      "prop": "description"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "Parent-owned ref locks require file-backed Git refs",
+      "dst": "父级持有的引用锁需要基于文件的 Git 引用"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "Parent-owned ref locks require HEAD or a fully qualified branch",
+      "dst": "父级持有的引用锁需要 HEAD 或完整限定的分支引用"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "Parent-owned HEAD/ref guard is no longer held",
+      "dst": "不再持有父级 HEAD/引用保护锁"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "Could not release parent-owned ref locks",
+      "dst": "无法释放父级持有的引用锁"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "Git ref guard was lost during guarded work",
+      "dst": "在受保护的操作期间丢失了 Git 引用保护锁"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "Git exited before guarded work settled",
+      "dst": "受保护的操作尚未完成，Git 已退出"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "Git ref guard and guarded work failed",
+      "dst": "Git 引用保护锁及受保护的操作均失败"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "Git ref transaction did not prepare",
+      "dst": "Git 引用事务未能准备就绪"
+    },
+    {
+      "file": "lib/helpers/repo-rules.ts",
+      "src": "must ",
+      "dst": "必须",
+      "role": "expr"
+    },
+    {
+      "file": "lib/helpers/repo-rules.ts",
+      "src": "not ",
+      "dst": "不",
+      "role": "expr"
+    },
+    {
+      "file": "lib/helpers/repo-rules.ts",
+      "src": "start with ",
+      "dst": "起始于 "
+    },
+    {
+      "file": "lib/helpers/repo-rules.ts",
+      "src": "end with ",
+      "dst": "结束于 "
+    },
+    {
+      "file": "lib/helpers/repo-rules.ts",
+      "src": "contain ",
+      "dst": "包含 "
+    },
+    {
+      "file": "lib/hooks/config.ts",
+      "src": "Command Prompt",
+      "dst": "命令提示符",
+      "prop": "cmd"
+    },
+    {
+      "file": "lib/multi-commit-operation.ts",
+      "src": "Tip is not in a valid state, which is required to start the multi commit operation",
+      "dst": "分支顶端未处于有效状态，无法启动多提交操作"
+    },
+    {
+      "file": "lib/oauth-token.ts",
+      "src": "The OAuth token response is invalid.",
+      "dst": "OAuth 令牌响应无效。"
+    },
+    {
+      "file": "lib/oauth-token.ts",
+      "src": "The OAuth refresh token was rejected.",
+      "dst": "OAuth 刷新令牌已被拒绝。"
+    },
+    {
+      "file": "lib/oauth-token.ts",
+      "src": "The OAuth token request timed out.",
+      "dst": "OAuth 令牌请求超时。"
+    },
+    {
+      "file": "lib/oauth-token.ts",
+      "src": "The OAuth token request failed.",
+      "dst": "OAuth 令牌请求失败。"
+    },
+    {
+      "file": "lib/progress/lfs.ts",
+      "src": "Uploading",
+      "dst": "正在上传"
+    },
+    {
+      "file": "lib/progress/lfs.ts",
+      "src": "Checking out",
+      "dst": "正在检出"
+    },
+    {
+      "file": "lib/progress/lfs.ts",
+      "src": "Downloading",
+      "dst": "正在下载"
+    },
+    {
+      "file": "lib/shells/shared.ts",
+      "src": "Options",
+      "dst": "选项"
+    },
+    {
+      "file": "lib/shells/shared.ts",
+      "src": "Platform not currently supported for launching shells: win32",
+      "dst": "当前不支持在此平台上启动 Shell：win32"
+    },
+    {
+      "file": "lib/squirrel-error-parser.ts",
+      "src": "The application is missing a dependency it needs to check and install updates. This is very, very bad.",
+      "dst": "应用程序缺少检查和安装更新所需的依赖项。这是一个非常严重的问题。"
+    },
+    {
+      "file": "lib/squirrel-error-parser.ts",
+      "src": "GitHub Desktop was not able to contact the update server. Ensure you have internet connectivity and try again.",
+      "dst": "GitHub Desktop 无法连接到更新服务器。请确保网络连接正常后重试。"
+    },
+    {
+      "file": "lib/squirrel-error-parser.ts",
+      "src": "GitHub Desktop was not able to check for updates due to a timeout. Ensure you have internet connectivity and try again.",
+      "dst": "由于连接超时，GitHub Desktop 无法检查更新。请确保网络连接正常后重试。"
+    },
+    {
+      "file": "lib/status.ts",
+      "src": "New",
+      "dst": "新增",
+      "role": "expr"
+    },
+    {
+      "file": "lib/status.ts",
+      "src": "Modified",
+      "dst": "已修改"
+    },
+    {
+      "file": "lib/status.ts",
+      "src": "Deleted",
+      "dst": "已删除"
+    },
+    {
+      "file": "lib/status.ts",
+      "src": "Renamed",
+      "dst": "已重命名"
+    },
+    {
+      "file": "lib/status.ts",
+      "src": "Conflicted",
+      "dst": "有冲突"
+    },
+    {
+      "file": "lib/status.ts",
+      "src": "Resolved",
+      "dst": "已解决"
+    },
+    {
+      "file": "lib/status.ts",
+      "src": "Copied",
+      "dst": "已复制"
+    },
+    {
+      "file": "lib/status.ts",
+      "src": "Do not include this file",
+      "dst": "不包含此文件"
+    },
+    {
+      "file": "lib/stores/accounts-store.ts",
+      "src": "Unable to save GitHub credentials in secure storage.",
+      "dst": "无法将 GitHub 凭据保存到安全存储中。"
+    },
+    {
+      "file": "lib/stores/accounts-store.ts",
+      "src": "Unable to remove GitHub credentials from secure storage.",
+      "dst": "无法从安全存储中移除 GitHub 凭据。"
+    },
+    {
+      "file": "lib/stores/accounts-store.ts",
+      "src": "Unable to remove unusable GitHub credentials.",
+      "dst": "无法移除不可用的 GitHub 凭据。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Could not refresh the repository after assisted commits",
+      "dst": "智能辅助提交后无法刷新仓库"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Refreshing repository",
+      "dst": "正在刷新仓库",
+      "prop": "title",
+      "role": "prop:title"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Checking out",
+      "dst": "正在检出",
+      "prop": "description"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "It's not possible to delete the only existing branch in a repository.",
+      "dst": "无法删除仓库中仅存的分支。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Commits were saved locally, but the branch changed before automatic push. Review the current branch and use Push.",
+      "dst": "提交已保存到本地，但在自动推送前分支发生了变更。请检查当前分支并使用“推送”。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Commits were saved locally. Refresh the repository and use Push.",
+      "dst": "提交已保存到本地。请刷新仓库并使用“推送”。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "The current branch is unborn.",
+      "dst": "当前分支尚未创建任何提交。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "The current repository is in a detached HEAD state.",
+      "dst": "当前仓库处于分离头指针 (Detached HEAD) 状态。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "The repository is busy. Wait for the current operation to finish and try pushing again.",
+      "dst": "仓库正忙。请等待当前操作完成后重试推送。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Refreshing repository",
+      "dst": "正在刷新仓库",
+      "role": "expr"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Fast-forwarding branches",
+      "dst": "正在快进分支",
+      "prop": "description"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "The repository has no remotes.",
+      "dst": "此仓库没有远程仓库。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Failed to find the newly created worktree",
+      "dst": "找不到新创建的工作树"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Could not find main worktree",
+      "dst": "找不到主工作树"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "The worktree cannot be renamed while an operation is in progress. Please try again once it has finished.",
+      "dst": "操作进行期间无法重命名工作树。请在操作完成后重试。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "incoming branch",
+      "dst": "传入分支",
+      "prop": "theirLabel"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "current branch",
+      "dst": "当前分支",
+      "prop": "ourLabel"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "GitHub Copilot could not be found.",
+      "dst": "找不到 GitHub Copilot。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "The repository changed while choosing its account. Please try again.",
+      "dst": "选择账户期间仓库发生了变更。请重试。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "The selected repository account is not signed in.",
+      "dst": "所选的仓库账户未登录。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "The repository is no longer available.",
+      "dst": "该仓库已不再可用。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "The selected repository account is no longer signed in.",
+      "dst": "所选的仓库账户已退出登录。"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "bearer token",
+      "dst": "Bearer 令牌"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "API key",
+      "dst": "API 密钥"
+    },
+    {
+      "file": "lib/stores/git-store.ts",
+      "src": "Unable to undo commit because there are too many files in your repository's working directory.",
+      "dst": "由于仓库工作目录中的文件过多，无法撤销提交。"
+    },
+    {
+      "file": "lib/stores/git-store.ts",
+      "src": "Required Git status could not be loaded",
+      "dst": "无法加载所需的 Git 状态"
+    },
+    {
+      "file": "lib/stores/helpers/create-tutorial-repository.ts",
+      "src": "GitHub Desktop tutorial repository",
+      "dst": "GitHub Desktop 教程仓库"
+    },
+    {
+      "file": "lib/stores/helpers/create-tutorial-repository.ts",
+      "src": "Initializing local repository",
+      "dst": "正在初始化本地仓库"
+    },
+    {
+      "file": "lib/stores/helpers/create-tutorial-repository.ts",
+      "src": "Initial commit",
+      "dst": "初始提交"
+    },
+    {
+      "file": "lib/stores/helpers/create-tutorial-repository.ts",
+      "src": "Finalizing tutorial repository",
+      "dst": "正在完成教程仓库创建"
+    },
+    {
+      "file": "lib/stores/notifications-debug-store.ts",
+      "src": "Could not get checks for PR",
+      "dst": "无法获取 PR 的检查状态"
+    },
+    {
+      "file": "lib/stores/notifications-debug-store.ts",
+      "src": "check was",
+      "dst": "项检查"
+    },
+    {
+      "file": "lib/stores/notifications-debug-store.ts",
+      "src": "checks were",
+      "dst": "项检查"
+    },
+    {
+      "file": "lib/stores/notifications-debug-store.ts",
+      "src": "Pull Request checks failed",
+      "dst": "Pull Request 检查失败",
+      "prop": "title"
+    },
+    {
+      "file": "lib/stores/notifications-store.ts",
+      "src": "check was",
+      "dst": "项检查"
+    },
+    {
+      "file": "lib/stores/notifications-store.ts",
+      "src": "checks were",
+      "dst": "项检查"
+    },
+    {
+      "file": "lib/stores/notifications-store.ts",
+      "src": "Pull Request checks failed",
+      "dst": "Pull Request 检查失败",
+      "prop": "title"
+    },
+    {
+      "file": "lib/stores/sign-in-store.ts",
+      "src": "Unable to save your GitHub credentials. Please try signing in again.",
+      "dst": "无法保存你的 GitHub 凭据。请重新尝试登录。"
+    },
+    {
+      "file": "lib/stores/sign-in-store.ts",
+      "src": "The GitHub Enterprise instance address doesn't appear to be a valid URL. We're expecting something like https://example.ghe.com.",
+      "dst": "GitHub Enterprise 实例地址似乎不是有效的 URL。请输入类似 https://example.ghe.com 的地址。"
+    },
+    {
+      "file": "lib/stores/sign-in-store.ts",
+      "src": "Unsupported protocol. Only https is supported when authenticating with GitHub Enterprise instances.",
+      "dst": "不支持的协议。对 GitHub Enterprise 实例进行身份验证时仅支持 https。"
+    },
+    {
+      "file": "lib/to_sentence.ts",
+      "src": " and ",
+      "dst": " 和 ",
+      "role": "expr"
+    },
+    {
+      "file": "lib/to_sentence.ts",
+      "src": ", and ",
+      "dst": " 和 ",
+      "role": "expr"
+    }
+  ],
+  "skip": [
+    {
+      "file": "lib/api.ts",
+      "src": "repo",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "user",
+      "reason": "api-protocol",
+      "role": "expr"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "workflow",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "queued",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "completed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "cancelled",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "failure",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "neutral",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "success",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "skipped",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "stale",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "creation",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "update",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "contains",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "regex",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "user/repos",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "user/emails",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "user/orgs",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "got max pull requests, aborting",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "user",
+      "reason": "api-protocol",
+      "prop": "X-Initiator",
+      "role": "prop:X-Initiator"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "\n    {\n      viewer {\n        copilotEndpoints {\n          api\n        }\n\n        copilotLicenseType\n        isCopilotDesktopEnabled\n      }\n    }\n    ",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "&prompt=select_account",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "omit",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/api.ts",
+      "src": "error",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/app-state.ts",
+      "src": "Repository",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/app-state.ts",
+      "src": "Branch",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/app-state.ts",
+      "src": "Worktree",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/app-state.ts",
+      "src": "Changes",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/app-state.ts",
+      "src": "History",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/app-state.ts",
+      "src": "Stash",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/app-state.ts",
+      "src": "Compare",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/app-state.ts",
+      "src": "Ahead",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/app-state.ts",
+      "src": "Behind",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/ci-checks/ci-checks.ts",
+      "src": "Other",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/commit-url.ts",
+      "src": "#diff-",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/credential-sessions.ts",
+      "src": "unknown",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/custom-integration.ts",
+      "src": "exe",
+      "reason": "file-ext"
+    },
+    {
+      "file": "lib/custom-integration.ts",
+      "src": "com",
+      "reason": "file-ext"
+    },
+    {
+      "file": "lib/custom-integration.ts",
+      "src": "%TARGET_PATH%",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/desktop-fake-repository.ts",
+      "src": "desktop",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/editors/launch.ts",
+      "src": "open",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/email.ts",
+      "src": "XI",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/endpoint-capabilities.ts",
+      "src": "Need to provide a version to compare against",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/exec-file.ts",
+      "src": "S",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/format-duration.ts",
+      "src": "day",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/format-duration.ts",
+      "src": "hour",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/format-duration.ts",
+      "src": "minute",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/format-duration.ts",
+      "src": "second",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/format-relative.ts",
+      "src": "auto",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/format-relative.ts",
+      "src": "second",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/format-relative.ts",
+      "src": "minute",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/format-relative.ts",
+      "src": "hour",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/format-relative.ts",
+      "src": "day",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/format-relative.ts",
+      "src": "month",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/format-relative.ts",
+      "src": "year",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/get-os.ts",
+      "src": "JM",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/get-os.ts",
+      "src": "OT",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/get-os.ts",
+      "src": "RK",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/get-os.ts",
+      "src": "Ue",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/get-os.ts",
+      "src": "VU",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/git/add.ts",
+      "src": "add",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/apply.ts",
+      "src": "add",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/apply.ts",
+      "src": "apply",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/branch.ts",
+      "src": "branch",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/branch.ts",
+      "src": "push",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/branch.ts",
+      "src": "%(refname)",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/checkout.ts",
+      "src": "checkout",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/cherry-pick.ts",
+      "src": "Error",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/cherry-pick.ts",
+      "src": "cherry-pick",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/cherry-pick.ts",
+      "src": "-m 1",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/cherry-pick.ts",
+      "src": "sequencer",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/git/cherry-pick.ts",
+      "src": "head",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/git/cherry-pick.ts",
+      "src": "todo",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/git/cherry-pick.ts",
+      "src": "commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/cherry-pick.ts",
+      "src": "Y",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/git/clone.ts",
+      "src": "ext",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/clone.ts",
+      "src": "read",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/clone.ts",
+      "src": "false",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/clone.ts",
+      "src": "clone",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/commit.ts",
+      "src": "commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/commit.ts",
+      "src": "pre-commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "dumb",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "read",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "mutation",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/core.ts",
+      "src": "rebase.backend=merge",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/credential.ts",
+      "src": "credential.helper=",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/credential.ts",
+      "src": "credential.helper=manager",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/credential.ts",
+      "src": "credential",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/credential.ts",
+      "src": "dumb",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/git/credential.ts",
+      "src": "fill",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/credential.ts",
+      "src": "approve",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/credential.ts",
+      "src": "reject",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/description.ts",
+      "src": ".git/description",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/git/diff.ts",
+      "src": "log",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/diff.ts",
+      "src": "diff",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/diff.ts",
+      "src": "Invalid diff output",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/git/diff.ts",
+      "src": "Subproject commit ([^-]+)(-dirty)?$",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/diff.ts",
+      "src": "merge",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/execution-environment.ts",
+      "src": "Local-only Git cannot request application hooks or credentials",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/git/fetch.ts",
+      "src": "fetch",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/fetch.ts",
+      "src": "pull",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/git-delimiter-parser.ts",
+      "src": "Expected newline",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/git/init.ts",
+      "src": "init",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/merge.ts",
+      "src": "Success",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/merge.ts",
+      "src": "Failed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/merge.ts",
+      "src": "merge",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/merge.ts",
+      "src": "commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/merge.ts",
+      "src": "Already up to date.\n",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/owned-file-lock.ts",
+      "src": "O",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/git/pull.ts",
+      "src": "pre-commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/pull.ts",
+      "src": "pull",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/push.ts",
+      "src": "push",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/push.ts",
+      "src": "pre-push",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/rebase.ts",
+      "src": "Aborted",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/rebase.ts",
+      "src": "Error",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/rebase.ts",
+      "src": "onto",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/git/rebase.ts",
+      "src": "msgnum",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/git/rebase.ts",
+      "src": "end",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/git/rebase.ts",
+      "src": "rebase",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/rebase.ts",
+      "src": "Interactive rebase",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/git/remote.ts",
+      "src": "config",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/remote.ts",
+      "src": "^remote\\..+\\.url$",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/remote.ts",
+      "src": "transfer.credentialsInUrl=allow",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/remote.ts",
+      "src": "remote",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/remote.ts",
+      "src": "add",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/remote.ts",
+      "src": "remove",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/reorder.ts",
+      "src": "Reorder",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "read",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "busy",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "Original repository resource protection is unavailable",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "objects",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "core.quotePath=false",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "Strict Git reconciliation requires an owned operation scope",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "disposed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "status",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "diff",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "log",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "show",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "describe",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/repository-operation.ts",
+      "src": "var",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/reset.ts",
+      "src": "reset",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/revert.ts",
+      "src": "revert",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/squash.ts",
+      "src": "pick",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/squash.ts",
+      "src": "squash",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/squash.ts",
+      "src": "Squash",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/git/stage.ts",
+      "src": "unaccounted for git status entry possibility",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "%H",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "%gs",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "%T",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "%P",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "log",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "refs/stash",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "stash",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "store",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "push",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "drop",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "pop",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/stash.ts",
+      "src": "show",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/status.ts",
+      "src": "DD",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/status.ts",
+      "src": "AU",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/status.ts",
+      "src": "UD",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/status.ts",
+      "src": "UA",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/status.ts",
+      "src": "DU",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/status.ts",
+      "src": "AA",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/status.ts",
+      "src": "UU",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/status.ts",
+      "src": "status",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/submodule.ts",
+      "src": "protocol.file.allow=always",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/submodule.ts",
+      "src": "submodule",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/submodule.ts",
+      "src": "update",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/submodule.ts",
+      "src": "modules",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/git/submodule.ts",
+      "src": "commondir",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/git/submodule.ts",
+      "src": "status",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/tag.ts",
+      "src": "tag",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "Git ref transaction has no stdin",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/git/update-ref.ts",
+      "src": "abort",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/helpers/default-branch.ts",
+      "src": "main",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/helpers/repo-rules.ts",
+      "src": "bypass",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/hooks/config.ts",
+      "src": "Y2",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/hooks/config.ts",
+      "src": "FQ",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/hooks/config.ts",
+      "src": "F8",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/hooks/config.ts",
+      "src": "Git Bash",
+      "reason": "brand"
+    },
+    {
+      "file": "lib/hooks/config.ts",
+      "src": "PowerShell Core",
+      "reason": "brand"
+    },
+    {
+      "file": "lib/hooks/config.ts",
+      "src": "Windows PowerShell",
+      "reason": "brand"
+    },
+    {
+      "file": "lib/http-status-code.ts",
+      "src": "Unauthorized",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/http-status-code.ts",
+      "src": "Forbidden",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/http.ts",
+      "src": "(missing)",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/http.ts",
+      "src": "reload",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/is-git-on-path.ts",
+      "src": "git",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/is-git-on-path.ts",
+      "src": "L",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/menu-item.ts",
+      "src": "Ctrl",
+      "reason": "shortcut"
+    },
+    {
+      "file": "lib/menu-item.ts",
+      "src": "Shift",
+      "reason": "shortcut"
+    },
+    {
+      "file": "lib/menu-item.ts",
+      "src": "Alt",
+      "reason": "shortcut"
+    },
+    {
+      "file": "lib/oauth-token.ts",
+      "src": "timeout",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/oauth-token.ts",
+      "src": "login/oauth/access_token",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/oauth-token.ts",
+      "src": "error",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/oauth-token.ts",
+      "src": "network",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/oauth-token.ts",
+      "src": "server",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/oauth-token.ts",
+      "src": "unknown",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/offset-from.ts",
+      "src": "Q",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/path.ts",
+      "src": "RK",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/progress/checkout.ts",
+      "src": "Checking out files",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/clone.ts",
+      "src": "remote: Compressing objects",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/clone.ts",
+      "src": "Receiving objects",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/clone.ts",
+      "src": "Resolving deltas",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/clone.ts",
+      "src": "Checking out files",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/fetch.ts",
+      "src": "remote: Compressing objects",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/fetch.ts",
+      "src": "Receiving objects",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/fetch.ts",
+      "src": "Resolving deltas",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/lfs.ts",
+      "src": "GitHubDesktop-lfs-progress",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/progress/pull.ts",
+      "src": "remote: Compressing objects",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/pull.ts",
+      "src": "Receiving objects",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/pull.ts",
+      "src": "Resolving deltas",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/pull.ts",
+      "src": "Checking out files",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/push.ts",
+      "src": "Compressing objects",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/push.ts",
+      "src": "Writing objects",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/progress/push.ts",
+      "src": "remote: Resolving deltas",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/pull-request-refs.ts",
+      "src": "(?<=^|\\W)",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/read-emoji.ts",
+      "src": "emoji",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/rebase.ts",
+      "src": "Available",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/rebase.ts",
+      "src": "Recommended",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/release-notes.ts",
+      "src": "days",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/release-notes.ts",
+      "src": "static/release-note-header-left.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/release-notes.ts",
+      "src": "static/release-note-header-right.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/resolve-git-proxy.ts",
+      "src": "DIRECT",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/shells/shared.ts",
+      "src": "Custom Shell",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/short-lived-token-rollout.ts",
+      "src": "error",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/short-lived-token-rollout.ts",
+      "src": "omit",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/short-lived-token-rollout.ts",
+      "src": "The short-lived token rollout response is invalid.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/source-map-support.ts",
+      "src": "node",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/source-map-support.ts",
+      "src": "null",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/source-map-support.ts",
+      "src": "[Unknown]",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/status.ts",
+      "src": "Unknown status entry to format",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/api-repositories-store.ts",
+      "src": "owner",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/stores/api-repositories-store.ts",
+      "src": "collaborator",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "shell",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Unaccounted for step type",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "read",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Unsupported conflict kind",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "hours",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "mutation",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "The current remote name differs from the branch remote",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "pull",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "origin",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "days",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "resolve conflicts with Copilot",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "gather conflict labels",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "build conflict context",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "gather commit context",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "unknown",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "add",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "Unable to initialize cherry-pick progress. No commits provided.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "ours",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/app-store.ts",
+      "src": "theirs",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/commit-status-store.ts",
+      "src": "minutes",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/git-store.ts",
+      "src": "history",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/stores/git-store.ts",
+      "src": "read",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/git-store.ts",
+      "src": "Reverting first commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/stores/git-store.ts",
+      "src": "mutation",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/git-store.ts",
+      "src": "Parent repositories are fully loaded",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/git-store.ts",
+      "src": "To update an upstream remote, the repository must be a GitHub repository",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/git-store.ts",
+      "src": "To update an upstream remote, the repository must have a parent",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/git-store.ts",
+      "src": "Parent repositories are always fully loaded",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/helpers/background-fetcher.ts",
+      "src": "Cannot start a background fetcher that has been stopped.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/helpers/branch-pruner.ts",
+      "src": "hours",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/helpers/branch-pruner.ts",
+      "src": "days",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/helpers/commit-mode-storage.ts",
+      "src": "copilot",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/helpers/commit-mode-storage.ts",
+      "src": "manual",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/helpers/create-tutorial-repository.ts",
+      "src": "push",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/stores/helpers/create-tutorial-repository.ts",
+      "src": "init",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/stores/helpers/create-tutorial-repository.ts",
+      "src": "add",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/stores/helpers/create-tutorial-repository.ts",
+      "src": "README.md",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "lib/stores/helpers/create-tutorial-repository.ts",
+      "src": "commit",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/stores/helpers/create-tutorial-repository.ts",
+      "src": "remote",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/stores/helpers/find-upstream-remote.ts",
+      "src": "upstream",
+      "reason": "git-arg"
+    },
+    {
+      "file": "lib/stores/helpers/repository-indicator-updater.ts",
+      "src": "never",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/issues-store.ts",
+      "src": "[gitHubRepositoryID+updated_at]",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/stores/issues-store.ts",
+      "src": "all",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/stores/issues-store.ts",
+      "src": "open",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "lib/stores/issues-store.ts",
+      "src": "[gitHubRepositoryID+number]",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/stores/pull-request-store.ts",
+      "src": "head repository can't be null",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/pull-request-store.ts",
+      "src": "base repository can't be null",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/pull-request-store.ts",
+      "src": "PR cannot have a null base repo",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "Missing repository account context",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "Missing GitHub repository during account assignment",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "[ownerID+name+accountLogin]",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "Need db id to create GitHubRepository",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "can't convert to Repository without id",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "no id after loading from db",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "Missing repository id during migration",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "Cannot assign an account to a missing repository",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "Missing tutorial repository id",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "Missing owner id",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "Cannot clear a missing repository",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "Cannot update a missing repository",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "admin",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "write",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/repositories-store.ts",
+      "src": "read",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/repository-state-cache.ts",
+      "src": "PullRequestState",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/repository-state-cache.ts",
+      "src": "Cannot update a null pull request state",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/sign-in-store.ts",
+      "src": "Authentication",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/sign-in-store.ts",
+      "src": "Success",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/stores/sign-in-store.ts",
+      "src": "null",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/stores/token-store.ts",
+      "src": "J",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/tailer.ts",
+      "src": "Tailer already running",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "lib/text-token-parser.ts",
+      "src": "Text",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/text-token-parser.ts",
+      "src": "Emoji",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/text-token-parser.ts",
+      "src": "Link",
+      "reason": "enum-key"
+    },
+    {
+      "file": "lib/tip.ts",
+      "src": "(unknown)",
+      "reason": "code-internal"
+    },
+    {
+      "file": "lib/wrap-rich-text-commit-message.ts",
+      "src": "Unknown token type",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Reset",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "In",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/menu/build-default-menu.ts",
+      "src": "Out",
+      "reason": "enum-key"
+    },
+    {
+      "file": "main-process/menu/menu-event.ts",
+      "src": "boomtown",
+      "reason": "test-only"
+    }
+  ]
+}

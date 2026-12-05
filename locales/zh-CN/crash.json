@@ -1,0 +1,117 @@
+{
+  "domain": "crash",
+  "scoped": [
+    {
+      "file": "crash/crash-app.tsx",
+      "src": "GitHub Desktop failed to launch",
+      "dst": "GitHub Desktop 启动失败"
+    },
+    {
+      "file": "crash/crash-app.tsx",
+      "src": "GitHub Desktop encountered an error",
+      "dst": "GitHub Desktop 遇到错误"
+    },
+    {
+      "file": "crash/crash-app.tsx",
+      "src": "GitHub Desktop encountered a catastrophic error that prevents it from launching. This has been reported to the team, but if you encounter this repeatedly please report this issue to the GitHub Desktop",
+      "dst": "GitHub Desktop 遇到严重错误，无法启动。此错误已报告给团队；如果反复遇到此问题，请将此问题报告至 GitHub Desktop",
+      "role": "jsx:child"
+    },
+    {
+      "file": "crash/crash-app.tsx",
+      "src": "issue tracker",
+      "dst": "问题跟踪器",
+      "role": "jsx:child"
+    },
+    {
+      "file": "crash/crash-app.tsx",
+      "src": "GitHub Desktop has encountered an unrecoverable error and will need to restart. This has been reported to the team, but if you encounter this repeatedly please report this issue to the GitHub Desktop",
+      "dst": "GitHub Desktop 遇到不可恢复的错误，需要重启。此错误已报告给团队；如果反复遇到此问题，请将此问题报告至 GitHub Desktop",
+      "role": "jsx:child"
+    },
+    {
+      "file": "crash/crash-app.tsx",
+      "src": "Exit and restart",
+      "dst": "退出并重启",
+      "role": "expr"
+    },
+    {
+      "file": "crash/crash-app.tsx",
+      "src": "Exit and restart",
+      "dst": "退出并重启",
+      "role": "jsx:child"
+    }
+  ],
+  "skip": [
+    {
+      "file": "crash/crash-app.tsx",
+      "src": "static/welcome-illustration-left-bottom.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "crash/crash-app.tsx",
+      "src": "error",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "crash/crash-app.tsx",
+      "src": "light",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/button.tsx",
+      "src": "true",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/link-button.tsx",
+      "src": "button",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lib/tooltip.tsx",
+      "src": "tooltip",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/tooltip.tsx",
+      "src": "true",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/octicons/octicon.tsx",
+      "src": "octicon",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/octicons/octicon.tsx",
+      "src": "true",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/window/window-controls.tsx",
+      "src": "true",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/window/window-controls.tsx",
+      "src": "minimize",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/window/window-controls.tsx",
+      "src": "restore",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/window/window-controls.tsx",
+      "src": "maximize",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/window/window-controls.tsx",
+      "src": "close",
+      "reason": "css-or-svg"
+    }
+  ]
+}

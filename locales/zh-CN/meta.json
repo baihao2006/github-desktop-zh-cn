@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "1.0.0",
+  "locale": "zh-CN",
+  "targetDesktopVersion": "3.7.1",
+  "testedDesktopVersions": [
+    "3.7.1",
+    "3.6.7"
+  ],
+  "updatedAt": "2026-12-05T07:00:00Z",
+  "bundles": [
+    "main.js",
+    "renderer.js",
+    "crash.js",
+    "429.js",
+    "cli.js"
+  ],
+  "glossary": "docs/GLOSSARY.md",
+  "repository": "https://github.com/baihao2006/github-desktop-zh-cn"
+}

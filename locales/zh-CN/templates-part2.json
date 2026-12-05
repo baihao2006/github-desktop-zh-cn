@@ -1,0 +1,1434 @@
+{
+  "domain": "templates-part2",
+  "templates": [
+    {
+      "file": "ui/change-repository-alias/change-repository-alias-dialog.tsx",
+      "src": "${0} repository alias",
+      "dst": "${0}仓库别名"
+    },
+    {
+      "file": "ui/change-repository-alias/change-repository-alias-dialog.tsx",
+      "src": "${0} alias",
+      "dst": "${0}别名"
+    },
+    {
+      "file": "ui/changes/changes-list-filter-options.tsx",
+      "src": "Included in commit (${0})",
+      "dst": "包含在提交中（${0}）"
+    },
+    {
+      "file": "ui/changes/changes-list-filter-options.tsx",
+      "src": "Excluded from commit (${0})",
+      "dst": "已从提交中排除（${0}）"
+    },
+    {
+      "file": "ui/changes/changes-list-filter-options.tsx",
+      "src": "New files (${0})",
+      "dst": "新建文件（${0}）"
+    },
+    {
+      "file": "ui/changes/changes-list-filter-options.tsx",
+      "src": "Modified files (${0})",
+      "dst": "已修改文件（${0}）"
+    },
+    {
+      "file": "ui/changes/changes-list-filter-options.tsx",
+      "src": "Deleted files (${0})",
+      "dst": "已删除文件（${0}）"
+    },
+    {
+      "file": "ui/changes/changes-list-filter-options.tsx",
+      "src": "(${0} applied)",
+      "dst": "（已应用 ${0} 项）"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Email: ${0}",
+      "dst": "邮箱：${0}"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": " for ${0}",
+      "dst": "（${0}）"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Committed Just now - ${0} (Sha: ${1})",
+      "dst": "刚刚已提交 - ${0}（SHA：${1}）"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "${0} ${1}to ",
+      "dst": "${0}${1}到 "
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "${0} to ${1}",
+      "dst": "${0}到 ${1}"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "${0} last commit",
+      "dst": "${0}上一次提交"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "${0} with Copilot",
+      "dst": "使用 Copilot ${0}"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "${0}: Commit message fails repository rules${1}. View details.",
+      "dst": "${0}：提交消息未通过仓库规则检查${1}。查看详情。"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "${0} hook running…",
+      "dst": "正在运行 ${0} 钩子…"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "${0} hook finished",
+      "dst": "${0} 钩子已完成"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "${0} hook failed",
+      "dst": "${0} 钩子失败"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Copilot will split the ${0} selected ${1} into commits and write their messages.",
+      "dst": "Copilot 将把选中的 ${0} 个文件拆分为多个提交并撰写提交消息。",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Creating commit ${0} of ${1}: ${2}",
+      "dst": "正在创建第 ${0}/${1} 个提交：${2}"
+    },
+    {
+      "file": "ui/changes/copilot-commit-panel.tsx",
+      "src": "Commit run stopped: ${0}",
+      "dst": "提交任务已停止：${0}"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Discard ${0} selected changes",
+      "dst": "放弃选中的 ${0} 项更改"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Open in ${0}",
+      "dst": "在 ${0} 中打开"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Ignore ${0} selected files (add to .gitignore)",
+      "dst": "忽略选中的 ${0} 个文件（添加到 .gitignore）"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Ignore all ${0} files (add to .gitignore)",
+      "dst": "忽略所有 ${0} 文件（添加到 .gitignore）"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Create ${0}",
+      "dst": "创建 ${0}"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Delete ${0}",
+      "dst": "删除 ${0}"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Update ${0}",
+      "dst": "更新 ${0}"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "${0}\n    ${1} changed file${2}",
+      "dst": "${0}${1} 个已更改的文件",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "${0} of ",
+      "dst": "${0} / "
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "${0} changed file${1}",
+      "dst": "${0} 个已更改的文件",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/changes/filter-changes-logic.ts",
+      "src": "${0} and ${1}",
+      "dst": "${0} 和 ${1}"
+    },
+    {
+      "file": "ui/changes/filter-changes-logic.ts",
+      "src": "${0}, and ${1}",
+      "dst": "${0} 和 ${1}"
+    },
+    {
+      "file": "ui/changes/filter-changes-logic.ts",
+      "src": "Sorry, I can't find any changed files matching the following filters: ${0}",
+      "dst": "抱歉，找不到匹配以下筛选条件的已更改文件：${0}"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "View the files of your repository in ${0}",
+      "dst": "在${0}中查看仓库文件"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Pull ${0} ${1} from the ${2} remote",
+      "dst": "从远程仓库 ${2} 拉取 ${0} 个提交",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Pull ${0}",
+      "dst": "拉取 ${0}"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "${0} local commits",
+      "dst": "${0} 个本地提交"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "${0} tags",
+      "dst": "${0} 个标签"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "You have ${0} waiting to be pushed to ${1}.",
+      "dst": "你有 ${0} 等待推送到 ${1}。"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Push ${0} to the ${1} remote",
+      "dst": "将 ${0} 推送到远程仓库 ${1}"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Push ${0}",
+      "dst": "推送 ${0}"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-actions-job-step-item.tsx",
+      "src": "View ${0} on GitHub",
+      "dst": "在 GitHub 上查看 ${0}"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "Completeness indicator. ${0} completed, ${1} in progress, ${2} queued.",
+      "dst": "完成度指示器。已完成 ${0} 项，进行中 ${1} 项，排队中 ${2} 项。"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "There are no ${0}checks that can be re-run",
+      "dst": "没有可重新运行的${0}检查"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "There ${0} ${1} ${2}${3} that cannot be re-run",
+      "dst": "有 ${1} 项${2}检查无法重新运行",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "${0}. A check run cannot be re-run if the check is more than one month old,\n          the check or its dependent has not completed, or the check is not configured to be\n          re-run.",
+      "dst": "${0}。如果检查运行已超过一个月、检查或其依赖项尚未完成，或者检查未配置为可重新运行，则无法重新运行。"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-rerun-dialog.tsx",
+      "src": "Re-run ${0}check${1}",
+      "dst": "重新运行${0}检查",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-step-list-header.tsx",
+      "src": "Re-run ${0}",
+      "dst": "重新运行 ${0}"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-step-list-header.tsx",
+      "src": "View ${0} on GitHub",
+      "dst": "在 GitHub 上查看 ${0}"
+    },
+    {
+      "file": "ui/clone-repository/cloneable-repository-filter-list.tsx",
+      "src": "Loading repositories from ${0}…",
+      "dst": "正在从 ${0} 加载仓库…"
+    },
+    {
+      "file": "ui/copilot/edit-byok-model-dialog.tsx",
+      "src": "Another model with the identifier '${0}' already exists.",
+      "dst": "已存在标识符为“${0}”的其他模型。"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Reasoning: ${0}",
+      "dst": "推理：${0}"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Edit ${0}",
+      "dst": "编辑 ${0}"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Remove ${0}",
+      "dst": "移除 ${0}"
+    },
+    {
+      "file": "ui/copilot/edit-byok-provider-dialog.tsx",
+      "src": "Duplicate model ID '${0}'.",
+      "dst": "模型 ID“${0}”重复。"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "A branch named ${0} already exists.",
+      "dst": "名为 ${0} 的分支已存在。"
+    },
+    {
+      "file": "ui/create-tag/create-tag-dialog.tsx",
+      "src": "No matches found for '${0}'",
+      "dst": "未找到“${0}”的匹配项"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Discard ${0} line${1}${2}",
+      "dst": "放弃${0}行${2}",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "No results for \"${0}\"",
+      "dst": "未找到“${0}”的结果"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Result 1 of ${0} for \"${1}\"",
+      "dst": "“${1}”的第 1/${0} 条结果"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Result ${0} of ${1} for \"${2}\"",
+      "dst": "“${2}”的第 ${0}/${1} 条结果"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "Copy the full${0} SHA",
+      "dst": "复制完整的${0} SHA"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "${0} commit",
+      "dst": "${0} 提交"
+    },
+    {
+      "file": "ui/drag-elements/commit-drag-element.tsx",
+      "src": "Move ${0} here",
+      "dst": "将提交移动到此处",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/editor/editor-error.tsx",
+      "src": "Download ${0}",
+      "dst": "下载 ${0}"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "before commit ${0}",
+      "dst": "第 ${0} 个提交之前"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "after commit ${0}",
+      "dst": "第 ${0} 个提交之后"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Press Enter to insert the selected commit${0} ${1} or Escape to cancel.",
+      "dst": "按 Enter 将所选提交插入到${1}，或按 Escape 取消。",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Use the Up and Down arrow keys to choose a new location for the selected commit${0}, then press Enter to confirm or Escape to cancel.",
+      "dst": "使用上下方向键为所选提交选择新位置，然后按 Enter 确认或按 Escape 取消。",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "This commit has ${0} tag${1} to push",
+      "dst": "此提交有 ${0} 个待推送的标签",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Delete tag ${0}",
+      "dst": "删除标签 ${0}"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Cherry-pick ${0} commits…",
+      "dst": "拣选 ${0} 个提交…"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Squash ${0} commits…",
+      "dst": "压缩 ${0} 个提交…"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Reorder ${0} commits…",
+      "dst": "重排 ${0} 个提交顺序…"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "Behind (${0})",
+      "dst": "落后（${0}）"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "Ahead (${0})",
+      "dst": "领先（${0}）"
+    },
+    {
+      "file": "ui/history/compare.tsx",
+      "src": "Squash ${0} Commits",
+      "dst": "压缩 ${0} 个提交"
+    },
+    {
+      "file": "ui/history/merge-call-to-action-with-conflicts.tsx",
+      "src": " ${0} conflicted ${1}",
+      "dst": " ${0} 个冲突文件",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/history/selected-commits.tsx",
+      "src": "Open in ${0}",
+      "dst": "在 ${0} 中打开"
+    },
+    {
+      "file": "ui/hook-failed/hook-failed.tsx",
+      "src": "${0} failed",
+      "dst": "${0} 失败"
+    },
+    {
+      "file": "ui/lib/author-input/author-handle.tsx",
+      "src": "Could not find user with username ${0}",
+      "dst": "找不到用户名为 ${0} 的用户"
+    },
+    {
+      "file": "ui/lib/author-input/author-handle.tsx",
+      "src": "Searching for @${0}",
+      "dst": "正在搜索 @${0}"
+    },
+    {
+      "file": "ui/lib/author-input/author-handle.tsx",
+      "src": "Remove ${0}",
+      "dst": "移除 ${0}"
+    },
+    {
+      "file": "ui/lib/author-input/author-input.tsx",
+      "src": "Removed ${0}",
+      "dst": "已移除 ${0}"
+    },
+    {
+      "file": "ui/lib/author-input/author-input.tsx",
+      "src": "Added ${0}",
+      "dst": "已添加 ${0}"
+    },
+    {
+      "file": "ui/lib/author-input/author-input.tsx",
+      "src": "Error: user ${0} not found",
+      "dst": "错误：找不到用户 ${0}"
+    },
+    {
+      "file": "ui/lib/avatar.tsx",
+      "src": "Avatar for ${0}",
+      "dst": "${0} 的头像"
+    },
+    {
+      "file": "ui/lib/branch-name-rule-validation.tsx",
+      "src": "Branch name '${0}' is restricted by repo rules.",
+      "dst": "分支名称“${0}”受仓库规则限制。"
+    },
+    {
+      "file": "ui/lib/branch-name-rule-validation.tsx",
+      "src": "Branch name '${0}' is restricted by repo rules, but you can bypass them. Proceed with caution!",
+      "dst": "分支名称“${0}”受仓库规则限制，但你可以绕过这些规则。请谨慎操作！"
+    },
+    {
+      "file": "ui/lib/configure-git-user.tsx",
+      "src": "Use my GitHub${0} account name and email address",
+      "dst": "使用我的 GitHub${0} 账户名称和邮箱地址"
+    },
+    {
+      "file": "ui/lib/conflicts/render-functions.tsx",
+      "src": "${0} conflicted files",
+      "dst": "${0} 个冲突文件"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "File does not exist on ${0}.",
+      "dst": "文件在 ${0} 上不存在。"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "${0} conflicts",
+      "dst": "${0} 处冲突"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "Open in ${0}",
+      "dst": "在 ${0} 中打开"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "${0} levels",
+      "dst": "${0} 个级别"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "Use of credits: ${0}",
+      "dst": "额度消耗：${0}"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "${0} model. ${1}",
+      "dst": "${0} 模型。${1}"
+    },
+    {
+      "file": "ui/lib/copilot-model-picker.tsx",
+      "src": "${0} (default)",
+      "dst": "${0}（默认）"
+    },
+    {
+      "file": "ui/lib/git-email-not-found-warning.tsx",
+      "src": "This email address ${0} ${1}. ${2}",
+      "dst": "此邮箱地址${0}${1}。${2}"
+    },
+    {
+      "file": "ui/lib/git-email-not-found-warning.tsx",
+      "src": "your ${0} account",
+      "dst": "你的 ${0} 账户"
+    },
+    {
+      "file": "ui/lib/install-cli.ts",
+      "src": "Failed to remove file at ${0}. Authorization of GitHub Desktop Helper is required.",
+      "dst": "无法删除位于 ${0} 的文件。需要授权 GitHub Desktop Helper。"
+    },
+    {
+      "file": "ui/lib/install-cli.ts",
+      "src": "Failed to create intermediate directories to ${0}",
+      "dst": "无法创建到 ${0} 的中间目录"
+    },
+    {
+      "file": "ui/lib/install-cli.ts",
+      "src": "Failed to symlink ${0} to ${1}",
+      "dst": "无法创建从 ${0} 到 ${1} 的符号链接"
+    },
+    {
+      "file": "ui/lib/open-file.ts",
+      "src": "Unable to open file ${0} in an external program. Please check you have a program associated with this file extension",
+      "dst": "无法在外部程序中打开文件 ${0}。请检查是否已有与此文件扩展名关联的程序。"
+    },
+    {
+      "file": "ui/lib/ref-name-text-box.tsx",
+      "src": "Error: ${0} is not a valid name.",
+      "dst": "错误：${0} 不是有效的名称。"
+    },
+    {
+      "file": "ui/lib/ref-name-text-box.tsx",
+      "src": "Warning: Will be ${0} as ${1}. Spaces and invalid characters have been replaced by hyphens.",
+      "dst": "警告：将${0}为 ${1}。空格和无效字符已替换为连字符。"
+    },
+    {
+      "file": "ui/lib/repository-path.tsx",
+      "src": "Will be created as ${0}. Invalid characters have been replaced by hyphens.",
+      "dst": "将创建为 ${0}。无效字符已替换为连字符。"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "No suitable editors installed for GitHub Desktop to launch. Install ${0} for your platform and restart GitHub Desktop to try again.",
+      "dst": "未安装可供 GitHub Desktop 启动的合适编辑器。请为你的平台安装 ${0}，然后重启 GitHub Desktop 重试。"
+    },
+    {
+      "file": "ui/multi-commit-operation/base-multi-commit-operation.tsx",
+      "src": "Continue ${0}",
+      "dst": "继续 ${0}"
+    },
+    {
+      "file": "ui/multi-commit-operation/base-multi-commit-operation.tsx",
+      "src": "Abort ${0}",
+      "dst": "中止 ${0}"
+    },
+    {
+      "file": "ui/multi-commit-operation/base-multi-commit-operation.tsx",
+      "src": "Resolve conflicts before ${0}",
+      "dst": "在 ${0} 前解决冲突"
+    },
+    {
+      "file": "ui/multi-commit-operation/base-rebase.tsx",
+      "src": "${0} commit",
+      "dst": "${0} 提交"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/choose-target-branch.tsx",
+      "src": "Cherry-pick ${0} ${1}",
+      "dst": "拣选 ${0} 个提交",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx",
+      "src": " ${0} conflicted ${1}",
+      "dst": " ${0} 个冲突文件",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/confirm-abort-dialog.tsx",
+      "src": "Confirm abort ${0}",
+      "dst": "确认中止 ${0}"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/confirm-abort-dialog.tsx",
+      "src": "Abort ${0}",
+      "dst": "中止 ${0}"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx",
+      "src": "Using changes from ${0}",
+      "dst": "正在使用来自 ${0} 的更改"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Open in ${0}",
+      "dst": "在 ${0} 中打开"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Deleting file (deleted on ${0})",
+      "dst": "删除文件（在 ${0} 上已删除）"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Using changes from ${0}",
+      "dst": "正在使用来自 ${0} 的更改"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Resolve conflicts before ${0}",
+      "dst": "在 ${0} 前解决冲突"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Continue ${0}",
+      "dst": "继续 ${0}"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Abort ${0}",
+      "dst": "中止 ${0}"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Reading ${0}",
+      "dst": "正在读取 ${0}"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Analyzing ${0}",
+      "dst": "正在分析 ${0}"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "…and ${0} more",
+      "dst": "…以及另外 ${0} 个"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx",
+      "src": "Resolving conflicts for ${0}",
+      "dst": "正在为 ${0} 解决冲突"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": " from ${0}",
+      "dst": "（来自 ${0}）"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": " on ${0}",
+      "dst": "（在 ${0} 上）"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Use current file from ${0}",
+      "dst": "使用来自 ${0} 的当前文件"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts",
+      "src": "Use incoming file from ${0}",
+      "dst": "使用来自 ${0} 的传入文件"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/progress-dialog.tsx",
+      "src": "${0} in progress",
+      "dst": "正在进行 ${0}"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/warn-force-push-dialog.tsx",
+      "src": "${0} will require force push",
+      "dst": "${0} 将需要强制推送"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/warn-force-push-dialog.tsx",
+      "src": "Begin ${0}",
+      "dst": "开始 ${0}"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": "${0} pull request on GitHub${1}.",
+      "dst": "在 GitHub${1} 上${0} Pull Request。"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": "${0} pull request",
+      "dst": "${0} Pull Request"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": "${0} commit${1}",
+      "dst": "${0} 个提交",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-files-changed.tsx",
+      "src": "Open in ${0}",
+      "dst": "在 ${0} 中打开"
+    },
+    {
+      "file": "ui/preferences/appearance.tsx",
+      "src": "${0} (default)",
+      "dst": "${0}（默认）"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "${0} models",
+      "dst": "${0} 个模型"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "Edit ${0}",
+      "dst": "编辑 ${0}"
+    },
+    {
+      "file": "ui/preferences/copilot-custom-providers-dialog.tsx",
+      "src": "Remove ${0}",
+      "dst": "移除 ${0}"
+    },
+    {
+      "file": "ui/preferences/custom-integration-form.tsx",
+      "src": "Arguments must include the target path placeholder (${0}).",
+      "dst": "参数必须包含目标路径占位符（${0}）。"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "${0} / ${1} AI credits used",
+      "dst": "已使用 ${0} / ${1} AI 额度"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "${0} / ${1} ${2} used",
+      "dst": "已使用 ${0} / ${1} ${2}"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "resets in ${0} ${1}",
+      "dst": "${0} ${1} 后重置"
+    },
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "${0}% quota used",
+      "dst": "已使用 ${0}% 配额"
+    },
+    {
+      "file": "ui/release-notes/release-notes-dialog.tsx",
+      "src": "${0} to ${1}",
+      "dst": "${0} 至 ${1}"
+    },
+    {
+      "file": "ui/rename-branch/rename-branch-dialog.tsx",
+      "src": "Rename ${0}",
+      "dst": "重命名 ${0}"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": " ${0} behind ",
+      "dst": " 落后 ${0} "
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": " ${0} ahead of ",
+      "dst": " 领先 ${0} "
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "Open in ${0}",
+      "dst": "在 ${0} 中打开"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item-context-menu.ts",
+      "src": "@${0} (Signed out)",
+      "dst": "@${0}（已退出登录）"
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item.tsx",
+      "src": " ${0} behind ",
+      "dst": " 落后 ${0} "
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item.tsx",
+      "src": " ${0} ahead of ",
+      "dst": " 领先 ${0} "
+    },
+    {
+      "file": "ui/repositories-list/repository-list-item.tsx",
+      "src": "${0} commit${1}",
+      "dst": "${0} 个提交",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/repository-account/confirm-account-sign-out.tsx",
+      "src": "Sign out of @${0}?",
+      "dst": "退出登录 @${0}？"
+    },
+    {
+      "file": "ui/repository-rules/repo-rules-failure-list.tsx",
+      "src": ", but you can bypass ${0}. Proceed with caution!",
+      "dst": "，但你可以绕过。请谨慎操作！",
+      "allowDrop": true
+    },
+    {
+      "file": "ui/repository-settings/remote.tsx",
+      "src": "Primary remote repository (${0}) URL",
+      "dst": "主远程仓库（${0}）URL"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Could not read root .gitignore: ${0}",
+      "dst": "无法读取根目录的 .gitignore：${0}"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Failed saving the repository account: ${0}",
+      "dst": "保存仓库账户失败：${0}"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Failed setting the remote URL: ${0}",
+      "dst": "设置远程 URL 失败：${0}"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Failed saving the .gitignore file: ${0}",
+      "dst": "保存 .gitignore 文件失败：${0}"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Failed updating Git identity: ${0}",
+      "dst": "更新 Git 身份信息失败：${0}"
+    },
+    {
+      "file": "ui/resizable/resizable.tsx",
+      "src": "${0} width ${1}. Set to ${2}%",
+      "dst": "${0} 宽度${1}。已设为 ${2}%。"
+    },
+    {
+      "file": "ui/secret-scanning/bypass-push-protection-dialog.tsx",
+      "src": "Why are you bypassing this ${0}?",
+      "dst": "你为什么要绕过此 ${0}？"
+    },
+    {
+      "file": "ui/secret-scanning/push-protection-error-dialog.tsx",
+      "src": "Bypass ${0}",
+      "dst": "绕过 ${0}"
+    },
+    {
+      "file": "ui/ssh/ssh-key-passphrase.tsx",
+      "src": "Enter passphrase for key '${0}':",
+      "dst": "输入密钥“${0}”的密码短语："
+    },
+    {
+      "file": "ui/ssh/ssh-user-password.tsx",
+      "src": "Enter password for '${0}':",
+      "dst": "输入“${0}”的密码："
+    },
+    {
+      "file": "ui/stash-changes/stash-and-switch-branch-dialog.tsx",
+      "src": "Leave my changes on ${0}",
+      "dst": "将我的更改留在 ${0} 上"
+    },
+    {
+      "file": "ui/stash-changes/stash-and-switch-branch-dialog.tsx",
+      "src": "Bring my changes to ${0}",
+      "dst": "将我的更改带到 ${0}"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Open in browser: ${0}",
+      "dst": "在浏览器中打开：${0}"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Open pull request #${0} in browser",
+      "dst": "在浏览器中打开 Pull Request #${0}"
+    },
+    {
+      "file": "ui/thank-you/thank-you.tsx",
+      "src": "Thank you ${0}! 🎉",
+      "dst": "谢谢你，${0}！🎉"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "Current branch is ${0}",
+      "dst": "当前分支为 ${0}"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "On ${0}",
+      "dst": "位于 ${0}"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "Checking out ${0}",
+      "dst": "正在检出 ${0}"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "Rebasing ${0}",
+      "dst": "正在变基 ${0}"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button-dropdown.tsx",
+      "src": "Fetch ${0}",
+      "dst": "获取 ${0}"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button-dropdown.tsx",
+      "src": "Fetch the latest changes from ${0}",
+      "dst": "从 ${0} 获取最新更改"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button-dropdown.tsx",
+      "src": "Force push ${0}",
+      "dst": "强制推送 ${0}"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "${0} complete",
+      "dst": "${0}已完成"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Fetch ${0}",
+      "dst": "获取 ${0}"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Pull ${0} with rebase",
+      "dst": "使用变基拉取 ${0}"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Pull ${0}",
+      "dst": "拉取 ${0}"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Push ${0}",
+      "dst": "推送 ${0}"
+    },
+    {
+      "file": "ui/toolbar/push-pull-button.tsx",
+      "src": "Force push ${0}",
+      "dst": "强制推送 ${0}"
+    },
+    {
+      "file": "ui/toolbar/worktree-dropdown.tsx",
+      "src": "Current worktree is ${0}",
+      "dst": "当前工作树为 ${0}"
+    },
+    {
+      "file": "ui/tutorial/tutorial-panel.tsx",
+      "src": "Open the ${0} website",
+      "dst": "打开 ${0} 网站"
+    },
+    {
+      "file": "ui/worktrees/rename-worktree-dialog.tsx",
+      "src": "Rename ${0}",
+      "dst": "重命名 ${0}"
+    },
+    {
+      "file": "ui/worktrees/worktree-list.tsx",
+      "src": "Main ${0}",
+      "dst": "主${0}"
+    },
+    {
+      "file": "ui/worktrees/worktree-list.tsx",
+      "src": "Linked ${0}s",
+      "dst": "关联的${0}"
+    }
+  ],
+  "skip": [
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Unknown hook status: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/changes/commit-warning.tsx",
+      "src": "Unexpected icon value ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/check-runs/ci-check-run-popover.tsx",
+      "src": "${0}/pull/${1}",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/cli-action/test-cli-action-dialog.tsx",
+      "src": "Unknown CLI action kind: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/clone-repository/clone-repository.tsx",
+      "src": "Unknown tab: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/copilot-animation/copilot-animation.tsx",
+      "src": "Unknown animation phase: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/create-branch/create-branch-dialog.tsx",
+      "src": "Unknown tip kind ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": "Dialog_${0}_${1}",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/dialog/dialog.tsx",
+      "src": "input${0}, textarea",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/diff/image-diffs/image-container.tsx",
+      "src": "data:${0};base64,${1}",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/diff/image-diffs/modified-image-diff.tsx",
+      "src": "Unknown diff type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/image-diffs/swipe.tsx",
+      "src": "inset(0 ${0}px 0 0)",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/diff/image-diffs/swipe.tsx",
+      "src": "inset(0 0 0 ${0}px)",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "Unsupported diff type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "Unexpected expansion type ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "line-numbers-${0}-${1}",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "${0}-after",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "${0}-before",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Invalid range type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "No oldLineNumber for ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "No newLineNumber for ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Invalid line type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Expecting ${0} value for ${1}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Unknown row type ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Unhandled error ${0}. This shouldn't happen! All errors should be handled, even if it's just by the default handler.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Unknown retry action: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "${0}/issues/new/choose",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Unexpected multi commit operation kind ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/dispatcher/dispatcher.ts",
+      "src": "Unsupported multi operation kind ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/drag-elements/commit-drag-element.tsx",
+      "src": "Unknown drop target type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/dropdown-select-button.tsx",
+      "src": "${0}px",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/history/commit-list.tsx",
+      "src": "Unknown drag element type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/action-status-icon.tsx",
+      "src": "${0}-icon-container",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/action-status-icon.tsx",
+      "src": "Unknown state: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/author-input/author-input.tsx",
+      "src": "${0}px",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/checkbox.tsx",
+      "src": "Checkbox_${0}",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "small-button button-group-item resolve-arrow-menu ${0}",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/conflicts/unmerged-file.tsx",
+      "src": "small-button button-group-item ${0}",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/features.ts",
+      "src": "features/${0}",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/input-description/input-description.tsx",
+      "src": "Unknown input type  ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/popover.tsx",
+      "src": "${0}px",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/radio-button.tsx",
+      "src": "RadioButton_${0}",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/rich-text.tsx",
+      "src": "Unknown token type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/sandboxed-markdown.tsx",
+      "src": "\n      <html>\n        <head>\n          \n          ${0}\n          ${1}\n        </head>\n        <body class=\"markdown-body\">\n          <div id=\"content\">\n          ${2}\n          </div>\n        </body>\n      </html>\n    ",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/sandboxed-markdown.tsx",
+      "src": "<style>\n      :root {\n        ${0}\n        ${1}\n        ${2}\n        ${3}\n        ${4}\n        ${5}\n        ${6}\n        ${7}\n        ${8}\n        ${9}\n\n        ${10}\n        ${11}\n        ${12}\n        ${13}\n      }\n\n      ${14}\n\n      .markdown-body a {\n        text-decoration: ${15};\n      }\n\n      img {\n        max-width: 100%;\n        height: auto;\n      }\n\n      ${16}\n    </style>",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/lib/select.tsx",
+      "src": "Select_${0}",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/sign-in.tsx",
+      "src": "Unknown sign-in step: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/test-ui-components/test-ui-components.ts",
+      "src": "Unknown menu event name: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/text-box.tsx",
+      "src": "TextBox_${0}",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/lib/timing.ts",
+      "src": "[Timing] ${0} took ${1}s",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/timing.ts",
+      "src": "Action '${0}'",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/timing.ts",
+      "src": "Action '${0}' for '${1}'",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/lib/tooltip.tsx",
+      "src": "Unknown direction ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx",
+      "src": "Unknown retryAction: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/multi-commit-operation/base-multi-commit-operation.tsx",
+      "src": "[${0}] - Invalid state - ${1} ended during ${2}.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/multi-commit-operation/base-multi-commit-operation.tsx",
+      "src": "Unknown multi commit operation step found: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/multi-commit-operation/choose-branch/base-choose-branch-dialog.tsx",
+      "src": "Unknown operation value: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx",
+      "src": "Unknown tab: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Unknown operation kind: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "${0}/pull/${1}",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "${0}/commit/${1}",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx",
+      "src": "Unknown reference kind: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/multi-commit-operation/multi-commit-operation.tsx",
+      "src": "Unknown multi commit operation kind of ${0}.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "${0}/pull/${1}",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/octicons/status.ts",
+      "src": "Unknown file status ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-merge-status.tsx",
+      "src": "Unknown merge status kind of ${0}.",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/preferences/accounts.tsx",
+      "src": "Unknown sign in type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Unknown tab type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/preferences/preferences.tsx",
+      "src": "Unknown tab index: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/preferences/prompts.tsx",
+      "src": "Unknown uncommitted changes strategy: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/repositories-list/group-repositories.ts",
+      "src": "1:dotcom:${0}",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/repositories-list/group-repositories.ts",
+      "src": "2:enterprise:${0}",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/repositories-list/group-repositories.ts",
+      "src": "Unknown repository group kind ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/repositories-list/repositories-list.tsx",
+      "src": "Unknown repository group kind ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/repository-rules/repo-ruleset-link.tsx",
+      "src": "${0}/rules/${1}",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/repository-rules/repo-rulesets-for-branch-link.tsx",
+      "src": "${0}/rules/?ref=${1}",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/repository-settings/fork-settings.tsx",
+      "src": "Unknown fork contribution target: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/repository-settings/git-config.tsx",
+      "src": "Unknown git config location: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/repository-settings/repository-settings.tsx",
+      "src": "Unknown tab type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/sign-in/sign-in.tsx",
+      "src": "Unknown sign in step ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Unknown flow type: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "Unknown step: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/test-notifications/test-notifications.tsx",
+      "src": "${0}/${1}/${2}/pull/${3}",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "Unknown tip state: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/toolbar/branch-dropdown.tsx",
+      "src": "${0}/tree/${1}",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/toolbar/button.tsx",
+      "src": "Unknown button style: ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/toolbar/dropdown.tsx",
+      "src": "Unknown dropdown state ${0}",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/welcome/welcome.tsx",
+      "src": "Unknown welcome step: ${0}",
+      "reason": "log-or-assert"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "domain": "renderer-companions",
+  "note": "伴生短字面量与复数辅助模板（避免出现诸如 '5 分钟s' 或未译 'it' 的拼接残留）",
+  "scoped": [
+    {
+      "file": "ui/notifications/pull-request-checks-failed.tsx",
+      "src": "it",
+      "dst": "它",
+      "role": "expr"
+    }
+  ],
+  "templates": [
+    {
+      "file": "ui/preferences/snapshot-card.tsx",
+      "src": "${0}s",
+      "dst": "${0}"
+    }
+  ],
+  "skip": []
+}

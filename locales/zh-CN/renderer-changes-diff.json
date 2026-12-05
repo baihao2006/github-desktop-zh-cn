@@ -1,0 +1,2780 @@
+{
+  "domain": "renderer-changes-diff",
+  "scoped": [
+    {
+      "file": "ui/autocompletion/autocompleting-text-input.tsx",
+      "src": "1 suggestion",
+      "dst": "1 条建议"
+    },
+    {
+      "file": "ui/autocompletion/user-autocompletion-provider.tsx",
+      "src": "Search for user",
+      "dst": "搜索用户"
+    },
+    {
+      "file": "ui/changes/changed-file.tsx",
+      "src": "included",
+      "dst": "已包含"
+    },
+    {
+      "file": "ui/changes/changed-file.tsx",
+      "src": "partially included",
+      "dst": "部分包含"
+    },
+    {
+      "file": "ui/changes/changed-file.tsx",
+      "src": "not included",
+      "dst": "未包含"
+    },
+    {
+      "file": "ui/changes/changes-list-filter-options.tsx",
+      "src": "Filter Options",
+      "dst": "筛选选项"
+    },
+    {
+      "file": "ui/changes/changes-list-filter-options.tsx",
+      "src": "Close",
+      "dst": "关闭",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/changes/changes-list-filter-options.tsx",
+      "src": "Clear filters",
+      "dst": "清除筛选"
+    },
+    {
+      "file": "ui/changes/changes-list-filter-options.tsx",
+      "src": "Filter Options ",
+      "dst": "筛选选项 "
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "View commit author information",
+      "dst": "查看提交作者信息"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Commit may be misattributed. View warning.",
+      "dst": "提交可能归属错误。查看警告。"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Email address is disallowed. View warning.",
+      "dst": "此电子邮件地址不被允许。查看警告。"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "local",
+      "dst": "本地",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "global",
+      "dst": "全局",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "for your repository",
+      "dst": "（适用于当前仓库）"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "repository settings",
+      "dst": "仓库设置",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "git options",
+      "dst": "Git 选项"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Open git settings",
+      "dst": "打开 Git 设置",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "You can update your ",
+      "dst": "你可以更新"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": " git configuration ",
+      "dst": " Git 配置",
+      "role": "jsx:child",
+      "prevLit": "You can update your ",
+      "nextLit": " in your "
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": " in your ",
+      "dst": "，位置：",
+      "role": "jsx:child",
+      "prevLit": " git configuration ",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "You can also set an email local to this repository from the",
+      "dst": "你也可以为此仓库设置本地电子邮件地址，前往"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "repository settings",
+      "dst": "仓库设置",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Update email",
+      "dst": "更新电子邮件"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "The email in your global Git config (",
+      "dst": "全局 Git 配置中的电子邮件地址 ("
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Your Account Emails",
+      "dst": "你的账户电子邮件地址",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "You can",
+      "dst": "你",
+      "role": "jsx:child",
+      "nextLit": " choose an email local to this repository from the"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": " also",
+      "dst": "也",
+      "role": "jsx:child",
+      "prevLit": "You can",
+      "nextLit": " choose an email local to this repository from the"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": " choose an email local to this repository from the",
+      "dst": "可以为此仓库选择本地电子邮件地址，前往"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Ignore",
+      "dst": "忽略"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": " doesn't match your GitHub",
+      "dst": " 与你的 GitHub"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "account",
+      "dst": "账户不匹配",
+      "role": "jsx:child",
+      "prevLit": " doesn't match your GitHub",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Learn more about commit attribution",
+      "dst": "详细了解提交归属",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Learn more",
+      "dst": "了解更多"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Unknown user",
+      "dst": "未知用户"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Committing as ",
+      "dst": "提交身份："
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "Committing with ",
+      "dst": "提交邮箱："
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "This commit will be misattributed",
+      "dst": "此提交将被错误归属"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": "This email address is disallowed",
+      "dst": "此电子邮件地址不被允许"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Commit",
+      "dst": "提交",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Write the commit summary and description yourself.",
+      "dst": "自行编写提交摘要和说明。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Commit with Copilot",
+      "dst": "使用 Copilot 提交",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Copilot splits the selected changes into commits and writes their messages.",
+      "dst": "Copilot 会将所选更改拆分为多个提交并编写提交消息。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "The selected changes or commit options changed. Review your selection and try again.",
+      "dst": "所选更改或提交选项已发生变化。请检查你的选择后重试。"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Your commit author email does not meet this repository's rules.",
+      "dst": "你的提交作者电子邮件地址不符合此仓库的规则。",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": " You can bypass these rules.",
+      "dst": "你可以绕过这些规则。"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "The commit author email",
+      "dst": "提交作者电子邮件地址",
+      "prop": "leadingText"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Update author email",
+      "dst": "更新作者电子邮件"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Remove co-authors",
+      "dst": "移除共同作者"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Add co-authors",
+      "dst": "添加共同作者"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Generate commit message with Copilot",
+      "dst": "使用 Copilot 生成提交消息",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Enable commit spellcheck",
+      "dst": "启用提交拼写检查",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Disable commit spellcheck",
+      "dst": "禁用提交拼写检查",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Generate commit message with Copilot",
+      "dst": "使用 Copilot 生成提交消息",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": ". Files must be selected to generate a commit message.",
+      "dst": "。必须先选择文件才能生成提交消息。"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Cancel generating commit details",
+      "dst": "取消生成提交详情"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Generating commit details…",
+      "dst": "正在生成提交详情…",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Generating commit details…",
+      "dst": "正在生成提交详情…",
+      "prop": "message",
+      "role": "prop:message"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "New",
+      "dst": "新功能",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Configure commit options",
+      "dst": "配置提交选项"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Push after committing",
+      "dst": "提交后推送",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Bypass Commit hooks",
+      "dst": "绕过提交钩子",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Add Signed-off-by trailer",
+      "dst": "添加 Signed-off-by 尾部信息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Allow empty commit",
+      "dst": "允许空提交",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Your changes will modify your ",
+      "dst": "你的更改将修改"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "most recent commit",
+      "dst": "最近一次提交"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Stop amending",
+      "dst": "停止修补"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "to make these changes as a new commit.",
+      "dst": "以将这些更改创建为新提交。"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "You don't have write access to ",
+      "dst": "你没有 "
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": ". Want to",
+      "dst": " 的写入权限。是否要",
+      "role": "jsx:child",
+      "prevLit": "You don't have write access to ",
+      "nextLit": "?"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "create a fork",
+      "dst": "创建 Fork"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "?",
+      "dst": "？",
+      "role": "jsx:child",
+      "prevLit": ". Want to"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": " is a protected branch. Want to",
+      "dst": " 是受保护分支。是否要"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "switch branches",
+      "dst": "切换分支"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "?",
+      "dst": "？",
+      "role": "jsx:child",
+      "prevLit": " is a protected branch. Want to"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "The branch name ",
+      "dst": "分支名称 ",
+      "role": "jsx:child",
+      "nextLit": " fails"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": " fails",
+      "dst": " 未通过",
+      "role": "jsx:child",
+      "prevLit": "The branch name ",
+      "nextLit": "that "
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "one or more rules",
+      "dst": "一项或多项规则"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "that ",
+      "dst": "，这",
+      "role": "jsx:child",
+      "prevLit": " fails",
+      "nextLit": " prevent it from being published"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "would",
+      "dst": "本会",
+      "role": "jsx:child",
+      "prevLit": "that ",
+      "nextLit": " prevent it from being published"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "will",
+      "dst": "将",
+      "role": "jsx:child",
+      "prevLit": "that ",
+      "nextLit": " prevent it from being published"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": " prevent it from being published",
+      "dst": "阻止该分支发布"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": ", but you can bypass them. Proceed with caution!",
+      "dst": "，但你可以绕过这些规则。请谨慎操作！",
+      "role": "jsx:child",
+      "prevLit": " prevent it from being published"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": ". Want to",
+      "dst": "。是否要",
+      "role": "jsx:child",
+      "nextLit": "?"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "One or more rules",
+      "dst": "一项或多项规则"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "apply to the branch ",
+      "dst": "适用于分支 ",
+      "role": "jsx:child",
+      "nextLit": " that require signed commits"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": " that require signed commits",
+      "dst": "，要求对提交进行签名"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": ", but you can bypass them. Proceed with caution!",
+      "dst": "，但你可以绕过这些规则。请谨慎操作！",
+      "role": "jsx:child",
+      "prevLit": " that require signed commits"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Learn more about commit signing.",
+      "dst": "详细了解提交签名。"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "apply to the branch ",
+      "dst": "适用于分支 ",
+      "role": "jsx:child",
+      "nextLit": " that"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": " that",
+      "dst": "，这",
+      "role": "jsx:child",
+      "prevLit": "apply to the branch ",
+      "nextLit": " prevent pushing"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "would",
+      "dst": "本会",
+      "role": "jsx:child",
+      "prevLit": " that",
+      "nextLit": " prevent pushing"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "will",
+      "dst": "将",
+      "role": "jsx:child",
+      "prevLit": " that",
+      "nextLit": " prevent pushing"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": " prevent pushing",
+      "dst": "阻止推送",
+      "role": "jsx:child",
+      "prevLit": " that"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": ", but you can bypass them. Proceed with caution!",
+      "dst": "，但你可以绕过这些规则。请谨慎操作！",
+      "role": "jsx:child",
+      "prevLit": " prevent pushing"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Commit message rule failures",
+      "dst": "提交消息未通过规则检查"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "This commit message",
+      "dst": "此提交消息",
+      "prop": "leadingText"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Amending",
+      "dst": "正在修补"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Amend",
+      "dst": "修补"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Committing",
+      "dst": "正在提交"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Commit",
+      "dst": "提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "files",
+      "dst": "个文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "file",
+      "dst": "个文件",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "A commit summary is required to commit",
+      "dst": "必须填写提交摘要才能提交"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Select one or more files to commit",
+      "dst": "请选择一个或多个要提交的文件"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Committing changes…",
+      "dst": "正在提交更改…"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": " with Copilot",
+      "dst": "（使用 Copilot）",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Generating commit details…",
+      "dst": "正在生成提交详情…",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Your commit author email does not meet this repository's rules.",
+      "dst": "你的提交作者电子邮件地址不符合此仓库的规则。",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Choose how to commit",
+      "dst": "选择提交方式",
+      "prop": "dropdownAriaLabel"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Great commit summaries contain fewer than 50 characters",
+      "dst": "良好的提交摘要通常少于 50 个字符"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Place extra information in the description field.",
+      "dst": "请将补充信息填写在说明栏中。"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Great commit summaries contain fewer than 50 characters. Place extra information in the description field.",
+      "dst": "良好的提交摘要通常少于 50 个字符。请将补充信息填写在说明栏中。",
+      "prop": "ariaLiveMessage"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Open Summary Length Info",
+      "dst": "打开摘要长度说明",
+      "prop": "ariaLabel"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Warning",
+      "dst": "警告"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": ", but you can bypass them",
+      "dst": "，但你可以绕过这些规则"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Error",
+      "dst": "错误"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Optimizing repository…",
+      "dst": "正在优化仓库…"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Show commit progress",
+      "dst": "显示提交进度",
+      "prop": "tooltip"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Create commit",
+      "dst": "创建提交",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Summary",
+      "dst": "摘要",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Commit summary",
+      "dst": "提交摘要",
+      "prop": "screenReaderLabel"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Description",
+      "dst": "说明",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Commit description",
+      "dst": "提交说明",
+      "prop": "screenReaderLabel"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "Description",
+      "dst": "说明",
+      "prop": "placeholder",
+      "role": "prop:placeholder"
+    },
+    {
+      "file": "ui/changes/confirm-commit-filtered-changes-dialog.tsx",
+      "src": "Commit filtered changes?",
+      "dst": "提交已筛选的更改？",
+      "prop": "title"
+    },
+    {
+      "file": "ui/changes/confirm-commit-filtered-changes-dialog.tsx",
+      "src": "You have a filter applied. There are",
+      "dst": "你当前应用了筛选条件。有"
+    },
+    {
+      "file": "ui/changes/confirm-commit-filtered-changes-dialog.tsx",
+      "src": "hidden changes",
+      "dst": "已隐藏的更改"
+    },
+    {
+      "file": "ui/changes/confirm-commit-filtered-changes-dialog.tsx",
+      "src": "that will be committed. Are you sure you want to commit these changes?",
+      "dst": "也将被一并提交。确定要提交这些更改吗？"
+    },
+    {
+      "file": "ui/changes/confirm-commit-filtered-changes-dialog.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/confirm-commit-filtered-changes-dialog.tsx",
+      "src": "Commit anyway",
+      "dst": "仍然提交",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/changes/confirm-commit-filtered-changes-dialog.tsx",
+      "src": "Cancel",
+      "dst": "取消",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/changes/continue-rebase.tsx",
+      "src": "Continue rebase",
+      "dst": "继续变基",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/continue-rebase.tsx",
+      "src": "Resolve all conflicts before continuing",
+      "dst": "请先解决所有冲突再继续"
+    },
+    {
+      "file": "ui/changes/continue-rebase.tsx",
+      "src": "Untracked files will be excluded",
+      "dst": "未跟踪的文件将被排除"
+    },
+    {
+      "file": "ui/changes/continue-rebase.tsx",
+      "src": "Rebasing",
+      "dst": "正在变基"
+    },
+    {
+      "file": "ui/changes/continue-rebase.tsx",
+      "src": "Continue rebase",
+      "dst": "继续变基",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "This submodule change cannot be added to a commit in this repository because it contains changes that have not been committed.",
+      "dst": "无法将此子模块更改添加到此仓库的提交中，因为它包含尚未提交的更改。"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Only changes that have been committed within the submodule will be added to this repository. You need to commit any other modified or untracked changes in the submodule before including them in this repository.",
+      "dst": "只有已在子模块内提交的更改才会被添加到此仓库。你需要先在子模块中提交其他已修改或未跟踪的更改，然后才能将其包含在此仓库中。"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Discard changes",
+      "dst": "放弃更改"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Stash all changes",
+      "dst": "贮藏所有更改",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Stash all changes…",
+      "dst": "贮藏所有更改…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Discard all changes…",
+      "dst": "放弃所有更改…",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Ignore file (add to .gitignore)",
+      "dst": "忽略文件（添加到 .gitignore）",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Ignore folder (add to .gitignore)",
+      "dst": "忽略文件夹（添加到 .gitignore）",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Include selected files",
+      "dst": "包含所选文件",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Exclude selected files",
+      "dst": "排除所选文件",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Summary (required)",
+      "dst": "摘要（必填）"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Stashed Changes",
+      "dst": "已贮藏的更改"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Filter",
+      "dst": "筛选",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Warning:",
+      "dst": "警告："
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Hidden changes will be committed. ",
+      "dst": "隐藏的更改将被提交。"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Adjust the filters to see all ",
+      "dst": "调整筛选条件以查看全部 "
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "changes",
+      "dst": "项更改",
+      "role": "jsx:child",
+      "prevLit": "Adjust the filters to see all "
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "No files match your current filters",
+      "dst": "没有符合当前筛选条件的文件"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "Clear filters",
+      "dst": "清除筛选"
+    },
+    {
+      "file": "ui/changes/filter-changes-logic.ts",
+      "src": "Included in commit",
+      "dst": "已包含在提交中"
+    },
+    {
+      "file": "ui/changes/filter-changes-logic.ts",
+      "src": "Excluded from commit",
+      "dst": "已从提交中排除"
+    },
+    {
+      "file": "ui/changes/filter-changes-logic.ts",
+      "src": "New files",
+      "dst": "新建文件"
+    },
+    {
+      "file": "ui/changes/filter-changes-logic.ts",
+      "src": "Modified files",
+      "dst": "已修改文件"
+    },
+    {
+      "file": "ui/changes/filter-changes-logic.ts",
+      "src": "Deleted files",
+      "dst": "已删除文件"
+    },
+    {
+      "file": "ui/changes/multiple-selection.tsx",
+      "src": " files selected",
+      "dst": " 个文件已选择"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Explorer",
+      "dst": "文件资源管理器"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": " menu or",
+      "dst": " 菜单，或按",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Open the repository page on GitHub in your browser",
+      "dst": "在浏览器中打开 GitHub 上的仓库页面"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Open the repository in your external editor",
+      "dst": "在外部编辑器中打开此仓库"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Select your editor in",
+      "dst": "选择编辑器，请前往"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Options",
+      "dst": "选项"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "You have ",
+      "dst": "你有 ",
+      "role": "jsx:child",
+      "nextLit": " in progress that you have not yet committed."
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "change",
+      "dst": "项",
+      "role": "jsx:child",
+      "prevLit": "You have ",
+      "nextLit": " in progress that you have not yet committed."
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "changes",
+      "dst": "项",
+      "role": "jsx:child",
+      "prevLit": "You have ",
+      "nextLit": " in progress that you have not yet committed."
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": " in progress that you have not yet committed.",
+      "dst": "正在进行但尚未提交的更改。"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "When a stash exists, access it at the bottom of the Changes tab to the left.",
+      "dst": "存在贮藏时，可在左侧“更改”标签页底部访问。"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "View your stashed changes",
+      "dst": "查看已贮藏的更改",
+      "prop": "title"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "View stash",
+      "dst": "查看贮藏",
+      "prop": "buttonText"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Always available in the toolbar for local repositories or",
+      "dst": "对于本地仓库，始终可在工具栏中使用，或按"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Publish your repository to GitHub",
+      "dst": "将仓库发布到 GitHub",
+      "prop": "title"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "This repository is currently only available on your local machine. By publishing it on GitHub you can share it, and collaborate with others.",
+      "dst": "此仓库目前仅存在于你的本地计算机上。将其发布到 GitHub 后，你可以分享它并与他人协作。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Publish repository",
+      "dst": "发布仓库",
+      "prop": "buttonText"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "The current branch (",
+      "dst": "当前分支（",
+      "role": "jsx:child",
+      "nextLit": ") hasn't been published to the remote yet. By publishing it "
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": ") hasn't been published to the remote yet. By publishing it ",
+      "dst": "）尚未发布到远程仓库。将其发布"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "to GitHub",
+      "dst": "到 GitHub ",
+      "role": "jsx:child",
+      "prevLit": ") hasn't been published to the remote yet. By publishing it ",
+      "nextLit": " you can share it, "
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": " you can share it, ",
+      "dst": "后，你可以分享该分支"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "open a pull request, ",
+      "dst": "、发起 Pull Request"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "and collaborate with others.",
+      "dst": "，并与他人协作。"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Always available in the toolbar or",
+      "dst": "始终可在工具栏中使用，或按"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Publish your branch",
+      "dst": "发布你的分支",
+      "prop": "title"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Publish branch",
+      "dst": "发布分支",
+      "prop": "buttonText"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "The current branch (",
+      "dst": "当前分支（",
+      "role": "jsx:child",
+      "nextLit": ") has"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": ") has",
+      "dst": "）有",
+      "role": "jsx:child",
+      "prevLit": "The current branch (",
+      "nextLit": " on"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "a commit",
+      "dst": "1 个提交",
+      "role": "jsx:child",
+      "prevLit": ") has",
+      "nextLit": " on"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "commits",
+      "dst": "多个提交",
+      "role": "jsx:child",
+      "prevLit": ") has",
+      "nextLit": " on"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": " on",
+      "dst": "位于",
+      "role": "jsx:child",
+      "prevLit": ") has",
+      "nextLit": " that"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "the remote",
+      "dst": "远程仓库",
+      "role": "jsx:child",
+      "prevLit": " on",
+      "nextLit": " that"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": " that",
+      "dst": "，且",
+      "role": "jsx:child",
+      "prevLit": " on",
+      "nextLit": " exist on your machine."
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "does not",
+      "dst": "不",
+      "role": "jsx:child",
+      "prevLit": " that",
+      "nextLit": " exist on your machine."
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "do not",
+      "dst": "不",
+      "role": "jsx:child",
+      "prevLit": " that",
+      "nextLit": " exist on your machine."
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": " exist on your machine.",
+      "dst": "存在于你的本地计算机上。"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Always available in the toolbar when there are remote changes or",
+      "dst": "当有远程更改时，始终可在工具栏中使用，或按"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "commit",
+      "dst": "提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "commits",
+      "dst": "提交",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "1 local commit",
+      "dst": "1 个本地提交"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "tags",
+      "dst": "标签",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "1 tag",
+      "dst": "1 个标签"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "the remote",
+      "dst": "远程仓库",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Always available in the toolbar when there are local commits waiting to be pushed or ",
+      "dst": "当有本地提交等待推送时，始终可在工具栏中使用，或按 "
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "The current branch (",
+      "dst": "当前分支（",
+      "role": "jsx:child",
+      "nextLit": ") is already published to GitHub. Create a pull request to propose and collaborate on your changes."
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": ") is already published to GitHub. Create a pull request to propose and collaborate on your changes.",
+      "dst": "）已发布到 GitHub。创建 Pull Request 以提出更改并与他人协作。"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Create a Pull Request from your current branch",
+      "dst": "从当前分支创建 Pull Request",
+      "prop": "title"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Create Pull Request",
+      "dst": "创建 Pull Request",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Preview the Pull Request from your current branch",
+      "dst": "预览当前分支的 Pull Request",
+      "prop": "title"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "Preview Pull Request",
+      "dst": "预览 Pull Request",
+      "prop": "label"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "The current branch (",
+      "dst": "当前分支（",
+      "role": "jsx:child",
+      "nextLit": ") is already published to GitHub. Preview the changes this pull request will have before proposing your changes."
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": ") is already published to GitHub. Preview the changes this pull request will have before proposing your changes.",
+      "dst": "）已发布到 GitHub。在提出更改之前，先预览此 Pull Request 将包含的更改。"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "No local changes",
+      "dst": "无本地更改"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "There are no uncommitted changes in this repository. Here are some friendly suggestions for what to do next.",
+      "dst": "此仓库中没有未提交的更改。以下是接下来可以执行的操作建议。"
+    },
+    {
+      "file": "ui/changes/oversized-files-warning.tsx",
+      "src": "Files too large",
+      "dst": "文件过大",
+      "prop": "title"
+    },
+    {
+      "file": "ui/changes/oversized-files-warning.tsx",
+      "src": "The following files are over 100MB.",
+      "dst": "以下文件超过 100 MB。"
+    },
+    {
+      "file": "ui/changes/oversized-files-warning.tsx",
+      "src": "If you commit these files, you will no longer be able to push this repository to GitHub.com.",
+      "dst": "如果提交这些文件，你将无法再将此仓库推送到 GitHub.com。"
+    },
+    {
+      "file": "ui/changes/oversized-files-warning.tsx",
+      "src": "We recommend you avoid committing these files or use",
+      "dst": "建议你避免提交这些文件，或使用"
+    },
+    {
+      "file": "ui/changes/oversized-files-warning.tsx",
+      "src": " to store large files on GitHub.",
+      "dst": " 在 GitHub 上存储大文件。"
+    },
+    {
+      "file": "ui/changes/oversized-files-warning.tsx",
+      "src": "Commit anyway",
+      "dst": "仍然提交",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/changes/undo-commit.tsx",
+      "src": "Undo is disabled while the repository is being updated",
+      "dst": "仓库更新期间已禁用撤销功能"
+    },
+    {
+      "file": "ui/changes/undo-commit.tsx",
+      "src": "Undo commit",
+      "dst": "撤销提交",
+      "prop": "aria-label"
+    },
+    {
+      "file": "ui/changes/undo-commit.tsx",
+      "src": "Committed ",
+      "dst": "提交于 "
+    },
+    {
+      "file": "ui/changes/undo-commit.tsx",
+      "src": "Undo",
+      "dst": "撤销",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/binary-file.tsx",
+      "src": "This binary file has changed.",
+      "dst": "此二进制文件已更改。"
+    },
+    {
+      "file": "ui/diff/binary-file.tsx",
+      "src": "Open file in external program.",
+      "dst": "在外部程序中打开文件。"
+    },
+    {
+      "file": "ui/diff/diff-contents-warning.tsx",
+      "src": "This diff contains bidirectional Unicode text that may be interpreted or compiled differently than what appears below. To review, open the file in an editor that reveals hidden Unicode characters.",
+      "dst": "此差异包含双向 Unicode 文本，其解释或编译方式可能与下方显示的内容不同。如需审查，请在可显示隐藏 Unicode 字符的编辑器中打开该文件。"
+    },
+    {
+      "file": "ui/diff/diff-contents-warning.tsx",
+      "src": "Learn more about bidirectional Unicode characters",
+      "dst": "详细了解双向 Unicode 字符"
+    },
+    {
+      "file": "ui/diff/diff-contents-warning.tsx",
+      "src": "This file uses '",
+      "dst": "此文件使用“"
+    },
+    {
+      "file": "ui/diff/diff-contents-warning.tsx",
+      "src": "' line endings, but",
+      "dst": "”行尾符，但"
+    },
+    {
+      "file": "ui/diff/diff-contents-warning.tsx",
+      "src": "Git is configured to convert them",
+      "dst": "Git 已配置为将其转换"
+    },
+    {
+      "file": "ui/diff/diff-contents-warning.tsx",
+      "src": "to '",
+      "dst": "为“",
+      "role": "jsx:child",
+      "prevLit": "' line endings, but",
+      "nextLit": "' the next time the file is checked out."
+    },
+    {
+      "file": "ui/diff/diff-contents-warning.tsx",
+      "src": "' the next time the file is checked out.",
+      "dst": "”（下次检出该文件时生效）。"
+    },
+    {
+      "file": "ui/diff/diff-options.tsx",
+      "src": "Diff Options",
+      "dst": "差异选项",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/diff-options.tsx",
+      "src": "Diff Options",
+      "dst": "差异选项",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/diff-options.tsx",
+      "src": "Diff display",
+      "dst": "差异显示方式"
+    },
+    {
+      "file": "ui/diff/diff-options.tsx",
+      "src": "Unified",
+      "dst": "统一视图",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/diff/diff-options.tsx",
+      "src": "Split",
+      "dst": "拆分视图",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/diff-options.tsx",
+      "src": "Whitespace",
+      "dst": "空白字符"
+    },
+    {
+      "file": "ui/diff/diff-options.tsx",
+      "src": "Hide whitespace changes",
+      "dst": "隐藏空白字符更改",
+      "prop": "label"
+    },
+    {
+      "file": "ui/diff/diff-options.tsx",
+      "src": "Interacting with individual lines or hunks will be disabled while hiding whitespace.",
+      "dst": "隐藏空白字符时，将无法对单个行或差异块进行交互操作。"
+    },
+    {
+      "file": "ui/diff/diff-search-input.tsx",
+      "src": "Search…",
+      "dst": "搜索…",
+      "prop": "placeholder"
+    },
+    {
+      "file": "ui/diff/image-diffs/deleted-image-diff.tsx",
+      "src": "Deleted",
+      "dst": "已删除",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/image-diffs/modified-image-diff.tsx",
+      "src": "2-up",
+      "dst": "并排对比",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/image-diffs/modified-image-diff.tsx",
+      "src": "Swipe",
+      "dst": "滑动对比"
+    },
+    {
+      "file": "ui/diff/image-diffs/modified-image-diff.tsx",
+      "src": "Onion Skin",
+      "dst": "洋葱皮"
+    },
+    {
+      "file": "ui/diff/image-diffs/modified-image-diff.tsx",
+      "src": "Difference",
+      "dst": "差异对比"
+    },
+    {
+      "file": "ui/diff/image-diffs/new-image-diff.tsx",
+      "src": "Added",
+      "dst": "已添加",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/image-diffs/two-up.tsx",
+      "src": "Deleted",
+      "dst": "已删除",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/image-diffs/two-up.tsx",
+      "src": "W:",
+      "dst": "宽：",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/image-diffs/two-up.tsx",
+      "src": "H:",
+      "dst": "高：",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/image-diffs/two-up.tsx",
+      "src": "Size:",
+      "dst": "大小："
+    },
+    {
+      "file": "ui/diff/image-diffs/two-up.tsx",
+      "src": "Added",
+      "dst": "已添加",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/image-diffs/two-up.tsx",
+      "src": "Diff:",
+      "dst": "差异："
+    },
+    {
+      "file": "ui/diff/image-diffs/two-up.tsx",
+      "src": "No size difference",
+      "dst": "大小无变化"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "The diff is too large to be displayed by default.",
+      "dst": "差异内容过大，默认不予显示。"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "You can try to show it anyway, but performance may be negatively impacted.",
+      "dst": "你仍可以尝试显示该差异，但可能会影响性能。"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "Show diff",
+      "dst": "显示差异"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "The diff is too large to be displayed.",
+      "dst": "差异内容过大，无法显示。"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "The file is empty",
+      "dst": "此文件为空"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "The file was renamed and includes changes.",
+      "dst": "此文件已重命名并包含更改。"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "The file was renamed but not changed",
+      "dst": "此文件已重命名但内容未更改"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "The file is in conflict and must be resolved via the command line.",
+      "dst": "此文件存在冲突，必须通过命令行解决。"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "Only whitespace changes found",
+      "dst": "仅发现空白字符更改"
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "No content changes found",
+      "dst": "未发现内容更改"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": " No newline at end of file",
+      "dst": " 文件末尾没有换行符"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "Expand Up",
+      "dst": "向上展开",
+      "prop": "title"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "Expand Down",
+      "dst": "向下展开",
+      "prop": "title"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "Expand All",
+      "dst": "全部展开",
+      "prop": "title"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "Lines ",
+      "dst": "第 ",
+      "role": "jsx:child",
+      "nextLit": " to "
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": " to ",
+      "dst": " 至 ",
+      "role": "jsx:child",
+      "prevLit": "Lines "
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "added",
+      "dst": "行已添加",
+      "role": "jsx:child",
+      "prevLit": " to "
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "deleted",
+      "dst": "行已删除",
+      "role": "jsx:child",
+      "prevLit": " to "
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "modified",
+      "dst": "行已修改",
+      "role": "jsx:child",
+      "prevLit": " to "
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "Line ",
+      "dst": "行 ",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": " added",
+      "dst": " 已添加",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": " deleted",
+      "dst": " 已删除",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Expanded",
+      "dst": "已展开",
+      "prop": "ariaLiveMessage"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Copy",
+      "dst": "复制",
+      "prop": "label",
+      "role": "prop:label"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Select all",
+      "dst": "全选",
+      "prop": "label"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Expand whole file",
+      "dst": "展开整个文件",
+      "prop": "label"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Collapse expanded lines",
+      "dst": "折叠已展开的行",
+      "prop": "label"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "added",
+      "dst": "已添加的",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "removed",
+      "dst": "已删除的",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "modified",
+      "dst": "已修改的",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "No results",
+      "dst": "无结果"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "Submodule changes",
+      "dst": "子模块更改"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "This is a submodule based on the repository",
+      "dst": "此子模块基于仓库"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "was",
+      "dst": "已",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "has been",
+      "dst": "已",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": " This change can be committed to the parent repository.",
+      "dst": " 此更改可以提交到父仓库。"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "This submodule changed its commit from",
+      "dst": "此子模块的提交已从"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "previous",
+      "dst": "原",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": " to",
+      "dst": " 更改为",
+      "role": "jsx:child",
+      "prevLit": "This submodule changed its commit from",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "new",
+      "dst": "新",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "This submodule ",
+      "dst": "此子模块",
+      "role": "jsx:child",
+      "nextLit": " added pointing at commit"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": " added pointing at commit",
+      "dst": "添加，指向提交"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "This submodule ",
+      "dst": "此子模块",
+      "role": "jsx:child",
+      "nextLit": " removed while it was pointing at commit"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": " removed while it was pointing at commit",
+      "dst": "移除，移除时指向提交"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "modified and untracked",
+      "dst": "已修改和未跟踪的"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "untracked",
+      "dst": "未跟踪的"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "modified",
+      "dst": "已修改的",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "This submodule has ",
+      "dst": "此子模块包含",
+      "role": "jsx:child",
+      "nextLit": " changes. Those changes must be committed inside of the submodule before they can be part of the parent repository."
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": " changes. Those changes must be committed inside of the submodule before they can be part of the parent repository.",
+      "dst": "更改。必须先在子模块内提交这些更改，然后才能将其纳入父仓库。"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "Open this submodule on GitHub Desktop",
+      "dst": "在 GitHub Desktop 中打开此子模块",
+      "prop": "title"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "You can open this submodule on GitHub Desktop as a normal repository to manage and commit any changes in it.",
+      "dst": "你可以在 GitHub Desktop 中将此子模块作为普通仓库打开，以管理和提交其中的更改。",
+      "prop": "description"
+    },
+    {
+      "file": "ui/diff/submodule-diff.tsx",
+      "src": "Open repository",
+      "dst": "打开仓库",
+      "prop": "buttonText"
+    },
+    {
+      "file": "ui/diff/whitespace-hint-popover.tsx",
+      "src": "Show whitespace changes?",
+      "dst": "显示空白字符更改？"
+    },
+    {
+      "file": "ui/diff/whitespace-hint-popover.tsx",
+      "src": "Selecting lines is disabled when hiding whitespace changes.",
+      "dst": "隐藏空白字符更改时无法选择行。"
+    },
+    {
+      "file": "ui/diff/whitespace-hint-popover.tsx",
+      "src": "Yes",
+      "dst": "是",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/diff/whitespace-hint-popover.tsx",
+      "src": "No",
+      "dst": "否",
+      "prop": "cancelButtonText",
+      "role": "prop:cancelButtonText"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-dialog.tsx",
+      "src": "Discard all changes",
+      "dst": "放弃所有更改"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-dialog.tsx",
+      "src": "Discard changes",
+      "dst": "放弃更改"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-dialog.tsx",
+      "src": "Confirm discard all changes",
+      "dst": "确认放弃所有更改"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-dialog.tsx",
+      "src": "Confirm discard changes",
+      "dst": "确认放弃更改"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-dialog.tsx",
+      "src": "Changes can be restored by retrieving them from the ",
+      "dst": "要恢复更改，可从以下位置找回："
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-dialog.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-dialog.tsx",
+      "src": "Are you sure you want to discard all ",
+      "dst": "确定要放弃全部 "
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-dialog.tsx",
+      "src": " changed files?",
+      "dst": " 个已更改文件吗？",
+      "role": "jsx:child",
+      "prevLit": "Are you sure you want to discard all "
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-dialog.tsx",
+      "src": "Are you sure you want to discard all changes to:",
+      "dst": "确定要放弃以下文件的所有更改吗？"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": "Discarded changes will be unrecoverable",
+      "dst": "放弃的更改将无法恢复",
+      "prop": "title"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": "Failed to discard changes to ",
+      "dst": "无法将更改放弃并移至"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": "Common reasons are:",
+      "dst": "常见原因包括："
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": "The ",
+      "dst": "系统",
+      "role": "jsx:child",
+      "nextLit": " is configured to delete items immediately."
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": " is configured to delete items immediately.",
+      "dst": "已配置为立即删除项目。"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": "Restricted access to move the file(s).",
+      "dst": "没有足够的权限移动文件。"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": "These changes will be unrecoverable from the ",
+      "dst": "这些更改将无法从以下位置恢复："
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": "Permanently discard changes",
+      "dst": "永久放弃更改",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": "This will discard changes and they will be unrecoverable.",
+      "dst": "这将放弃更改，且无法恢复。",
+      "prop": "okButtonTitle"
+    },
+    {
+      "file": "ui/discard-changes/discard-changes-retry-dialog.tsx",
+      "src": "Cancel",
+      "dst": "取消",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/discard-changes/discard-selection-dialog.tsx",
+      "src": "Discard changes",
+      "dst": "放弃更改"
+    },
+    {
+      "file": "ui/discard-changes/discard-selection-dialog.tsx",
+      "src": "Confirm discard changes",
+      "dst": "确认放弃更改",
+      "prop": "title"
+    },
+    {
+      "file": "ui/discard-changes/discard-selection-dialog.tsx",
+      "src": "Are you sure you want to discard the selected changes to:",
+      "dst": "确定要放弃以下文件中所选的更改吗？"
+    },
+    {
+      "file": "ui/discard-changes/discard-selection-dialog.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/lfs/attribute-mismatch.tsx",
+      "src": "Update existing Git LFS filters?",
+      "dst": "更新现有 Git LFS 过滤器？",
+      "prop": "title"
+    },
+    {
+      "file": "ui/lfs/attribute-mismatch.tsx",
+      "src": "Git LFS filters are already configured in",
+      "dst": "Git LFS 过滤器已配置在"
+    },
+    {
+      "file": "ui/lfs/attribute-mismatch.tsx",
+      "src": "your global git config",
+      "dst": "你的全局 Git 配置"
+    },
+    {
+      "file": "ui/lfs/attribute-mismatch.tsx",
+      "src": "but are not the values it expects. Would you like to update them now?",
+      "dst": "中，但不是预期的值。是否立即更新？"
+    },
+    {
+      "file": "ui/lfs/attribute-mismatch.tsx",
+      "src": "Update existing filters",
+      "dst": "更新现有过滤器",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/lfs/attribute-mismatch.tsx",
+      "src": "Not now",
+      "dst": "暂不",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": "Initialize Git LFS",
+      "dst": "初始化 Git LFS",
+      "prop": "title",
+      "role": "prop:title"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": "Initialize Git LFS",
+      "dst": "初始化 Git LFS",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": "Not now",
+      "dst": "暂不",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": " repositories use",
+      "dst": " 个仓库使用了",
+      "role": "jsx:child",
+      "nextLit": ". To contribute to them, Git LFS must first be initialized. Would you like to do so now?"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": ". To contribute to them, Git LFS must first be initialized. Would you like to do so now?",
+      "dst": "。要向这些仓库贡献内容，必须先初始化 Git LFS。是否立即初始化？"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": "The repositories use",
+      "dst": "这些仓库使用了"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": "This repository uses",
+      "dst": "此仓库使用了"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": "them",
+      "dst": "它们",
+      "role": "expr"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": ". To contribute to",
+      "dst": "。要向"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": ", Git LFS must first be initialized. Would you like to do so now?",
+      "dst": " 贡献内容，必须先初始化 Git LFS。是否立即初始化？"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": " is up to date with all commits from",
+      "dst": " 已包含以下分支的所有最新提交："
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": " and ",
+      "dst": " 和 ",
+      "role": "jsx:child",
+      "nextLit": " are entirely different commit histories."
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": " are entirely different commit histories.",
+      "dst": " 拥有完全不同的提交历史记录。"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": "There are no changes.",
+      "dst": "没有更改。"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": "Could not find a default branch to compare against.",
+      "dst": "找不到可用于比较的默认分支。"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": "Select a base branch above.",
+      "dst": "请在上方选择一个基础分支。"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": "View",
+      "dst": "查看",
+      "role": "expr"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": " Create",
+      "dst": "创建",
+      "role": "expr"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": "Cancel",
+      "dst": "取消",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": "Open a pull request",
+      "dst": "打开 Pull Request",
+      "prop": "title"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": "Merge ",
+      "dst": "合并 ",
+      "role": "jsx:child",
+      "nextLit": " into"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": " into",
+      "dst": " 到",
+      "role": "jsx:child",
+      "prevLit": "Merge ",
+      "nextLit": "from "
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": "Sorry, I can't find that remote branch.",
+      "dst": "抱歉，找不到该远程分支。"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": "You can only open pull requests against remote branches.",
+      "dst": "只能针对远程分支打开 Pull Request。"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": "from ",
+      "dst": "，来源分支：",
+      "role": "jsx:child",
+      "prevLit": " into",
+      "nextLit": "."
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": "Lines changed:",
+      "dst": "更改的行数："
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": " added lines",
+      "dst": " 行新增"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": " removed lines",
+      "dst": " 行删除"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-files-changed.tsx",
+      "src": "File does not exist on disk",
+      "dst": "磁盘上不存在此文件",
+      "prop": "label"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-files-changed.tsx",
+      "src": "View on GitHub",
+      "dst": "在 GitHub 上查看",
+      "prop": "label"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-files-changed.tsx",
+      "src": "Showing changes from all commits",
+      "dst": "显示所有提交中的更改"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-files-changed.tsx",
+      "src": "Pull request file list",
+      "dst": "Pull Request 文件列表",
+      "prop": "description"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-merge-status.tsx",
+      "src": "Checking mergeability…",
+      "dst": "正在检查可合并性…"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-merge-status.tsx",
+      "src": " Don’t worry, you can still create the pull request.",
+      "dst": "别担心，你仍然可以创建此 Pull Request。"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-merge-status.tsx",
+      "src": "Error checking merge status.",
+      "dst": "检查合并状态时出错。"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-merge-status.tsx",
+      "src": " Unable to merge unrelated histories in this repository",
+      "dst": "无法合并此仓库中无关的历史记录"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-merge-status.tsx",
+      "src": " Able to merge.",
+      "dst": " 可以合并。"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-merge-status.tsx",
+      "src": "These branches can be automatically merged.",
+      "dst": "这些分支可以自动合并。"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-merge-status.tsx",
+      "src": " Can't automatically merge.",
+      "dst": " 无法自动合并。"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-merge-status.tsx",
+      "src": "Don’t worry, you can still create the pull request.",
+      "dst": "别担心，你仍然可以创建此 Pull Request。"
+    },
+    {
+      "file": "ui/stashing/confirm-discard-stash.tsx",
+      "src": "Discard stash?",
+      "dst": "放弃贮藏？",
+      "prop": "title"
+    },
+    {
+      "file": "ui/stashing/confirm-discard-stash.tsx",
+      "src": "Are you sure you want to discard these stashed changes?",
+      "dst": "确定要放弃这些已贮藏的更改吗？"
+    },
+    {
+      "file": "ui/stashing/confirm-discard-stash.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/stashing/confirm-discard-stash.tsx",
+      "src": "Discard",
+      "dst": "放弃",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/stashing/stash-diff-header.tsx",
+      "src": "Stashed changes",
+      "dst": "已贮藏的更改"
+    },
+    {
+      "file": "ui/stashing/stash-diff-header.tsx",
+      "src": "Restore",
+      "dst": "恢复",
+      "prop": "okButtonText",
+      "role": "prop:okButtonText"
+    },
+    {
+      "file": "ui/stashing/stash-diff-header.tsx",
+      "src": "Discard",
+      "dst": "放弃",
+      "prop": "cancelButtonText"
+    },
+    {
+      "file": "ui/stashing/stash-diff-header.tsx",
+      "src": "Restore",
+      "dst": "恢复",
+      "role": "jsx:child"
+    },
+    {
+      "file": "ui/stashing/stash-diff-header.tsx",
+      "src": " will move your stashed files to the Changes list.",
+      "dst": "会将你已贮藏的文件移回“更改”列表。"
+    },
+    {
+      "file": "ui/stashing/stash-diff-viewer.tsx",
+      "src": "Stash file list",
+      "dst": "贮藏文件列表",
+      "prop": "description"
+    },
+    {
+      "file": "ui/undo/warn-local-changes-before-undo.tsx",
+      "src": "Undo commit",
+      "dst": "撤销提交",
+      "prop": "title"
+    },
+    {
+      "file": "ui/undo/warn-local-changes-before-undo.tsx",
+      "src": "Continue",
+      "dst": "继续",
+      "prop": "okButtonText"
+    },
+    {
+      "file": "ui/undo/warn-local-changes-before-undo.tsx",
+      "src": "You have changes in progress. Undoing the commit might result in some of these changes being lost. Do you want to continue anyway?",
+      "dst": "你有正在进行的更改。撤销提交可能会导致其中部分更改丢失。确定仍要继续吗？"
+    },
+    {
+      "file": "ui/undo/warn-local-changes-before-undo.tsx",
+      "src": "Do not show this message again",
+      "dst": "不再显示此消息",
+      "prop": "label"
+    },
+    {
+      "file": "ui/undo/warn-local-changes-before-undo.tsx",
+      "src": "Do you want to continue anyway?",
+      "dst": "确定仍要继续吗？"
+    },
+    {
+      "file": "ui/undo/warn-local-changes-before-undo.tsx",
+      "src": "You have changes in progress. Undoing the merge commit might result in some of these changes being lost.",
+      "dst": "你有正在进行的更改。撤销合并提交可能会导致其中部分更改丢失。"
+    },
+    {
+      "file": "ui/undo/warn-local-changes-before-undo.tsx",
+      "src": "Undoing a merge commit will apply the changes from the merge into\n    your working directory, and committing again will create an entirely new\n    commit. This means you will lose the merge commit and, as a result, commits\n    from the merged branch could disappear from this branch.",
+      "dst": "撤销合并提交会将此次合并的更改应用到你的工作目录中，再次提交将会创建一个全新的提交。这意味着你将丢失该合并提交，并且来自已合并分支的提交可能会从此分支中消失。"
+    }
+  ],
+  "skip": [
+    {
+      "file": "ui/autocompletion/autocompleting-text-input.tsx",
+      "src": "mouseclick",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/autocompletion/autocompleting-text-input.tsx",
+      "src": "list",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/autocompletion/autocompleting-text-input.tsx",
+      "src": "listbox",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/autocompletion/autocompleting-text-input.tsx",
+      "src": "down",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/autocompletion/autocompleting-text-input.tsx",
+      "src": "keyboard",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/autocompletion/autocompletion-provider.ts",
+      "src": "textarea",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/autocompletion/autocompletion-provider.ts",
+      "src": "input",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/autocompletion/branch-autocompletion-provider.tsx",
+      "src": "branch",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/autocompletion/emoji-autocompletion-provider.tsx",
+      "src": "emoji",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/autocompletion/issues-autocompletion-provider.tsx",
+      "src": "issue",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/autocompletion/user-autocompletion-provider.tsx",
+      "src": "user",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/commit-message-avatar.tsx",
+      "src": " Enterprise",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "copilot",
+      "reason": "enum-key",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "manual",
+      "reason": "enum-key",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "create commit",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "none",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "misattribution",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "menu",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "copilot",
+      "reason": "enum-key",
+      "prop": "checkedOption",
+      "role": "prop:checkedOption"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "manual",
+      "reason": "enum-key",
+      "prop": "checkedOption",
+      "role": "prop:checkedOption"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "dialog",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "summary",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "polite",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/changes/commit-message.tsx",
+      "src": "true",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/changes/commit-warning.tsx",
+      "src": "Warning",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/commit-warning.tsx",
+      "src": "Information",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/commit-warning.tsx",
+      "src": "Error",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/continue-rebase.tsx",
+      "src": "Rebase",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "selected",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "multi",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/filter-changes-list.tsx",
+      "src": "static/empty-no-file-selected.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/changes/multiple-selection.tsx",
+      "src": "static/multiple-files-selected.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "static/paper-stack.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "preferences",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "push",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "pull",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "GitHub",
+      "reason": "brand",
+      "role": "jsx:child",
+      "prevLit": " on",
+      "nextLit": " that"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "GitHub",
+      "reason": "brand",
+      "role": "expr"
+    },
+    {
+      "file": "ui/changes/no-changes.tsx",
+      "src": "replace",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/changes/oversized-files-warning.tsx",
+      "src": "Git LFS",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/changes/sidebar.tsx",
+      "src": "undo",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/diff/diff-explorer.ts",
+      "src": "Additions",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-explorer.ts",
+      "src": "Deletions",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-explorer.ts",
+      "src": "Mixed",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-helpers.tsx",
+      "src": "Context",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-helpers.tsx",
+      "src": "Hunk",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-helpers.tsx",
+      "src": "Added",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-helpers.tsx",
+      "src": "Deleted",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-helpers.tsx",
+      "src": "Modified",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-helpers.tsx",
+      "src": "before",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-helpers.tsx",
+      "src": "after",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-options.tsx",
+      "src": "Unified",
+      "reason": "enum-key",
+      "prop": "value",
+      "role": "prop:value"
+    },
+    {
+      "file": "ui/diff/diff-options.tsx",
+      "src": "Split",
+      "reason": "enum-key",
+      "prop": "value",
+      "role": "prop:value"
+    },
+    {
+      "file": "ui/diff/diff-search-input.tsx",
+      "src": "previous",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/diff-search-input.tsx",
+      "src": "next",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "\nattribute vec2 position;\nvarying vec2 vUv;\n\nvoid main() {\n  vUv = (position + 1.0) * 0.5;\n  vUv.y = 1.0 - vUv.y;\n  gl_Position = vec4(position, 1.0, 1.0);\n}\n",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "\nprecision mediump float;\n\nvarying vec2 vUv;\nuniform sampler2D tex0;\n\nvoid main() {\n  gl_FragColor = texture2D(tex0, vUv);\n}\n",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "Error compiling shader:\n",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "Error linking program: ",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "Failed to compile vertex shader",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "Failed to compile fragment shader",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "Failed to create WebGLVertexArrayObject",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "Failed to create WebGLBuffer",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "Unsupported format ",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "webgl2",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "Failed to get webgl2 context",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "WEBGL_compressed_texture_s3tc",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/diff/image-diffs/dds-converter.ts",
+      "src": "Failed to get WEBGL_compressed_texture_s3tc extension",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/image-diffs/difference-blend.tsx",
+      "src": "difference",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/diff/image-diffs/two-up.tsx",
+      "src": "px | ",
+      "reason": "punctuation",
+      "role": "jsx:child",
+      "nextLit": "px | "
+    },
+    {
+      "file": "ui/diff/image-diffs/two-up.tsx",
+      "src": "px | ",
+      "reason": "punctuation",
+      "role": "jsx:child",
+      "prevLit": "px | "
+    },
+    {
+      "file": "ui/diff/index.tsx",
+      "src": "static/ufo-alert.svg",
+      "reason": "url-or-path"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "row",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "before",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "after",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "context",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "added",
+      "reason": "css-or-svg",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "deleted",
+      "reason": "css-or-svg",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "modified",
+      "reason": "css-or-svg",
+      "role": "expr"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "hoverable",
+      "reason": "css-or-svg"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff-row.tsx",
+      "src": "mixed",
+      "reason": "api-protocol"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "before",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "after",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "down",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/diff/side-by-side-diff.tsx",
+      "src": "Unexpected null line",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/syntax-highlighting/index.ts",
+      "src": "Unknown file change type",
+      "reason": "log-or-assert"
+    },
+    {
+      "file": "ui/diff/text-diff-expansion.ts",
+      "src": "down",
+      "reason": "enum-key"
+    },
+    {
+      "file": "ui/lfs/initialize-lfs.tsx",
+      "src": "Git LFS",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-dialog.tsx",
+      "src": " Enterprise",
+      "reason": "brand"
+    },
+    {
+      "file": "ui/open-pull-request/open-pull-request-header.tsx",
+      "src": "Dialog_Open_Pull_Request",
+      "reason": "code-internal"
+    },
+    {
+      "file": "ui/open-pull-request/pull-request-files-changed.tsx",
+      "src": " Enterprise",
+      "reason": "brand"
+    }
+  ]
+}
