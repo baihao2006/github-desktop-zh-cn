@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="900" height="248" role="img" aria-label="GitHub Desktop 简体中文汉化">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#FAFBFC"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="0.08" cy="0.14" r="0.55">
+      <stop offset="0%" stop-color="#6F42C1" stop-opacity="0.08"/>
+      <stop offset="55%" stop-color="#6F42C1" stop-opacity="0.018"/>
+      <stop offset="100%" stop-color="#6F42C1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0.92" cy="0.88" r="0.48">
+      <stop offset="0%" stop-color="#1F883D" stop-opacity="0.06"/>
+      <stop offset="60%" stop-color="#1F883D" stop-opacity="0.012"/>
+      <stop offset="100%" stop-color="#1F883D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconBg" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#262044"/>
+      <stop offset="52%" stop-color="#53339C"/>
+      <stop offset="100%" stop-color="#6F42C1"/>
+    </linearGradient>
+    <linearGradient id="badgeGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2EA043"/>
+      <stop offset="100%" stop-color="#1F883D"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#1F2328" fill-opacity="0.05"/>
+    </pattern>
+    <linearGradient id="dotFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+    <mask id="dotMask">
+      <rect x="0" y="0" width="900" height="248" fill="url(#dotFade)"/>
+    </mask>
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="898" height="246" rx="14"/>
+    </clipPath>
+    <clipPath id="cardClip">
+      <rect x="462" y="28" width="404" height="192" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'Microsoft YaHei UI', monospace; }
+  </style>
+
+  <!-- Outer Frame -->
+  <g clip-path="url(#frameClip)">
+    <rect x="1" y="1" width="898" height="246" fill="url(#bg)"/>
+    <rect x="1" y="1" width="898" height="246" fill="url(#glowViolet)"/>
+    <rect x="1" y="1" width="898" height="246" fill="url(#glowGreen)"/>
+    <rect x="1" y="1" width="898" height="246" fill="url(#dots)" mask="url(#dotMask)"/>
+  </g>
+  <rect x="1" y="1" width="898" height="246" rx="14" fill="none" stroke="#D0D7DE" stroke-width="1"/>
+
+  <!-- Left Column: Minimal Identity -->
+  <g transform="translate(46, 36)">
+    <rect x="2" y="2" width="40" height="40" rx="9.5" fill="url(#iconBg)"/>
+    <rect x="2.6" y="2.6" width="38.8" height="38.8" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="14.5" y1="12.3" x2="14.5" y2="31.7" stroke="#F8FAFC" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="14.5" y1="25.1" x2="26.4" y2="16.3" stroke="#F8FAFC" stroke-width="2.9" stroke-linecap="round"/>
+    <circle cx="14.5" cy="12.3" r="3.2" fill="#32255A" stroke="#F8FAFC" stroke-width="1.9"/>
+    <circle cx="14.5" cy="31.7" r="3.2" fill="#462C80" stroke="#F8FAFC" stroke-width="1.9"/>
+    <circle cx="26.4" cy="16.3" r="3.2" fill="#492E87" stroke="#F8FAFC" stroke-width="1.9"/>
+    <circle cx="30" cy="30" r="10" fill="#16142A" fill-opacity="0.45"/>
+    <circle cx="30" cy="30" r="8.8" fill="url(#badgeGreen)"/>
+    <rect x="25.9" y="27.9" width="8.2" height="3.8" rx="0.4" fill="none" stroke="#FFFFFF" stroke-width="1.65" stroke-linejoin="round"/>
+    <line x1="30" y1="24.9" x2="30" y2="35.2" stroke="#FFFFFF" stroke-width="1.65" stroke-linecap="round"/>
+  </g>
+
+  <text x="48" y="126" class="sans" font-size="36" font-weight="700" fill="#1F2328" letter-spacing="-0.9">GitHub Desktop</text>
+  <text x="48" y="162" class="sans" font-size="25" font-weight="600" fill="#59636E" letter-spacing="0.2">简体中文汉化</text>
+
+  <line x1="48" y1="186" x2="386" y2="186" stroke="#D8DEE4" stroke-width="1"/>
+  <text x="48" y="209" class="mono" font-size="11.5" fill="#59636E">
+    <tspan fill="#1F2328" font-weight="600">v3.7.1</tspan>
+    <tspan fill="#AFB8C1">  ·  </tspan>
+    <tspan>335 KB</tspan>
+    <tspan fill="#AFB8C1">  ·  </tspan>
+    <tspan>4,220 规则</tspan>
+    <tspan fill="#AFB8C1">  ·  </tspan>
+    <tspan>Windows</tspan>
+  </text>
+
+  <!-- Right Column: Clean Diff Preview -->
+  <rect x="462" y="31" width="404" height="192" rx="10" fill="#1F2328" fill-opacity="0.04"/>
+  <g clip-path="url(#cardClip)">
+    <rect x="462" y="28" width="404" height="192" fill="#FFFFFF"/>
+    <rect x="462" y="28" width="404" height="32" fill="#F6F8FA"/>
+    <line x1="462" y1="60" x2="866" y2="60" stroke="#D8DEE4" stroke-width="1"/>
+    <circle cx="480" cy="44" r="3.4" fill="none" stroke="#B6C0CA" stroke-width="1.2"/>
+    <circle cx="492.5" cy="44" r="3.4" fill="none" stroke="#B6C0CA" stroke-width="1.2"/>
+    <circle cx="505" cy="44" r="3.4" fill="none" stroke="#B6C0CA" stroke-width="1.2"/>
+    <text x="522" y="47.5" class="mono" font-size="10.5" fill="#656D76">app/src/</text>
+
+    <!-- Hunk 1 -->
+    <text x="477" y="79" class="mono" font-size="9.8" fill="#6E7781">side-by-side-diff.tsx</text>
+    <rect x="473" y="86" width="382" height="22" rx="4" fill="#FFEBE9"/>
+    <rect x="473" y="86" width="2.5" height="22" rx="1" fill="#CF222E"/>
+    <text x="483" y="100.8" class="mono" font-size="10.8" fill="#CF222E">-</text>
+    <text x="497" y="100.8" class="mono" font-size="10.8" fill="#82071E">`Result 1 of <tspan fill="#6639BA">${0}</tspan> for "<tspan fill="#6639BA">${1}</tspan>"`</text>
+
+    <rect x="473" y="110" width="382" height="22" rx="4" fill="#E6FFEC"/>
+    <rect x="473" y="110" width="2.5" height="22" rx="1" fill="#1F883D"/>
+    <text x="483" y="124.8" class="mono" font-size="10.8" fill="#1F883D">+</text>
+    <text x="497" y="124.8" class="mono" font-size="10.8" fill="#116329">`“<tspan fill="#6639BA">${1}</tspan>”的第 1/<tspan fill="#6639BA">${0}</tspan> 条结果`</text>
+
+    <!-- Hunk 2 -->
+    <text x="477" y="152" class="mono" font-size="9.8" fill="#6E7781">build-default-menu.ts</text>
+    <rect x="473" y="159" width="382" height="22" rx="4" fill="#FFEBE9"/>
+    <rect x="473" y="159" width="2.5" height="22" rx="1" fill="#CF222E"/>
+    <text x="483" y="173.8" class="mono" font-size="10.8" fill="#CF222E">-</text>
+    <text x="497" y="173.8" class="mono" font-size="10.8" fill="#82071E">label: "&amp;Stash all changes…"</text>
+
+    <rect x="473" y="183" width="382" height="22" rx="4" fill="#E6FFEC"/>
+    <rect x="473" y="183" width="2.5" height="22" rx="1" fill="#1F883D"/>
+    <text x="483" y="197.8" class="mono" font-size="10.8" fill="#1F883D">+</text>
+    <text x="497" y="197.8" class="mono" font-size="10.8" fill="#116329">label: "贮藏所有更改(&amp;S)…"</text>
+  </g>
+  <rect x="462" y="28" width="404" height="192" rx="10" fill="none" stroke="#D0D7DE" stroke-width="1"/>
+</svg>
